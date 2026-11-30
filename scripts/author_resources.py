@@ -193,7 +193,7 @@ def make_fields():
     ext = {
         "hardware": ["chipset:芯片", "sensors:传感器", "battery:电池", "connectivity:通信", "bom:BOM", "supply_chain:供应链", "manufacturing:制造"],
         "software": ["architecture:架构", "deployment:部署", "integrations:集成", "performance:性能", "reliability:可靠性", "ecosystem:生态"],
-        "ai": ["model:模型", "inference:推理", "data:数据", "evaluation:评测", "edge_cloud:端云协同", "service_cost:服务成本"],
+        "ai": ["capabilities:AI能力与宣称/实测状态", "model:模型", "inference:推理", "data:数据", "evaluation:评测", "edge_cloud:端云协同", "service_cost:服务成本"],
         "wearable": ["wearing_comfort:佩戴舒适性", "weight:重量", "dimensions:尺寸", "battery_life:续航", "power:功耗", "ergonomics:人体工学"],
         "agent": ["perception:感知", "understanding:理解", "memory:记忆", "reasoning:推理规划", "execution:执行", "proactivity:主动性", "personalization:个性化"],
         "subscription": ["arr:ARR", "renewal:续费", "retention:留存", "churn:流失", "ltv:LTV", "cac:CAC", "contribution_margin:贡献利润"],
@@ -212,7 +212,7 @@ def make_fields():
                     owner="facts; insights belong to claims", version=1)
     emit(ASSETS / "field-dictionary/base.json", [field("base", *r) for r in base])
     for ns, rows in ext.items():
-        required = {"wearable": {"wearing_comfort", "weight", "dimensions", "battery_life"},
+        required = {"ai": {"capabilities"}, "wearable": {"wearing_comfort", "weight", "dimensions", "battery_life"},
                     "agent": {"perception", "understanding", "memory", "reasoning", "execution", "proactivity", "personalization"}}
         emit(ASSETS / f"field-dictionary/{ns}.json", [field(ns, *r.split(":"), "P0" if r.split(":")[0] in required.get(ns, set()) else "P1") for r in rows])
     mapping = "# Appendix B migration\n\nAll original rows mapped; grouped rows split into atomic facts.\n\n"

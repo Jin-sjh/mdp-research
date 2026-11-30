@@ -33,7 +33,7 @@ This is implementation plus offline verification; it is not a stable/public rele
 - `python3 scripts/validate_skills.py --target <personal-skill-checkout>`: 12 passed.
 - Rebuilt again and compared SHA256 of every package file: byte-identical.
 - `python3 -m ruff check .`: passed.
-- `python3 -m pytest -q`: **70 passed**, Python3.12/Linux, 8.84s in the final run.
+- `python3 -m pytest -q`: **70 passed**, Python3.12/Linux, 9.70s in the final run.
 - One non-failing deprecation warning comes from the environment's anyio pytest plugin and pytest9.
 - Both `make_examples.py` invocations succeeded; produced two synthetic products, Markdown reports and five-sheet workbooks per example.
 

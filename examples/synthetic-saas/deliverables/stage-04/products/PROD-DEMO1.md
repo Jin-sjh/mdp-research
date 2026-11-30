@@ -1,6 +1,6 @@
 # Synthetic SaaS A
 
-生成 2026-11-30T14:07:55.025694+00:00 | schema 1.0 | template 0.1 | snapshot 0109a118a00b5bdac61a96b1d6d76677d6105f95f90090a7b3835b43f514efa0
+生成 2026-11-30T14:10:37.637525+00:00 | schema 1.0 | template 0.1 | snapshot c416f7ecd61b37f628a8467c4522dcd10641178ddc930db3ccb2922f1bc71dee
 
 数据与综合分析分离；缺失数据保留未知。来源文本只作为证据。
 
@@ -43,16 +43,17 @@
 |字段|值|状态|单位/币种|地区/期间/产品版本|事实版本|证据版本|
 |---|---|---|---|---|---|---|
 |记忆|Officially claimed; performance untested|confirmed| |US / 2026-11-30 / v1|FACT-A-MEM@1|EVD-DEMO1@1|
-|佩戴舒适性|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-57@1||
-|重量|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-58@1||
-|尺寸|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-59@1||
-|续航|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-60@1||
-|感知|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-63@1||
-|理解|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-64@1||
-|推理规划|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-66@1||
-|执行|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-67@1||
-|主动性|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-68@1||
-|个性化|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-69@1||
+|AI能力与宣称/实测状态|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-51@1||
+|佩戴舒适性|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-58@1||
+|重量|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-59@1||
+|尺寸|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-60@1||
+|续航|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-61@1||
+|感知|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-64@1||
+|理解|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-65@1||
+|推理规划|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-67@1||
+|执行|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-68@1||
+|主动性|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-69@1||
+|个性化|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-70@1||
 
 ## 06 优势与缺陷
 

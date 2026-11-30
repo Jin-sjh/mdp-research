@@ -53,6 +53,7 @@ All original rows mapped; grouped rows split into atomic facts.
 - 性能 → `software.performance` (P1)
 - 可靠性 → `software.reliability` (P1)
 - 生态 → `software.ecosystem` (P1)
+- AI能力与宣称/实测状态 → `ai.capabilities` (P0)
 - 模型 → `ai.model` (P1)
 - 推理 → `ai.inference` (P1)
 - 数据 → `ai.data` (P1)

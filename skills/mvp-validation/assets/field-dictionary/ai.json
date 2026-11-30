@@ -1,5 +1,16 @@
 [
   {
+    "field_id": "ai.capabilities",
+    "label": "AI能力与宣称/实测状态",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P0",
+    "applicability": "ai",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
     "field_id": "ai.model",
     "label": "模型",
     "value_type": "string",
