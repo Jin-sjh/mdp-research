@@ -1,0 +1,79 @@
+[
+  {
+    "field_id": "subscription.arr",
+    "label": "ARR",
+    "value_type": "number",
+    "unit": "currency",
+    "priority": "P1",
+    "applicability": "subscription",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "subscription.renewal",
+    "label": "续费",
+    "value_type": "number",
+    "unit": "ratio",
+    "priority": "P1",
+    "applicability": "subscription",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "subscription.retention",
+    "label": "留存",
+    "value_type": "number",
+    "unit": "ratio",
+    "priority": "P1",
+    "applicability": "subscription",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "subscription.churn",
+    "label": "流失",
+    "value_type": "number",
+    "unit": "ratio",
+    "priority": "P1",
+    "applicability": "subscription",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "subscription.ltv",
+    "label": "LTV",
+    "value_type": "number",
+    "unit": "currency",
+    "priority": "P1",
+    "applicability": "subscription",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "subscription.cac",
+    "label": "CAC",
+    "value_type": "number",
+    "unit": "currency",
+    "priority": "P1",
+    "applicability": "subscription",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "subscription.contribution_margin",
+    "label": "贡献利润",
+    "value_type": "number",
+    "unit": "ratio",
+    "priority": "P1",
+    "applicability": "subscription",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  }
+]

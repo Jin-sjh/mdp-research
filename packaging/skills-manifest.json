@@ -1,0 +1,122 @@
+{
+  "mdp-research": {
+    "source": "src/skills/mdp-research",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  },
+  "industry-definition": {
+    "source": "src/skills/industry-definition",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  },
+  "industry-research": {
+    "source": "src/skills/industry-research",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  },
+  "market-segmentation": {
+    "source": "src/skills/market-segmentation",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  },
+  "competitor-research": {
+    "source": "src/skills/competitor-research",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  },
+  "user-research": {
+    "source": "src/skills/user-research",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  },
+  "opportunity-discovery": {
+    "source": "src/skills/opportunity-discovery",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  },
+  "product-concept": {
+    "source": "src/skills/product-concept",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  },
+  "feasibility-analysis": {
+    "source": "src/skills/feasibility-analysis",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  },
+  "mvp-validation": {
+    "source": "src/skills/mvp-validation",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  },
+  "evidence-verification": {
+    "source": "src/skills/evidence-verification",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  },
+  "research-reporting": {
+    "source": "src/skills/research-reporting",
+    "shared": [
+      "references/evidence-policy.md",
+      "references/workspace-protocol.md",
+      "references/appendix-mapping.md",
+      "assets",
+      "scripts"
+    ]
+  }
+}

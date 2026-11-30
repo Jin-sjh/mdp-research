@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品概念与定位"
+  short_description: "Evidence-led product research with traceable outputs"
+  default_prompt: "Use $product-concept to research this question with evidence and explicit limitations."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究报告与表格"
+  short_description: "Evidence-led product research with traceable outputs"
+  default_prompt: "Use $research-reporting to research this question with evidence and explicit limitations."

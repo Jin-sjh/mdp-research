@@ -1,0 +1,313 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "requirement_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "product_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "scenario_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "gap": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scores": {
+      "type": "object",
+      "properties": {
+        "user_value": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        },
+        "demand_intensity": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        },
+        "differentiation": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        },
+        "technical_feasibility": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        },
+        "business_value": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        },
+        "market_space": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        }
+      },
+      "required": [
+        "user_value",
+        "demand_intensity",
+        "differentiation",
+        "technical_feasibility",
+        "business_value",
+        "market_space"
+      ],
+      "additionalProperties": false
+    },
+    "score_basis": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "evidence_grade": {
+      "enum": [
+        "E0",
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "counterevidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "hard_gates": {
+      "type": "object",
+      "properties": {
+        "demand": {
+          "enum": [
+            "Pass",
+            "Conditional",
+            "Unknown",
+            "Fail"
+          ]
+        },
+        "engineering": {
+          "enum": [
+            "Pass",
+            "Conditional",
+            "Unknown",
+            "Fail"
+          ]
+        },
+        "business": {
+          "enum": [
+            "Pass",
+            "Conditional",
+            "Unknown",
+            "Fail"
+          ]
+        },
+        "privacy_safety": {
+          "enum": [
+            "Pass",
+            "Conditional",
+            "Unknown",
+            "Fail"
+          ]
+        },
+        "strategy_resources": {
+          "enum": [
+            "Pass",
+            "Conditional",
+            "Unknown",
+            "Fail"
+          ]
+        },
+        "ip": {
+          "enum": [
+            "Pass",
+            "Conditional",
+            "Unknown",
+            "Fail"
+          ]
+        }
+      },
+      "required": [
+        "demand",
+        "engineering",
+        "business",
+        "privacy_safety",
+        "strategy_resources",
+        "ip"
+      ],
+      "additionalProperties": false
+    },
+    "falsifier": {
+      "type": "string",
+      "minLength": 1
+    },
+    "next_validation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "Discovered",
+        "Hypothesized",
+        "Researching",
+        "Evaluated",
+        "Shortlisted",
+        "Validating",
+        "Approved",
+        "Pivoted",
+        "Rejected"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "name",
+    "requirement_refs",
+    "product_refs",
+    "scenario_refs",
+    "gap",
+    "scores",
+    "score_basis",
+    "evidence_grade",
+    "evidence_refs",
+    "counterevidence_refs",
+    "hard_gates",
+    "falsifier",
+    "next_validation",
+    "status"
+  ],
+  "additionalProperties": false
+}

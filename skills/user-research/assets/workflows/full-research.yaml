@@ -1,0 +1,46 @@
+name: full-research
+nodes:
+  stage-01:
+    skill: industry-definition
+    depends_on: []
+  stage-02:
+    skill: industry-research
+    depends_on:
+    - stage-01
+  stage-03:
+    skill: market-segmentation
+    depends_on:
+    - stage-02
+  stage-04:
+    skill: competitor-research
+    depends_on:
+    - stage-03
+  stage-05:
+    skill: user-research
+    depends_on:
+    - stage-03
+  stage-06:
+    skill: opportunity-discovery
+    depends_on:
+    - stage-04
+    - stage-05
+  stage-07:
+    skill: product-concept
+    depends_on:
+    - stage-06
+  stage-08:
+    skill: feasibility-analysis
+    depends_on:
+    - stage-07
+  gate-01:
+    type: human-approval
+    depends_on:
+    - stage-08
+  stage-09:
+    skill: mvp-validation
+    depends_on:
+    - gate-01
+  gate-02:
+    type: human-approval
+    depends_on:
+    - stage-09

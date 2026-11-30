@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "measured",
+        "source",
+        "inferred",
+        "speculative"
+      ]
+    },
+    "fact_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "support": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "grade": {
+            "enum": [
+              "E0",
+              "E1",
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "evidence_id",
+          "version",
+          "grade",
+          "reason"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "counterevidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "grade": {
+            "enum": [
+              "E0",
+              "E1",
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "evidence_id",
+          "version",
+          "grade",
+          "reason"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "falsifier": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "supported",
+        "refuted",
+        "inconclusive",
+        "conflicting"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "statement",
+    "kind",
+    "fact_refs",
+    "support",
+    "counterevidence",
+    "scope",
+    "limitations",
+    "falsifier",
+    "status"
+  ],
+  "additionalProperties": false
+}

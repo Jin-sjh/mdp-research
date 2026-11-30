@@ -1,0 +1,4 @@
+interface:
+  display_name: "机会识别与评估"
+  short_description: "Evidence-led product research with traceable outputs"
+  default_prompt: "Use $opportunity-discovery to research this question with evidence and explicit limitations."

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "mdp-research",
+    "label": "MDP 产品调研主控",
+    "stage": "workflow"
+  },
+  {
+    "name": "industry-definition",
+    "label": "行业定位",
+    "stage": "01"
+  },
+  {
+    "name": "industry-research",
+    "label": "行业与产业研究",
+    "stage": "02"
+  },
+  {
+    "name": "market-segmentation",
+    "label": "赛道与市场细分",
+    "stage": "03"
+  },
+  {
+    "name": "competitor-research",
+    "label": "竞品研究",
+    "stage": "04"
+  },
+  {
+    "name": "user-research",
+    "label": "用户与需求研究",
+    "stage": "05"
+  },
+  {
+    "name": "opportunity-discovery",
+    "label": "机会识别与评估",
+    "stage": "06"
+  },
+  {
+    "name": "product-concept",
+    "label": "产品概念与定位",
+    "stage": "07"
+  },
+  {
+    "name": "feasibility-analysis",
+    "label": "技术与商业可行性",
+    "stage": "08"
+  },
+  {
+    "name": "mvp-validation",
+    "label": "MVP实验与立项",
+    "stage": "09"
+  },
+  {
+    "name": "evidence-verification",
+    "label": "证据核查",
+    "stage": "all"
+  },
+  {
+    "name": "research-reporting",
+    "label": "研究报告与表格",
+    "stage": "all"
+  }
+]

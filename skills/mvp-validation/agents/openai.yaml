@@ -1,0 +1,4 @@
+interface:
+  display_name: "MVP实验与立项"
+  short_description: "Evidence-led product research with traceable outputs"
+  default_prompt: "Use $mvp-validation to research this question with evidence and explicit limitations."

@@ -1,0 +1,2 @@
+{"id": "PROD-DEMO1", "version": 1, "type": "product", "name": "Synthetic SaaS A", "attributes": {"synthetic": true}, "evidence_refs": []}
+{"id": "PROD-DEMO2", "version": 1, "type": "product", "name": "Synthetic SaaS B", "attributes": {"synthetic": true}, "evidence_refs": []}

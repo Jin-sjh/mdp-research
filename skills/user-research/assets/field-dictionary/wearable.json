@@ -1,0 +1,68 @@
+[
+  {
+    "field_id": "wearable.wearing_comfort",
+    "label": "佩戴舒适性",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "wearable",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "wearable.weight",
+    "label": "重量",
+    "value_type": "number",
+    "unit": "g",
+    "priority": "P1",
+    "applicability": "wearable",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "wearable.dimensions",
+    "label": "尺寸",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "wearable",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "wearable.battery_life",
+    "label": "续航",
+    "value_type": "number",
+    "unit": "hours",
+    "priority": "P1",
+    "applicability": "wearable",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "wearable.power",
+    "label": "功耗",
+    "value_type": "number",
+    "unit": "W",
+    "priority": "P1",
+    "applicability": "wearable",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "wearable.ergonomics",
+    "label": "人体工学",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "wearable",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  }
+]

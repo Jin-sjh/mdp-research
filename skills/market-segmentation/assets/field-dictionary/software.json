@@ -1,0 +1,68 @@
+[
+  {
+    "field_id": "software.architecture",
+    "label": "架构",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "software",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "software.deployment",
+    "label": "部署",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "software",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "software.integrations",
+    "label": "集成",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "software",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "software.performance",
+    "label": "性能",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "software",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "software.reliability",
+    "label": "可靠性",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "software",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "software.ecosystem",
+    "label": "生态",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "software",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  }
+]

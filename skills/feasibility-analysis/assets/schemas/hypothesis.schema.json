@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "enum": [
+        "desirability",
+        "feasibility",
+        "viability",
+        "usability",
+        "delivery",
+        "privacy"
+      ]
+    },
+    "importance": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "uncertainty": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "concept_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "success_criteria": {
+      "type": "string",
+      "minLength": 1
+    },
+    "failure_criteria": {
+      "type": "string",
+      "minLength": 1
+    },
+    "experiment_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "supported",
+        "refuted",
+        "inconclusive",
+        "conflicting"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "statement",
+    "category",
+    "importance",
+    "uncertainty",
+    "concept_refs",
+    "evidence_refs",
+    "success_criteria",
+    "failure_criteria",
+    "experiment_refs",
+    "status"
+  ],
+  "additionalProperties": false
+}

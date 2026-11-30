@@ -1,0 +1,5 @@
+name: user-only
+nodes:
+  stage-05:
+    skill: user-research
+    depends_on: []

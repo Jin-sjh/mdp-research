@@ -1,0 +1,4 @@
+interface:
+  display_name: "竞品研究"
+  short_description: "Evidence-led product research with traceable outputs"
+  default_prompt: "Use $competitor-research to research this question with evidence and explicit limitations."

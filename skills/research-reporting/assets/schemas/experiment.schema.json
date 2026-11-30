@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "hypothesis_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sample": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pre_registered_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "success_criteria": {
+      "type": "string",
+      "minLength": 1
+    },
+    "failure_criteria": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resource_limit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stop_conditions": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authorization_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "planned",
+        "running",
+        "completed",
+        "blocked"
+      ]
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "outcome": {
+      "enum": [
+        "supported",
+        "refuted",
+        "inconclusive",
+        "conflicting"
+      ]
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "hypothesis_refs",
+    "method",
+    "sample",
+    "pre_registered_at",
+    "success_criteria",
+    "failure_criteria",
+    "resource_limit",
+    "stop_conditions",
+    "authorization_ref",
+    "status",
+    "observations",
+    "evidence_refs",
+    "outcome",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

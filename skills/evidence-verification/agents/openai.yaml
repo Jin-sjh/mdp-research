@@ -1,0 +1,4 @@
+interface:
+  display_name: "证据核查"
+  short_description: "Evidence-led product research with traceable outputs"
+  default_prompt: "Use $evidence-verification to research this question with evidence and explicit limitations."

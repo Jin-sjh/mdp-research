@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "enum": [
+        "1.0"
+      ]
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "locale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "geography": {
+      "type": "string",
+      "minLength": 1
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "workflow": {
+      "enum": [
+        "full-research",
+        "market-research",
+        "competitor-only",
+        "user-only",
+        "opportunity-discovery",
+        "product-validation"
+      ]
+    },
+    "depth": {
+      "enum": [
+        "quick",
+        "standard",
+        "deep"
+      ]
+    },
+    "extensions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "max_products": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_feedback_rounds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_retries": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_sources_per_product": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "max_products",
+        "max_feedback_rounds",
+        "max_retries",
+        "max_sources_per_product"
+      ],
+      "additionalProperties": false
+    },
+    "opportunity_weights": {
+      "type": "object",
+      "properties": {
+        "user_value": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "demand_intensity": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "differentiation": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "technical_feasibility": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "business_value": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "market_space": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "user_value",
+        "demand_intensity",
+        "differentiation",
+        "technical_feasibility",
+        "business_value",
+        "market_space"
+      ],
+      "additionalProperties": false
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "thresholds": {
+      "type": "object"
+    },
+    "approval_owners": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "name",
+    "objective",
+    "locale",
+    "geography",
+    "as_of",
+    "workflow",
+    "depth",
+    "extensions",
+    "limits",
+    "opportunity_weights",
+    "outputs",
+    "thresholds",
+    "approval_owners"
+  ],
+  "additionalProperties": false
+}

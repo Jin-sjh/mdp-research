@@ -1,0 +1,79 @@
+[
+  {
+    "field_id": "hardware.chipset",
+    "label": "芯片",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "hardware",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "hardware.sensors",
+    "label": "传感器",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "hardware",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "hardware.battery",
+    "label": "电池",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "hardware",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "hardware.connectivity",
+    "label": "通信",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "hardware",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "hardware.bom",
+    "label": "BOM",
+    "value_type": "number",
+    "unit": "currency",
+    "priority": "P1",
+    "applicability": "hardware",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "hardware.supply_chain",
+    "label": "供应链",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "hardware",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "hardware.manufacturing",
+    "label": "制造",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "hardware",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  }
+]

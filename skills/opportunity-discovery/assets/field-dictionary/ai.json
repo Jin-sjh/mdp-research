@@ -1,0 +1,68 @@
+[
+  {
+    "field_id": "ai.model",
+    "label": "模型",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "ai",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "ai.inference",
+    "label": "推理",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "ai",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "ai.data",
+    "label": "数据",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "ai",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "ai.evaluation",
+    "label": "评测",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "ai",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "ai.edge_cloud",
+    "label": "端云协同",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "ai",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "ai.service_cost",
+    "label": "服务成本",
+    "value_type": "number",
+    "unit": "currency",
+    "priority": "P1",
+    "applicability": "ai",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  }
+]

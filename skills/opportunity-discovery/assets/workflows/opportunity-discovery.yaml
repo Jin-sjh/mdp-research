@@ -1,0 +1,13 @@
+name: opportunity-discovery
+nodes:
+  stage-04:
+    skill: competitor-research
+    depends_on: []
+  stage-05:
+    skill: user-research
+    depends_on: []
+  stage-06:
+    skill: opportunity-discovery
+    depends_on:
+    - stage-04
+    - stage-05

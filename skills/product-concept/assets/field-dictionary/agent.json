@@ -1,0 +1,79 @@
+[
+  {
+    "field_id": "agent.perception",
+    "label": "感知",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "agent",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "agent.understanding",
+    "label": "理解",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "agent",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "agent.memory",
+    "label": "记忆",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "agent",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "agent.reasoning",
+    "label": "推理规划",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "agent",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "agent.execution",
+    "label": "执行",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "agent",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "agent.proactivity",
+    "label": "主动性",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "agent",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  },
+  {
+    "field_id": "agent.personalization",
+    "label": "个性化",
+    "value_type": "string",
+    "unit": null,
+    "priority": "P1",
+    "applicability": "agent",
+    "required_evidence": "Scoped original source; performance needs test conditions; unknown allowed",
+    "owner": "facts; insights belong to claims",
+    "version": 1
+  }
+]

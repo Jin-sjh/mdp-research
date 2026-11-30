@@ -1,0 +1,5 @@
+A list price USD99; vendor claims memory
+A other list price USD129
+B price USD149
+Repost of line1
+SYNTHETIC ONLY

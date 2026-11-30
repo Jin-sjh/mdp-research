@@ -1,0 +1,17 @@
+name: Bug or method issue
+description: Report reproducible code, research-method or host compatibility problems
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Runtime bug, Research method, Skill request, Host compatibility]
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and synthetic input
+      description: Include host/Python versions and actual output; remove private research.
+    validations:
+      required: true

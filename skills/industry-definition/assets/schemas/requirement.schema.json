@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "user_segment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenario_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "raw_expression": {
+      "type": "string",
+      "minLength": 1
+    },
+    "jtbd": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pain": {
+      "type": "string",
+      "minLength": 1
+    },
+    "frequency": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "intensity": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "current_solution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "payment_behavior": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sampling": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "partial",
+        "validated",
+        "conflicting",
+        "refuted"
+      ]
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "hypothesis_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Za-z0-9][A-Za-z0-9-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "user_segment",
+    "scenario_refs",
+    "raw_expression",
+    "jtbd",
+    "pain",
+    "frequency",
+    "intensity",
+    "current_solution",
+    "payment_behavior",
+    "sampling",
+    "status",
+    "scope",
+    "limitations",
+    "evidence_refs",
+    "hypothesis_refs"
+  ],
+  "additionalProperties": false
+}

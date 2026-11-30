@@ -1,0 +1,13 @@
+name: market-research
+nodes:
+  stage-01:
+    skill: industry-definition
+    depends_on: []
+  stage-02:
+    skill: industry-research
+    depends_on:
+    - stage-01
+  stage-03:
+    skill: market-segmentation
+    depends_on:
+    - stage-02

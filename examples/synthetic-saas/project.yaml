@@ -1,0 +1,35 @@
+schema_version: '1.0'
+project_id: MDP-SYNTHETIC
+name: SYNTHETIC saas
+objective: SYNTHETIC FIXTURE ONLY — compare hypothetical products, not real market
+  evidence
+locale: zh-CN
+geography: US
+as_of: '2026-11-30'
+workflow: competitor-only
+depth: standard
+extensions:
+- hardware
+- software
+- ai
+- wearable
+- agent
+- subscription
+limits:
+  max_products: 8
+  max_feedback_rounds: 2
+  max_retries: 2
+  max_sources_per_product: 20
+opportunity_weights:
+  user_value: 25
+  demand_intensity: 20
+  differentiation: 20
+  technical_feasibility: 15
+  business_value: 10
+  market_space: 10
+outputs:
+- markdown
+- json
+- xlsx
+thresholds: {}
+approval_owners: []

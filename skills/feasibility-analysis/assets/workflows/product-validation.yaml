@@ -1,0 +1,21 @@
+name: product-validation
+nodes:
+  stage-07:
+    skill: product-concept
+    depends_on: []
+  stage-08:
+    skill: feasibility-analysis
+    depends_on:
+    - stage-07
+  gate-01:
+    type: human-approval
+    depends_on:
+    - stage-08
+  stage-09:
+    skill: mvp-validation
+    depends_on:
+    - gate-01
+  gate-02:
+    type: human-approval
+    depends_on:
+    - stage-09

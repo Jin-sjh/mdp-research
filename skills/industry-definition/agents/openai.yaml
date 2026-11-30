@@ -1,0 +1,4 @@
+interface:
+  display_name: "行业定位"
+  short_description: "Evidence-led product research with traceable outputs"
+  default_prompt: "Use $industry-definition to research this question with evidence and explicit limitations."

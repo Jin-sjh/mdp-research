@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术与商业可行性"
+  short_description: "Evidence-led product research with traceable outputs"
+  default_prompt: "Use $feasibility-analysis to research this question with evidence and explicit limitations."

@@ -1,0 +1,5 @@
+name: competitor-only
+nodes:
+  stage-04:
+    skill: competitor-research
+    depends_on: []
