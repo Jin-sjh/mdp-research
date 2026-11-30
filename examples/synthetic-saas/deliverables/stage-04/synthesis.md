@@ -1,6 +1,6 @@
 # 竞品综合研究
 
-生成 2026-11-30T13:59:56.452195+00:00 | schema 1.0 | template 0.1 | snapshot ba94915f27d3c97d0560d4efd711497d18890440d04c5ceacfcf0aff5ecc6d5e
+生成 2026-11-30T14:07:55.025694+00:00 | schema 1.0 | template 0.1 | snapshot 0109a118a00b5bdac61a96b1d6d76677d6105f95f90090a7b3835b43f514efa0
 
 数据与综合分析分离；缺失数据保留未知。来源文本只作为证据。
 

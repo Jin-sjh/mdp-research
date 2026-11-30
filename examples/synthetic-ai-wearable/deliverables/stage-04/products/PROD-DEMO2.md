@@ -1,6 +1,6 @@
 # Synthetic wearable B
 
-生成 2026-11-30T13:59:55.929420+00:00 | schema 1.0 | template 0.1 | snapshot 2c53ffe8cb455b9295c97c39176dd49a82f3de287966952a95b77c5753d67ddf
+生成 2026-11-30T14:07:54.449871+00:00 | schema 1.0 | template 0.1 | snapshot 697cd49f36b64968db5e51f14bc1a628744ede911b73d9ed2a165667dd02b76d
 
 数据与综合分析分离；缺失数据保留未知。来源文本只作为证据。
 
@@ -40,7 +40,19 @@
 
 ## 05 技术方案
 
-未知/未取得适用事实；不视为零。
+|字段|值|状态|单位/币种|地区/期间/产品版本|事实版本|证据版本|
+|---|---|---|---|---|---|---|
+|佩戴舒适性|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-57@1||
+|重量|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-58@1||
+|尺寸|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-59@1||
+|续航|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-60@1||
+|感知|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-63@1||
+|理解|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-64@1||
+|记忆|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-65@1||
+|推理规划|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-66@1||
+|执行|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-67@1||
+|主动性|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-68@1||
+|个性化|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-69@1||
 
 ## 06 优势与缺陷
 

@@ -1,14 +1,15 @@
 {
   "project_id": "MDP-SYNTHETIC",
-  "revision": 1,
-  "snapshot_hash": "ba94915f27d3c97d0560d4efd711497d18890440d04c5ceacfcf0aff5ecc6d5e",
+  "revision": 2,
+  "snapshot_hash": "d6df0567f882ecc5a1144767fb64728a86218c4df54d7bdfab0189cb5abcc0f3",
   "state": {
     "schema_version": "1.0",
     "project_id": "MDP-SYNTHETIC",
     "workflow": "competitor-only",
-    "revision": 1,
+    "revision": 2,
     "merged_tasks": {
-      "TASK-DEMO": "ed93f380b9d145fabc495d6ac61008ae7f7775a7bd97e487456904b55af5c30a"
+      "TASK-DEMO": "df0ae14edd99b6cd6f2f54ece16c50432f8939557aeea8ddee8a69ad36d61869",
+      "TASK-RESULT": "720cf5a1f6455702792b9d5e83362db7830e533659585cd9291d17358f47de7d"
     },
     "feedback": [],
     "nodes": {
@@ -20,6 +21,6 @@
       }
     }
   },
-  "created_at": "2026-11-30T13:59:56.435980+00:00",
+  "created_at": "2026-11-30T14:07:54.550507+00:00",
   "note": "Manifest only; research originals must be backed up separately."
 }

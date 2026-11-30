@@ -4,8 +4,8 @@
   "workflow": "competitor-only",
   "revision": 2,
   "merged_tasks": {
-    "TASK-DEMO": "a648d932211c2f025556f3b3be4363c2188e960abe50a10633c41e509996cdb9",
-    "TASK-RESULT": "1bd10e3656c1e083005ffd274faff9c119e1e481de74fc8ce29f6a4667875736"
+    "TASK-DEMO": "df0ae14edd99b6cd6f2f54ece16c50432f8939557aeea8ddee8a69ad36d61869",
+    "TASK-RESULT": "720cf5a1f6455702792b9d5e83362db7830e533659585cd9291d17358f47de7d"
   },
   "feedback": [],
   "nodes": {

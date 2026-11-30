@@ -212,7 +212,9 @@ def make_fields():
                     owner="facts; insights belong to claims", version=1)
     emit(ASSETS / "field-dictionary/base.json", [field("base", *r) for r in base])
     for ns, rows in ext.items():
-        emit(ASSETS / f"field-dictionary/{ns}.json", [field(ns, *r.split(":"), "P1") for r in rows])
+        required = {"wearable": {"wearing_comfort", "weight", "dimensions", "battery_life"},
+                    "agent": {"perception", "understanding", "memory", "reasoning", "execution", "proactivity", "personalization"}}
+        emit(ASSETS / f"field-dictionary/{ns}.json", [field(ns, *r.split(":"), "P0" if r.split(":")[0] in required.get(ns, set()) else "P1") for r in rows])
     mapping = "# Appendix B migration\n\nAll original rows mapped; grouped rows split into atomic facts.\n\n"
     for ns in ["base", *ext]:
         for f in json.loads((ASSETS / f"field-dictionary/{ns}.json").read_text()):
