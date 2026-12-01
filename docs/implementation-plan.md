@@ -1,3 +1,5 @@
+> Historical implementation proposal. Current installation guidance is in README.md/README.zh-CN.md. The rights holder selected PolyForm Noncommercial 1.0.0 on 2026-12-01; MIT examples below are historical proposals, not the current grant. LICENSE is authoritative.
+
 # MDP Research Skills：GitHub 开源项目实施方案
 
 > 版本：Implementation Plan v1.0 | 目标发布版本：v0.1.0-alpha → v0.1.0

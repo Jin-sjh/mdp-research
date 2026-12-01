@@ -1,120 +1,326 @@
-# MDP Research Skills
+<p align="center"><img src="docs/assets/logo.svg" width="72" height="72" alt="MDP Research monogram" /></p>
 
-Evidence-led 0→1 product research: **one coordinator, nine stage skills, two shared skills**.
-This is a working **0.1.0-alpha.1** implementation, not a hosted agent or an autonomous research service.
+# MDP Research
 
-[中文说明](README.zh-CN.md) · [Quick start](docs/getting-started.md) · [Status](docs/progress.md)
+**Twelve composable Agent Skills for evidence-led product research, from an open question to a product decision.**
 
-Private source repository: https://github.com/Jin-sjh/mdp-research
+[中文说明](README.zh-CN.md) · [Install](#install) · [First task](#first-task) · [12 Skills](#skills) · [Architecture](#architecture) · [Detailed guide](docs/skills-guide.md)
+
+<p>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Jin-sjh.mdp-research&amp;left_text=visitors&amp;left_color=gray&amp;right_color=blue" alt="Third-party README badge views" />
+  <a href="https://github.com/Jin-sjh/mdp-research/stargazers"><img src="docs/assets/badges/stars.svg" alt="Stars, dated snapshot" /></a>
+  <a href="LICENSE"><img src="docs/assets/badges/license.svg" alt="PolyForm Noncommercial 1.0.0" /></a>
+  <a href="https://github.com/Jin-sjh/mdp-research/commits/main"><img src="docs/assets/badges/last-commit.svg" alt="Last commit, dated snapshot" /></a>
+  <a href="CONTRIBUTING.md"><img src="docs/assets/badges/prs.svg" alt="PRs welcome" /></a>
+  <a href="#skills"><img src="docs/assets/badges/skills.svg" alt="12 MDP Skills" /></a>
+  <a href="pyproject.toml"><img src="docs/assets/badges/python.svg" alt="Python 3.11+ for deterministic tools" /></a>
+</p>
+
+<p align="center"><img src="docs/assets/cover.png" width="1200" alt="MDP Research — Evidence to decisions." /></p>
+
+**MDP = Market → Demand → Product.** The suite gives your existing Agent research methods,
+input/output contracts, templates and evidence rules. It helps product managers, founders and
+innovation teams investigate markets, competing solutions, user needs and product opportunities.
+
+**Your Agent performs the research. Skills explain the method. Python performs fixed operations
+when called.** Install the packages in `skills/`, then describe a task in natural language.
+This is not a standalone chat application or an LLM server; you do not start a Python process
+to make it think or search. The complete structured workflow uses bundled tools for state,
+validation and derived reports.
+
+> **Status:** `0.1.0-alpha.1`; private repository, authorized GitHub access required.
+> Search, models, file access and tool permissions come from your host Agent. No model API,
+> search service, web UI or always-running Agent Runtime is bundled.
+
+## What it helps you decide
+
+| Your question | Entry | Expected result |
+|---|---|---|
+| Which direction deserves research? | `mdp-research` | Scoped plan, workflow and evidence gaps |
+| What do these products actually do? | `competitor-research` | Dossiers, comparable capabilities and supply-side hypotheses |
+| Do users really have this problem? | `user-research` | Scoped JTBD, scenarios, current behavior and demand evidence |
+| Which unmet needs deserve an experiment? | `opportunity-discovery` | Coverage, score bounds, evidence and hard risks |
+| Should we commit to development? | `feasibility-analysis` + `mvp-validation` | Feasibility, experiment records and a human-review brief |
+
+A narrow product comparison can start directly at its specialist; it does not require all nine stages.
+
+<a id="install"></a>
+## Install the Skills
+
+### Ask your Agent to install them
+
+Paste this into your Agent. It requests **Skill installation**, not merely a source clone:
+
+```text
+Install the MDP Research Skill suite from https://github.com/Jin-sjh/mdp-research
+for this project using the host's supported Skill installation mechanism.
+Installable packages are the 12 directories under skills/; src/ is authoring source.
+Install all 12 for the complete workflow, and confirm their names and locations.
+Cloning alone is not installation. If private-repository access is missing, report
+the authentication requirement without asking for passwords or tokens in chat.
+Then use mdp-research for this task: [my research objective].
+```
+
+For one specialist, ask to install `competitor-research` from the same source, then give it
+the product-comparison task. Repository access must already be available through Git,
+GitHub CLI or SSH. Review the installed instructions and permissions like any repository-sourced skill.
+
+### Or use Skills CLI
+
+Run from the project where you want the skills available; Node.js/npm is needed for `npx`:
+
+```bash
+# Discover names without installing
+npx skills add Jin-sjh/mdp-research --list
+
+# Install the suite; select a host when prompted
+npx skills add Jin-sjh/mdp-research --skill '*'
+
+# Or only one skill
+npx skills add Jin-sjh/mdp-research --skill competitor-research
+```
+
+Explicit host targets:
+
+```bash
+npx skills add Jin-sjh/mdp-research --skill '*' --agent qoder
+npx skills add Jin-sjh/mdp-research --skill '*' --agent codex
+npx skills add Jin-sjh/mdp-research --skill '*' --agent claude-code
+```
+
+Default scope is the current project. Add `-g` for user-wide installation; use `--copy` for
+copies instead of symlinks. Qoder CN uses `qoder-cn`. See the official [CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
+and [host targets](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
+Installing makes instructions/resources discoverable; it does not supply a model or network tools.
+Python dependencies are only needed when the bundled utilities are used; full structured runs use them.
+
+<a id="first-task"></a>
+## Give the Agent its first research task
+
+**Explore an opportunity:**
+
+```text
+Use mdp-research to explore AI wearable opportunities for knowledge workers.
+Scope: China and the US; state the observation date. First define the decision and
+boundaries, then research supply and user demand independently. Deliver opportunities,
+counterevidence and a minimal validation plan. Preserve unknown revenue and untested
+capabilities. Obtain actual human authorization before experiments or product initiation.
+```
+
+**Compare products only:**
+
+```text
+Use competitor-research to compare [product A] and [product B] in [market/version].
+Produce dossiers, a comparable matrix and transferable-capability analysis.
+Separate vendor claims from measurement, unknown revenue from zero, and inferred
+demand from real user evidence. Do not run the complete nine-stage workflow.
+```
+
+The Agent loads the skill, uses available search/read tools, records evidence, reasons and
+writes the analysis. It calls utilities when appropriate. Missing tools or evidence must
+produce an explicit gap/partial result, not fabricated experiments or completed checks.
+
+### What should happen next
+
+The Agent should clarify the decision, scope, materials, intended outputs and workspace;
+choose a specialist or complete workflow; then read/search and analyze. Creating a folder
+or running init alone is not completed research. You can ask it to present a short plan first.
+
+Ask for the actual output paths. Structured outputs live in the research workspace, not the
+Skill installation: `deliverables/stage-04/products/`, `deliverables/stage-04/synthesis.md`,
+`deliverables/competitors.xlsx`, `evidence/`, `data/facts.jsonl`, `analysis/` and `state.json`.
+Only actually generated files count as delivery; manual-mode paths must be reported explicitly.
+
+```text
+Use mdp-research to continue workspace [actual path]. Read state, reference versions and
+checkpoints, inspect stale results/conflicts/blockers, then continue the next task without
+repeating valid completed work.
+```
+
+For a change, say “Add product C in the same scope, refresh affected comparisons and claims,
+and preserve prior revisions.” You can constrain the work to desktop research and keep
+unverified needs hypothetical instead of running interviews or paid experiments.
+
+## See the deliverables
+
+<img src="docs/assets/outputs.svg" width="1200" alt="Synthetic outputs: conflicting USD99/129 prices, unknown revenue, score bounds 61–77 and 80% scored-weight coverage" />
+
+This is an illustrative view of committed synthetic fixtures and the scoring test vector,
+not an app screenshot or real market evidence.
+
+| Deliverable | Contents | Actual example/template |
+|---|---|---|
+| Product dossier | 11 modules: overview, company, needs, design, tech, strengths/limits, business, market validation, moat, ideas, sources | [Synthetic A](examples/synthetic-ai-wearable/deliverables/stage-04/products/PROD-DEMO1.md) |
+| Competitor workbook | Five sheets: basics; positioning/functions; technology; business/market; advantages/ideas | [XLSX](examples/synthetic-ai-wearable/deliverables/competitors.xlsx) |
+| Synthesis | 12 sections covering supply, tradeoffs, mechanisms, transfer and hypotheses | [Synthetic synthesis](examples/synthetic-ai-wearable/deliverables/stage-04/synthesis.md) |
+| Opportunities | Requirement coverage, score bounds, independent evidence/risks and four export views | [Opportunity SOP](skills/opportunity-discovery/references/sop.md) |
+| Validation | Concepts, feasibility, pre-registered experiments and Gate briefs | [Experiment template](skills/mvp-validation/assets/templates/experiment.md) |
+
+## Nine stages, with scoped entry points
+
+<img src="docs/assets/workflow.svg" width="1200" alt="Nine-stage workflow, independent supply/demand tracks and two human Gates" />
+
+04/05 keep independent data and exchange hypotheses or substitutes; 06 joins reviewed snapshots.
+The host may run tracks serially if parallelism is unavailable. The diagram shows logical
+relationships, not Python automatically launching Agents. Gate 1 authorizes bounded exploration;
+Gate 2 authorizes formal development. A score cannot override hard Fail; insufficient evidence
+calls for further validation. Actual decisions belong to humans.
+
+<a id="skills"></a>
+## The 12 Skills and their contracts
+
+One coordinator selects scope, nine specialists own stages, two shared skills verify and present.
+Every package is independently installable; these are not twelve always-running Agents.
+
+| Skill | When / inputs | Work it owns | Outputs / handoff |
+|---|---|---|---|
+| [mdp-research](skills/mdp-research/SKILL.md) | Objective or existing workspace | Route, inspect state, resume, checkpoint and coordinate | Plan, stage status and next tasks; specialists do the research |
+| [industry-definition](skills/industry-definition/SKILL.md) | Unclear industry; idea/problem | Perspectives, inclusions/exclusions, geography, time and decision | Scope and industry records → 02/03 |
+| [industry-research](skills/industry-research/SKILL.md) | Need context; defined scope | PEST, actual/forecast size, industry/value chains, trends and risk | Industry report and scoped market facts → 03/08 |
+| [market-segmentation](skills/market-segmentation/SKILL.md) | Need a track; market context/resources | Segments, TAM/SAM/SOM, attractiveness and capability fit | Tracks, selection rationale and samples → 04/05 |
+| [competitor-research](skills/competitor-research/SKILL.md) | Compare solutions; scope/candidates | Discover substitutes, extract facts, compare compatible metrics, synthesize supply | Dossiers, five sheets, synthesis, capabilities and demand hypotheses → 05/06/07 |
+| [user-research](skills/user-research/SKILL.md) | Need demand evidence; users/materials/question | Sampling, feedback/interviews, JTBD, behavior, costs and counterexamples | Scoped requirements/scenarios/status → 06; substitutes → 04 |
+| [opportunity-discovery](skills/opportunity-discovery/SKILL.md) | Need a shortlist; supply + demand | Coverage, gaps, value scores, independent evidence and hard risks | Opportunity pool, intervals, validation priorities → 07/08 |
+| [product-concept](skills/product-concept/SKILL.md) | Need a concept; opportunities/requirements | ICP, value proposition, competing forms, interactions, MVP boundary | Concepts, alternatives and hypotheses → 08/09 |
+| [feasibility-analysis](skills/feasibility-analysis/SKILL.md) | Need feasibility; concepts/resources | Architecture/PoC, engineering/BOM, economics, sensitivity and risk | Feasibility, assumptions and Gate 1 brief → authorized validation |
+| [mvp-validation](skills/mvp-validation/SKILL.md) | Need experiment/initiation evidence; concepts/hypotheses | Pre-register, analyze actual observations, update assumptions, prepare Gate 2 | Experiment plans/results and recommendations; no fabricated approval |
+| [evidence-verification](skills/evidence-verification/SKILL.md) | Any important fact/claim | Original support, independence, scope, contradictions, grades and falsifiers | Verification findings, limits and evidence-gap tasks |
+| [research-reporting](skills/research-reporting/SKILL.md) | Need outputs; facts/analysis | Derive data views, preserve provenance and protect edited reports | Versioned Markdown/XLSX linked to source snapshots |
+
+Competitor research cannot certify demand; reporting cannot manufacture facts; the coordinator
+cannot approve a budget. Full prompts, inputs, boundaries and handoffs: [Skills guide](docs/skills-guide.md)
+and [中文详解](docs/skills-guide.zh-CN.md).
+
+<a id="architecture"></a>
+## Who does what
+
+<img src="docs/assets/architecture.svg" width="1200" alt="The host Agent reads Skills, calls Python and requests human review; evidence, facts, analysis and deliverables remain separate" />
+
+| Owner | Responsibility | Boundary |
+|---|---|---|
+| **Agent** | Search, read, reason, compare, compose and choose steps | Uses the host's actual tools/permissions |
+| **Skills** | Methods, contracts, templates and review criteria | Instructions/resources, not an executable Agent |
+| **Python** | Initialize, validate, compute, merge, track state and export | No model calls or automatic source-truth judgment |
+| **Human** | Values/weights, review, actual experiments and Gate decisions | Local approval records do not authenticate identity |
+
+The Agent judges a score from evidence; Python computes its bounds. Python checks that a
+reference exists; a reviewer checks whether it supports the claim. `mdp.py next` lists eligible
+work; it does not call the next Skill or start research.
+
+## Six workflow modes
+
+| Mode | Included work |
+|---|---|
+| `full-research` | 01–03 → 04/05 → 06–08 → Gate 1 → 09 → Gate 2 |
+| `market-research` | 01–03 |
+| `competitor-only` | 04; explicit scope, no fictitious prior-stage completion |
+| `user-only` | 05 |
+| `opportunity-discovery` | 04/05 → 06 |
+| `product-validation` | Valid external opportunity inputs → 07/08 → Gate 1 → 09 → Gate 2 |
+
+## Evidence before polish
+
+- Preserve original evidence → versioned facts → analysis → derived reports.
+- Record region, period, version, units/currency and exact references; do not mix incompatible metrics.
+- Keep unknown, not disclosed, conflicting and N/A explicit; none is an invented zero.
+- Separate vendor claims, measurements, inferences and hypotheses; give material claims limits and falsifiers.
+- Keep value, E0–E5 evidence and hard risks independent. Bounds are not confidence intervals.
+- Never fabricate interviews, paid behavior, experiments or human approval.
+
+Revision checks, conflict retention, checkpoints and stale flags help preserve a structured
+workspace. They do not establish factual truth. [Architecture details](docs/architecture.md).
+
+## Tool setup for structured work
+
+Fixed utilities need Python 3.11+. Each installed package includes a `requirements.txt`;
+ask the Agent to inspect it and, with appropriate approval, install those dependencies
+into the Python environment it actually uses. A source-project clone is not required.
+
+An independently installed skill carries its own scripts, schemas and templates; no neighboring
+source clone is required. If dependencies are missing, use the documented manual fallback and
+mark validation/export incomplete. Full structured workflow checks still require the tools.
+See the [workspace guide](docs/getting-started.md) for configuration, state and recovery.
+
+<details>
+<summary>Python reference — file/data tools, not research startup commands</summary>
+
+| Command | Fixed operation |
+|---|---|
+| `init` / `next` | Create a workspace / list eligible or blocked work |
+| `validate` | Check schemas, exact references, scope and completion prerequisites |
+| `merge` / `checkpoint` | Idempotently merge staged tasks / record state and hashes |
+| `score` | Compute six-dimensional bounds and scored-weight coverage |
+| `render` / `export` | Derive Markdown / Excel from existing records |
+| `transition` / `recover` / `feedback` | Update state / roll back interrupted writes / manage bounded feedback |
+| `import-approval` | Human-run import of an actual decision, never Agent-generated authorization |
+
+Use the installed package's `scripts/mdp.py --help` and an explicit `--project` path.
+
+</details>
+
+## If you get stuck
+
+| Symptom | Next step |
+|---|---|
+| Repository not found | Confirm access to this private repository, then check Git/gh/SSH authentication; never put a token in the URL. |
+| Source cloned but skill not recognized | Install it into the host-supported location and verify the installed SKILL.md/resources are readable. |
+| Coordinator cannot find specialists | Install the suite; the coordinator does not auto-install eleven other packages. |
+| A Python command finishes without research | init/next/etc. are utilities; give the host Agent a natural-language task after installing. |
+| ModuleNotFoundError | Review the installed requirements.txt and prepare the environment actually used by the host. |
+| Plan only, partial or blocked | Read the specific evidence/tool/authorization gap; missing experiments cannot become completed results. |
+| Unknown or conflicting values | Preserve them and seek evidence; never fill fabricated defaults. |
+| Valid schema, doubtful conclusion | Ask evidence-verification to check original-source support and counterexamples. |
+
+## Verification and development
+
+Deterministic CI has passed on **Linux/Windows × Python 3.11/3.12**. The baseline includes 72
+tests for contracts, unknowns/conflicts, scope, scoring, state/approvals, paths, exports, isolation
+and encoding. Two host-Agent behavior tasks were observed, not a statistical success rate.
+Latest scope/results: [Actions](https://github.com/Jin-sjh/mdp-research/actions),
+[platform record](docs/platform-support.md), [installation verification](docs/installation-verification.md).
+
+Skills CLI has found exactly 12 skills from the private repository. Installer file-copy tests
+and actual host/model behavior tests are separate checks; do not infer one from the other.
+
+<details>
+<summary>Maintainers: clone and rebuild the source</summary>
 
 ```bash
 gh repo clone Jin-sjh/mdp-research
 cd mdp-research
-```
-
-Repository access requires an authorized GitHub account. Public release and license selection remain pending.
-
-The host agent performs research and analysis. Portable Python tools preserve evidence,
-validate structured records, calculate opportunity scores, manage file state and derive reports.
-Missing evidence remains unknown. Supply-side hypotheses never become validated demand automatically.
-
-## Installation
-
-Python 3.11+ is required for deterministic tools. Review and install dependencies explicitly:
-
-```bash
 python -m pip install -e ".[dev]"
-```
-
-Each `skills/<name>` is self-contained. Install the chosen folder through your host's skill
-installation mechanism. `src/skills` contains authoring templates and is not an installation target.
-After a remote repository is published, Skills CLI distribution can be checked with
-`npx skills add OWNER/mdp-research --list`; OWNER is a placeholder. This distribution path has
-**not** been tested here. No public repository has been created.
-
-## First task
-
-```text
-Use competitor-research to compare these two products. Preserve unknown revenue,
-conflicting prices and vendor-only claims. Produce product reports and a comparison
-view. Keep inferred demand separate from user evidence.
-```
-
-For a fresh workspace, edit a copy of `skills/mdp-research/assets/templates/project.yaml`, then:
-
-```bash
-python skills/mdp-research/scripts/mdp.py init --project ../my-research --config my-config.yaml
-python skills/mdp-research/scripts/mdp.py next --project ../my-research
-```
-
-An existing offline synthetic example can be inspected without calling any model:
-
-```bash
-python skills/competitor-research/scripts/mdp.py validate --project examples/synthetic-ai-wearable
-python skills/competitor-research/scripts/mdp.py export --project examples/synthetic-ai-wearable --view competitors --format xlsx
-```
-
-All example products, user statements, observations and approvals are **synthetic** and cannot
-support real-world investment, market or product conclusions.
-
-## Skills
-
-| Skill | Responsibility |
-|---|---|
-| mdp-research | Scope, route, resume, coordinate and checkpoint |
-| industry-definition | Industry and research boundaries |
-| industry-research | Macro market, PEST, industry and value chains |
-| market-segmentation | Segments, TAM/SAM/SOM and capability fit |
-| competitor-research | Product discovery, 11-section reports, five sheets, synthesis |
-| user-research | Sampling, original feedback, JTBD and scoped requirements |
-| opportunity-discovery | Supply/demand gaps, scores, evidence and hard risks |
-| product-concept | ICP, value propositions, alternative forms and boundaries |
-| feasibility-analysis | Technical/engineering/business models and Gate 1 preparation |
-| mvp-validation | Pre-registered experiments, actual results and Gate 2 recommendations |
-| evidence-verification | Original-source support, provenance, contradictions and falsifiers |
-| research-reporting | Derived Markdown and Excel with versioned provenance |
-
-## Workflow
-
-Six entry points: full research, market research, competitor only, user only,
-opportunity discovery and product validation. Stage 04 and 05 are independent branches,
-joining at Stage 06. Feedback does not create circular DAG dependencies.
-
-Gate 1 authorizes bounded exploration; Gate 2 authorizes full development. Skills prepare
-recommendations. Humans make and import actual decisions. Local file checks cannot authenticate
-human identity or prevent a host from editing files directly.
-
-## Data and tools
-
-Evidence → versioned facts → claims/analysis → derived deliverables. JSONL facts remain the
-metric source of truth; Excel is a view. Unknown, not disclosed, conflicting and N/A values are null.
-Exact reference versions, source scope, counterevidence and falsifiers are retained.
-
-`mdp.py --help` lists init, next, validate, merge, transition, checkpoint, score, render,
-export, import-approval, recover and feedback. Runtime has no model or network calls.
-Resource paths resolve from the installed skill, not from the current working directory.
-
-## Development and limitations
-
-```bash
 python scripts/build_skills.py
 python scripts/validate_skills.py
+python scripts/check_generated.py
 python -m ruff check .
 python -m pytest -q
 ```
 
-Only generated packages under `skills/` contain discoverable SKILL.md files. The offline
-build uses the manifest and rejects path traversal/symlinks. See [architecture](docs/architecture.md).
+Author `src/skills/*/SKILL.md.in` and `src/shared/`; `skills/` is generated distribution output.
+Keep real research in a separate workspace. See [contributing](CONTRIBUTING.md),
+[progress](docs/progress.md), and [visual maintenance](docs/visual-design.md).
 
-Verified here: local Linux/Python 3.12 deterministic tests, isolated package execution and two
-host-agent behavior tasks. GitHub CI has now passed on Linux/Python 3.11 and 3.12. Its initial Windows run exposed
-a legacy-encoding issue; explicit UTF-8 handling and a regression test have been added.
-Check the repository Actions results for the current Windows matrix status. Skills CLI and
-external Claude Code/Codex CLI installation/trigger/resume tests remain unverified.
-Schema validation is not verification of factual truth. The renderer emits deterministic data and
-recorded claims; the host must write substantive synthesis into the analysis layer.
+</details>
 
 ## License and publication
 
-No public publication or license grant has been authorized. MIT is a proposal in the implementation
-plan, **not** an applied license. See LICENSE and the release blockers in docs/progress.md.
+**Noncommercial use under [PolyForm Noncommercial 1.0.0](LICENSE). Commercial use outside
+that license's permissions requires separate written authorization from the rights holder.**
+
+Read the exact purpose/organization provisions in LICENSE. For commercial terms see
+[COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) and contact [Jin-sjh](https://github.com/Jin-sjh).
+These are commercially restricted source terms, not MIT/Apache-2.0 or an unrestricted open-source
+grant. Third-party materials retain their own terms. The repository remains private; no public
+release is implied by the license change.
+
+## Presentation and badge provenance
+
+The cover is original AI-generated brand art. Diagrams are editable SVGs based on the actual
+workflow and synthetic fixtures. The introduction → visual examples → installation → usage
+structure was inspired by [Hallmark](https://github.com/Nutlope/hallmark); no Hallmark artwork,
+screenshots or code were copied.
+
+Stars/commit badges are [dated authenticated snapshots](docs/assets/badges/snapshot.json), not
+live claims, so they work in this private repository. The visitors badge counts third-party
+image requests from this integration, not GitHub's official unique visitors. Refresh instructions
+and asset sources: [visual design](docs/visual-design.md).

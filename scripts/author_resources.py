@@ -301,7 +301,7 @@ for each material claim. Keep subjective weights separate from facts; the user d
     text(ASSETS / "templates/experiment.md", "# 实验（计划与实际分开）\n\n" +
          "\n\n".join(f"## {s}\n\n" for s in ["HYP与CON引用", "对象与采样", "预登记时间及版本", "成功/失败阈值", "方法与周期", "预算与停止条件", "实际授权引用", "原始观测及异常", "结论、反证与局限", "后续行动"]))
     emit(ROOT / "packaging/skills-manifest.json", {s[0]: {"source": f"src/skills/{s[0]}",
-         "shared": ["references/evidence-policy.md", "references/workspace-protocol.md", "references/appendix-mapping.md", "assets", "scripts"]} for s in ALL})
+         "shared": ["references/evidence-policy.md", "references/workspace-protocol.md", "references/appendix-mapping.md", "assets", "scripts", "LICENSE", "NOTICE", "COMMERCIAL-LICENSE.md", "requirements.txt"]} for s in ALL})
     decisions = methodology.split("### 1.4 八项设计决策", 1)[1].split("## 二、", 1)[0]
     text(ROOT / "framework/design-decisions.md", "# D01–D08\n\n" + decisions)
     text(ROOT / "framework/research-principles.md", "# Research principles\n\n" + policy)

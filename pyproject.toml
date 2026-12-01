@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "mdp-research"
 version = "0.1.0a1"
 description = "Evidence-led product research Agent Skills and offline workspace tools"
+license = {file = "LICENSE"}
 requires-python = ">=3.11"
 dependencies = ["jsonschema>=4.23,<5", "PyYAML>=6,<7", "Jinja2>=3.1.6,<4", "openpyxl>=3.1.5,<4"]
 

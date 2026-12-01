@@ -73,3 +73,21 @@ the runtime CLI emits UTF-8, and tests decode CLI output explicitly. Added an en
 regression test, rebuilt the twelve distribution packages, and ran local lint and tests:
 **71 passed** on Linux/Python3.12. The corrective CI matrix is tracked in repository Actions.
 Public release, license selection and external host installation Evals remain pending.
+
+
+## 2026-12-01 — Skill-first onboarding, visuals and commercial terms
+
+Rebuilt English/Chinese READMEs around installation and natural-language use, with complete per-skill contracts,
+first-task/output/resume/troubleshooting guidance and detailed Skills guides. Added an original generated cover,
+editable logo, architecture/workflow/synthetic-output diagrams and truthful dated metric badges. Hallmark was
+used as an information-organization reference, without copying its artwork or code.
+
+The owner explicitly requested commercial authorization terms: adopted the unchanged official PolyForm
+Noncommercial 1.0.0 text, NOTICE and a separate commercial-licensing route. All twelve distribution packages
+now carry the terms, notice, commercial guide and runtime requirements. The earlier license-selection blocker
+is resolved; public visibility/release authorization is separate and has not been given.
+
+Skills CLI 1.9.1 discovered exactly twelve skills from authenticated GitHub access; isolated local source tests
+installed one skill to the Qoder target and all twelve to the Codex target. The copied Qoder package validated
+the synthetic workspace successfully. Actual Qoder/Codex model triggering is not inferred from installation.
+Local deterministic validation, lint and tests passed: 72 tests. See installation-verification.md and visual-design.md.

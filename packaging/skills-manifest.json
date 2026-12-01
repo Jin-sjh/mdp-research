@@ -6,7 +6,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   },
   "industry-definition": {
@@ -16,7 +20,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   },
   "industry-research": {
@@ -26,7 +34,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   },
   "market-segmentation": {
@@ -36,7 +48,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   },
   "competitor-research": {
@@ -46,7 +62,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   },
   "user-research": {
@@ -56,7 +76,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   },
   "opportunity-discovery": {
@@ -66,7 +90,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   },
   "product-concept": {
@@ -76,7 +104,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   },
   "feasibility-analysis": {
@@ -86,7 +118,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   },
   "mvp-validation": {
@@ -96,7 +132,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   },
   "evidence-verification": {
@@ -106,7 +146,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   },
   "research-reporting": {
@@ -116,7 +160,11 @@
       "references/workspace-protocol.md",
       "references/appendix-mapping.md",
       "assets",
-      "scripts"
+      "scripts",
+      "LICENSE",
+      "NOTICE",
+      "COMMERCIAL-LICENSE.md",
+      "requirements.txt"
     ]
   }
 }

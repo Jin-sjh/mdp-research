@@ -6,4 +6,5 @@ Keep real research, interview transcripts, credentials and paid third-party repo
 outside this repository. Use synthetic fixtures for tests and examples.
 Run build, validate, ruff, pytest after material changes. Never describe schema
 checks as verification of factual truth. Never forge experiments or human approvals.
-Do not create a public remote, publish, or choose a license on behalf of the owner.
+Retain the selected PolyForm Noncommercial 1.0.0 terms and commercial authorization route.
+Change licensing or publish/make the repository public only on explicit instruction from the rights holder.

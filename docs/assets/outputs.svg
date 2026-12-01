@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="604" viewBox="0 0 1240 604" role="img" aria-labelledby="title desc">
+<title id="title">Synthetic research outputs</title><desc id="desc">Illustrative view of the committed synthetic product fixtures and scoring test vector. This is not a screenshot of an app or real market research.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#708b91"/></marker></defs>
+<rect width="1240" height="604" rx="22" fill="#f6f9f8"/>
+<text x="48" y="58" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#172b36">What the output looks like</text>
+<text x="48" y="90" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#566d77">Illustrative view of synthetic fixtures. No real product, interview or market claim.</text>
+<rect x="48" y="124" width="550" height="156" rx="14" fill="#d9f4ec" stroke="#a9d9cb"/>
+<text x="70" y="158" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#087f69">Product A · preserve the disagreement</text>
+<text x="70" y="189" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Quoted prices: USD 99 / 129 · conflict retained</text>
+<text x="70" y="214" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Revenue: not disclosed, not zero</text>
+<text x="70" y="239" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Memory: vendor claim, performance untested</text>
+<rect x="642" y="124" width="550" height="156" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="664" y="158" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">Product B · keep missing data visible</text>
+<text x="664" y="189" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Listed price: USD 149</text>
+<text x="664" y="214" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Revenue: unknown</text>
+<text x="664" y="239" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">No invented usage, retention or profitability</text>
+<text x="48" y="333" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#172b36">A score with unknowns stays an interval</text>
+<rect x="48" y="358" width="1144" height="112" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="80" y="406" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#087f69">61–77</text>
+<text x="80" y="443" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#566d77">value-score bounds</text>
+<text x="432" y="406" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#087f69">80%</text>
+<text x="432" y="443" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#566d77">scored-weight coverage</text>
+<text x="814" y="406" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#087f69">E0–E5</text>
+<text x="814" y="443" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#566d77">evidence assessed separately</text>
+<text x="48" y="514" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#566d77">Test vector: 4 / 4 / 3 / 3 / unknown / unknown. Bounds are not a confidence interval.</text>
+<text x="48" y="554" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172b36">Outputs: 11-module product reports · five-sheet comparison · 12-section synthesis</text>
+</svg>

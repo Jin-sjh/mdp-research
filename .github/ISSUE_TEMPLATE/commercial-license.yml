@@ -1,0 +1,27 @@
+name: Commercial licensing request
+description: Request separate written terms for a commercial use
+title: "[Licensing] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "Read LICENSE and COMMERCIAL-LICENSE.md first. A request is not an authorization. Do not include secrets or confidential customer details."
+  - type: textarea
+    id: intended-use
+    attributes:
+      label: Intended use
+      description: Describe the product, service or research purpose.
+    validations:
+      required: true
+  - type: dropdown
+    id: distribution
+    attributes:
+      label: Deployment or distribution
+      options: [Internal deployment, Hosted service, Product integration, Redistribution, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Expected scope and contact route
+      description: Approximate scale and a public contact route; avoid private information.

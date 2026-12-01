@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="820" viewBox="0 0 1240 820" role="img" aria-labelledby="title desc">
+<title id="title">Agent, Skills, tools and research data</title><desc id="desc">The host agent owns research; skills supply methods; Python performs deterministic operations; humans approve Gates. Four distinct data layers preserve provenance.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#708b91"/></marker></defs>
+<rect width="1240" height="820" rx="22" fill="#f6f9f8"/>
+<text x="48" y="58" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#172b36">The Agent researches. The toolkit keeps it accountable.</text>
+<text x="48" y="90" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#566d77">Research judgment and deterministic processing have different owners.</text>
+<rect x="48" y="124" width="1144" height="118" rx="14" fill="#d9f4ec" stroke="#a9d9cb"/>
+<text x="70" y="158" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#087f69">Host Agent</text>
+<text x="70" y="189" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Understands the question · searches and reads sources · synthesizes · proposes decisions</text>
+<text x="70" y="214" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Uses the tools and permissions provided by the host. MDP does not supply an LLM runtime.</text>
+<path d="M220 242 L220 292" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="220" y="271" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#566d77">reads methods</text>
+<path d="M620 242 L620 292" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="620" y="271" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#566d77">calls tools</text>
+<path d="M1020 242 L1020 292" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="1020" y="271" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#566d77">requests review</text>
+<rect x="48" y="302" width="352" height="170" rx="14" fill="#d9f4ec" stroke="#a9d9cb"/>
+<text x="70" y="336" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#087f69">12 composable Skills</text>
+<text x="70" y="367" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Scope and research SOPs</text>
+<text x="70" y="392" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Evidence and output contracts</text>
+<text x="70" y="417" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Scoped tasks or nine stages</text>
+<rect x="444" y="302" width="352" height="170" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="466" y="336" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">Python utilities</text>
+<text x="466" y="367" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Initialize · validate · score</text>
+<text x="466" y="392" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Track state · export views</text>
+<text x="466" y="417" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">No LLM or search API calls</text>
+<rect x="840" y="302" width="352" height="170" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="862" y="336" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">Human decisions</text>
+<text x="862" y="367" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Review high-impact conclusions</text>
+<text x="862" y="392" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Authorize exploration at Gate 1</text>
+<text x="862" y="417" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Authorize development at Gate 2</text>
+<path d="M620 472 L620 518" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="48" y="546" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#172b36">One project workspace, four distinct layers</text>
+<rect x="48" y="576" width="256" height="136" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="70" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">Evidence</text>
+<text x="70" y="641" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Sources and originals</text>
+<text x="70" y="666" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Dates, locators, origins</text>
+<rect x="344" y="576" width="256" height="136" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="366" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">Facts</text>
+<text x="366" y="641" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Scoped, versioned records</text>
+<text x="366" y="666" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Single metric source</text>
+<rect x="640" y="576" width="256" height="136" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="662" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">Analysis</text>
+<text x="662" y="641" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Claims and hypotheses</text>
+<text x="662" y="666" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Support, limits, falsifiers</text>
+<rect x="936" y="576" width="256" height="136" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="958" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">Deliverables</text>
+<text x="958" y="641" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Markdown and Excel</text>
+<text x="958" y="666" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Derived views, not new facts</text>
+<path d="M308 644 L338 644" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M604 644 L634 644" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M900 644 L930 644" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="48" y="763" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#566d77">Checks can verify a reference exists. Source review must verify that it supports the claim.</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1090" viewBox="0 0 1240 1090" role="img" aria-labelledby="title desc">
+<title id="title">MDP nine-stage research workflow</title><desc id="desc">Stages 1–3 establish market context. Independent supply and demand tracks join in stage 6. Concept and feasibility work precede Gate 1, MVP observations precede Gate 2. Gates require actual human decisions.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#708b91"/></marker></defs>
+<rect width="1240" height="1090" rx="22" fill="#f6f9f8"/>
+<text x="48" y="58" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#172b36">From a question to a defensible product decision</text>
+<text x="48" y="90" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#566d77">Start at the scope you need. A single-product task does not require all nine stages.</text>
+<rect x="48" y="124" width="352" height="110" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="70" y="158" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">01 · Define scope</text>
+<text x="70" y="189" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Industry, boundary, decision</text>
+<rect x="444" y="124" width="352" height="110" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="466" y="158" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">02 · Study the market</text>
+<text x="466" y="189" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Size, trends, value chain</text>
+<rect x="840" y="124" width="352" height="110" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="862" y="158" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">03 · Select segments</text>
+<text x="862" y="189" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Demand, fit, constraints</text>
+<path d="M404 180 L436 180" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M800 180 L832 180" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M1016 234V258H322M1016 258H918" fill="none" stroke="#708b91" stroke-width="2"/>
+<path d="M322 258 L322 286" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M918 258 L918 286" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="124" y="294" width="448" height="136" rx="14" fill="#d9f4ec" stroke="#a9d9cb"/>
+<text x="146" y="328" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#087f69">04 · Supply-side research</text>
+<text x="146" y="359" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Products, substitutes and capabilities</text>
+<text x="146" y="384" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Produce demand hypotheses, not proof</text>
+<rect x="668" y="294" width="448" height="136" rx="14" fill="#d9f4ec" stroke="#a9d9cb"/>
+<text x="690" y="328" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#087f69">05 · Demand-side research</text>
+<text x="690" y="359" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Behavior, JTBD, scenarios and costs</text>
+<text x="690" y="384" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Test needs with independent evidence</text>
+<path d="M582 356 L656 356" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<path d="M656 382 L582 382" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<text x="620" y="461" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#566d77">Feedback without circular prerequisites</text>
+<path d="M348 430V490H892V430" fill="none" stroke="#708b91" stroke-width="2"/>
+<path d="M620 490 L620 512" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="314" y="520" width="612" height="112" rx="14" fill="#d9f4ec" stroke="#a9d9cb"/>
+<text x="336" y="554" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#087f69">06 · Discover and evaluate opportunities</text>
+<text x="336" y="585" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Join supply + demand · score value · review evidence and hard risks</text>
+<rect x="124" y="680" width="448" height="110" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="146" y="714" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">07 · Design product concepts</text>
+<text x="146" y="745" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">ICP, value, alternatives and boundaries</text>
+<rect x="668" y="680" width="448" height="110" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="690" y="714" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">08 · Assess feasibility</text>
+<text x="690" y="745" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Technical, engineering and business risk</text>
+<path d="M620 632V652H348V672" fill="none" stroke="#708b91" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M580 735 L660 735" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M892 790 L892 828" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="668" y="838" width="448" height="86" rx="14" fill="#d9f4ec" stroke="#a9d9cb"/>
+<text x="690" y="872" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#087f69">Gate 1 · Human authorization</text>
+<text x="690" y="903" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Bounded exploration budget</text>
+<path d="M668 881H574" fill="none" stroke="#708b91" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="124" y="838" width="448" height="86" rx="14" fill="#ffffff" stroke="#d6e2e4"/>
+<text x="146" y="872" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#172b36">09 · Validate an MVP</text>
+<text x="146" y="903" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Pre-register criteria; record real observations</text>
+<path d="M348 924 L348 958" stroke="#708b91" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="124" y="970" width="992" height="80" rx="14" fill="#d9f4ec" stroke="#a9d9cb"/>
+<text x="146" y="1004" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#087f69">Gate 2 · Human decision</text>
+<text x="146" y="1035" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#566d77">Go · Conditional Go · Pivot · No-Go, or gather more evidence</text>
+</svg>
