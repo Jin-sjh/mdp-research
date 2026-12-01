@@ -1,12 +1,12 @@
 <p align="center"><img src="docs/assets/logo.svg" width="72" height="72" alt="MDP Research monogram" /></p>
 
-# MDP Research
+<h1 align="center">MDP Research</h1>
 
-**Twelve composable Agent Skills for evidence-led product research, from an open question to a product decision.**
+<p align="center"><strong>Twelve composable Agent Skills for evidence-led product research, from an open question to a product decision.</strong></p>
 
-[中文说明](README.zh-CN.md) · [Install](#install) · [First task](#first-task) · [12 Skills](#skills) · [Architecture](#architecture) · [Detailed guide](docs/skills-guide.md)
+<p align="center"><a href="README.zh-CN.md">中文说明</a> · <a href="#install">Install</a> · <a href="#first-task">First task</a> · <a href="#skills">12 Skills</a> · <a href="#architecture">Architecture</a> · <a href="docs/skills-guide.md">Detailed guide</a></p>
 
-<p>
+<p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Jin-sjh.mdp-research&amp;left_text=visitors&amp;left_color=gray&amp;right_color=blue" alt="Third-party README badge views" />
   <a href="https://github.com/Jin-sjh/mdp-research/stargazers"><img src="docs/assets/badges/stars.svg" alt="Stars, dated snapshot" /></a>
   <a href="LICENSE"><img src="docs/assets/badges/license.svg" alt="PolyForm Noncommercial 1.0.0" /></a>

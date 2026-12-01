@@ -1,12 +1,12 @@
 <p align="center"><img src="docs/assets/logo.svg" width="72" height="72" alt="MDP Research 项目标识" /></p>
 
-# MDP Research · 产品调研 Skills
+<h1 align="center">MDP Research · 产品调研 Skills</h1>
 
-**让你的 Agent 按一套可追溯的方法，完成从市场、需求到产品决策的研究。**
+<p align="center"><strong>让你的 Agent 按一套可追溯的方法，完成从市场、需求到产品决策的研究。</strong></p>
 
-[English](README.md) · [安装 Skills](#install) · [开始调研](#first-task) · [12 个技能详解](#skills) · [架构](#architecture) · [完整中文指南](docs/skills-guide.zh-CN.md)
+<p align="center"><a href="README.md">English</a> · <a href="#install">安装 Skills</a> · <a href="#first-task">开始调研</a> · <a href="#skills">12 个技能详解</a> · <a href="#architecture">架构</a> · <a href="docs/skills-guide.zh-CN.md">完整中文指南</a></p>
 
-<p>
+<p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Jin-sjh.mdp-research&amp;left_text=visitors&amp;left_color=gray&amp;right_color=blue" alt="第三方 README 徽章访问计数" />
   <a href="https://github.com/Jin-sjh/mdp-research/stargazers"><img src="docs/assets/badges/stars.svg" alt="Stars：带日期的实际快照" /></a>
   <a href="LICENSE"><img src="docs/assets/badges/license.svg" alt="PolyForm 非商业许可证" /></a>
