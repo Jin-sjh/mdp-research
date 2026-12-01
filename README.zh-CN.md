@@ -6,6 +6,15 @@
 研究主线：看行业 → 选赛道 → 分别看供给和找需求 → 识别机会 → 定概念 → 评可行性 → 验证 → 决策。
 主控不重新实现模型、浏览器或 Agent Runtime；宿主负责搜索和分析，Python处理确定性计算、数据与状态。
 
+## 获取源码
+
+项目已托管于私有仓库：https://github.com/Jin-sjh/mdp-research 。使用有访问权限的账号执行：
+
+```bash
+gh repo clone Jin-sjh/mdp-research
+cd mdp-research
+```
+
 ## 安装和开始
 
 需 Python 3.11+。先审查依赖，再自行安装：

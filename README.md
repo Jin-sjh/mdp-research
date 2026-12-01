@@ -5,6 +5,15 @@ This is a working **0.1.0-alpha.1** implementation, not a hosted agent or an aut
 
 [中文说明](README.zh-CN.md) · [Quick start](docs/getting-started.md) · [Status](docs/progress.md)
 
+Private source repository: https://github.com/Jin-sjh/mdp-research
+
+```bash
+gh repo clone Jin-sjh/mdp-research
+cd mdp-research
+```
+
+Repository access requires an authorized GitHub account. Public release and license selection remain pending.
+
 The host agent performs research and analysis. Portable Python tools preserve evidence,
 validate structured records, calculate opportunity scores, manage file state and derive reports.
 Missing evidence remains unknown. Supply-side hypotheses never become validated demand automatically.
