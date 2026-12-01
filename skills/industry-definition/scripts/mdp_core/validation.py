@@ -15,7 +15,7 @@ SCHEMA_TABLE = dict(entities="entity", evidence="evidence", facts="fact", relati
 
 
 def check(kind, obj):
-    schema = json.loads((RESOURCES / "schemas" / f"{kind}.schema.json").read_text())
+    schema = json.loads((RESOURCES / "schemas" / f"{kind}.schema.json").read_text(encoding="utf-8"))
     errors = sorted(Draft202012Validator(schema, format_checker=FormatChecker()).iter_errors(obj),
                     key=lambda e: str(list(e.path)))
     if errors:
@@ -162,7 +162,7 @@ def validate(project, tables=None, stage=None):
         for path in result["artifacts"]:
             if not safe(project, path).is_file():
                 raise MDPError("artifact_missing", "Expected deliverable is missing.", path)
-        expected = json.loads((RESOURCES / "schemas" / "stage-contracts.json").read_text())[stage]
+        expected = json.loads((RESOURCES / "schemas" / "stage-contracts.json").read_text(encoding="utf-8"))[stage]
         if set(expected) - set(result["sections"]):
             raise MDPError("stage_sections", "Missing required stage sections.", stage)
         if not result["reviewer"] or not result["reviewed_at"]:

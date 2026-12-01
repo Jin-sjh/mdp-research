@@ -217,7 +217,7 @@ def make_fields():
         emit(ASSETS / f"field-dictionary/{ns}.json", [field(ns, *r.split(":"), "P0" if r.split(":")[0] in required.get(ns, set()) else "P1") for r in rows])
     mapping = "# Appendix B migration\n\nAll original rows mapped; grouped rows split into atomic facts.\n\n"
     for ns in ["base", *ext]:
-        for f in json.loads((ASSETS / f"field-dictionary/{ns}.json").read_text()):
+        for f in json.loads((ASSETS / f"field-dictionary/{ns}.json").read_text(encoding="utf-8")):
             mapping += f"- {f['label']} → `{f['field_id']}` ({f['priority']})\n"
     mapping += "\n硬件体验→wearable.*；硬件架构→hardware.*；软件架构→software.*；AI能力→ai.*+agent.*。\n隐私为base通用字段。需求/启发只存来源宣称或分析引用，不当验证事实。\n附录C四视图由OPP/CON/REQ/CLM关联派生，不另维护事实。\n"
     text(SHARED / "references/appendix-mapping.md", mapping)

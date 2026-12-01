@@ -23,7 +23,7 @@ def contained(root, relative):
 
 
 def build(destination):
-    manifest = json.loads((ROOT / "packaging/skills-manifest.json").read_text())
+    manifest = json.loads((ROOT / "packaging/skills-manifest.json").read_text(encoding="utf-8"))
     destination.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix=".mdp-build-", dir=destination) as tmp:
         staging = Path(tmp)
@@ -43,7 +43,7 @@ def build(destination):
                 else:
                     target.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copy2(origin, target)
-            (package / ".mdp-generated").write_text("Generated from mdp-research v0.1.0a1\n")
+            (package / ".mdp-generated").write_text("Generated from mdp-research v0.1.0a1\n", encoding="utf-8", newline="\n")
             # Only replace known generated packages; never delete unknown user files.
             output = destination / name
             if output.exists() and not (output / ".mdp-generated").exists():

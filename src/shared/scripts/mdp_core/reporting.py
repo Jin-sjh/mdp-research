@@ -116,7 +116,7 @@ def render(project, tables, stage):
         content = env.get_template("synthesis.md.j2").render(title="竞品综合研究", metadata=metadata, sections=sections)
         path = f"{base}/synthesis.md"
     else:
-        sections = json.loads((RESOURCES / "schemas/stage-contracts.json").read_text())[stage]
+        sections = json.loads((RESOURCES / "schemas/stage-contracts.json").read_text(encoding="utf-8"))[stage]
         content = f"# {stage} 研究数据与分析视图\n\n{metadata}\n\n"
         content += "\n\n".join(f"## {s}\n\n待按本阶段SOP分析；本节不自动生成结论。" for s in sections)
         content += "\n\n## 结构化事实\n\n" + fact_table(facts, fields)

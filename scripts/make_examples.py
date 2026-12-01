@@ -101,7 +101,7 @@ def create(destination, config_name="wearable", workflow="competitor-only"):
     tables = read_tables(destination)
     render(destination, tables, "stage-04")
     export(destination, tables, "competitors")
-    sections = json.loads((RESOURCES / "schemas/stage-contracts.json").read_text())["stage-04"]
+    sections = json.loads((RESOURCES / "schemas/stage-contracts.json").read_text(encoding="utf-8"))["stage-04"]
     # Example is deliberately partial: no researcher has completed semantic review.
     result = dict(id="RESULT-DEMO", version=1, stage="stage-04", input_refs=[],
                   output_refs=[ref(r["id"]) for rows in tables.values() for r in rows], sections=sections,

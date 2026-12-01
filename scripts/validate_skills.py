@@ -32,11 +32,11 @@ def validate(target):
             if f.is_symlink():
                 raise ValueError("Symlink in skill")
         for schema in (path.parent / "assets/schemas").glob("*.schema.json"):
-            Draft202012Validator.check_schema(json.loads(schema.read_text()))
-        metadata = yaml.safe_load((path.parent / "agents/openai.yaml").read_text())
+            Draft202012Validator.check_schema(json.loads(schema.read_text(encoding="utf-8")))
+        metadata = yaml.safe_load((path.parent / "agents/openai.yaml").read_text(encoding="utf-8"))
         if "$" + front["name"] not in metadata["interface"]["default_prompt"]:
             raise ValueError("Agent metadata out of sync")
-    expected = set(json.loads((ROOT / "packaging/skills-manifest.json").read_text()))
+    expected = set(json.loads((ROOT / "packaging/skills-manifest.json").read_text(encoding="utf-8")))
     if names != expected:
         raise ValueError(f"Expected 12 skills; missing {expected - names}, unexpected {names - expected}")
     if list((ROOT / "src").rglob("SKILL.md")):

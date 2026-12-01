@@ -65,8 +65,9 @@ python -m pytest -q
 
 ## 已知边界
 
-当前验证的是本地Linux/Python3.12及宿主中的两项行为任务；未把Claude Code、Codex CLI、
-Windows、Python3.11或GitHub CI列为已验证兼容。人工/模型仍需核原文、因果与抽样偏差；
+已验证本地Linux/Python3.12、两项宿主行为任务，以及GitHub CI的Linux/Python3.11和3.12。
+Windows首轮暴露的中文编码问题已修正；当前矩阵结果以仓库Actions为准。
+Claude Code、Codex CLI和Skills CLI的实际安装、触发、恢复仍未验证。人工/模型仍需核原文、因果与抽样偏差；
 本地审批文件没有可信身份认证。检查点是manifest，不是原始资料备份。
 通用阶段render负责数据段与已记录分析，不会自动编造章节洞察；研究结论由宿主写入claims/wiki。
 

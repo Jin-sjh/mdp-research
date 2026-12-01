@@ -7,7 +7,7 @@ from .validation import RESOURCES, check, config, validate
 
 
 def graph(cfg):
-    return yaml.safe_load((RESOURCES / "workflows" / f"{cfg['workflow']}.yaml").read_text())["nodes"]
+    return yaml.safe_load((RESOURCES / "workflows" / f"{cfg['workflow']}.yaml").read_text(encoding="utf-8"))["nodes"]
 
 
 def load_state(project):

@@ -60,8 +60,8 @@ def test_fixture_e2e(project):
     assert len(tables["entities"]) == 2
     reports = list((project / "deliverables/stage-04/products").glob("*.md"))
     assert len(reports) == 2
-    assert all(p.read_text().count("\n## ") == 11 for p in reports)
-    assert (project / "deliverables/stage-04/synthesis.md").read_text().count("\n## ") == 12
+    assert all(p.read_text(encoding="utf-8").count("\n## ") == 11 for p in reports)
+    assert (project / "deliverables/stage-04/synthesis.md").read_text(encoding="utf-8").count("\n## ") == 12
     wb = load_workbook(project / "deliverables/competitors.xlsx")
     assert len(wb.sheetnames) == 5
     assert "not_disclosed" in str(list(wb["商业与市场表现"].values))
@@ -209,7 +209,7 @@ def test_source_groups_not_independent(project):
 
 
 def test_promo_not_measured_in_output(project):
-    doc = (project / "deliverables/stage-04/products/PROD-DEMO1.md").read_text()
+    doc = (project / "deliverables/stage-04/products/PROD-DEMO1.md").read_text(encoding="utf-8")
     assert "[来源]" in doc and "performance untested" in doc and "实测]" not in doc
 
 
@@ -371,15 +371,15 @@ def test_feedback_limit(project):
 
 
 def test_journal_recovery(project):
-    old = (project / "state.json").read_text()
+    old = (project / "state.json").read_text(encoding="utf-8")
     from mdp_core.storage import TABLES
-    journal = {p: safe(project, p).read_text() for p in [*TABLES.values(), "state.json"]}
+    journal = {p: safe(project, p).read_text(encoding="utf-8") for p in [*TABLES.values(), "state.json"]}
     write_json(project / ".transaction.json", journal)
     atomic_text(project / "state.json", "broken")
     with pytest.raises(MDPError, match="interrupted"):
         read_tables(project)
     result = execute(argparse.Namespace(command="recover", project=project))
-    assert result["recovered"] and (project / "state.json").read_text() == old
+    assert result["recovered"] and (project / "state.json").read_text(encoding="utf-8") == old
 
 
 def test_isolated_package(tmp_path, project):
@@ -387,14 +387,14 @@ def test_isolated_package(tmp_path, project):
     package = tmp_path / "isolated"
     shutil.copytree(source, package)
     result = subprocess.run([sys.executable, str(package / "scripts/mdp.py"), "validate", "--project", str(project)],
-                            cwd=tmp_path, capture_output=True, text=True)
+                            cwd=tmp_path, capture_output=True, text=True, encoding="utf-8")
     assert result.returncode == 0, result.stderr
     assert json.loads(result.stdout)["ok"]
 
 
 def test_cli_structured_error(tmp_path):
     script = Path(__file__).resolve().parents[1] / "src/shared/scripts/mdp.py"
-    result = subprocess.run([sys.executable, str(script), "validate", "--project", str(tmp_path / "missing")], capture_output=True, text=True)
+    result = subprocess.run([sys.executable, str(script), "validate", "--project", str(tmp_path / "missing")], capture_output=True, text=True, encoding="utf-8")
     assert result.returncode == 2
     assert json.loads(result.stderr)["error_code"] == "project_missing"
 
@@ -407,7 +407,7 @@ def test_all_schemas_valid():
 
 def test_all_workflows_acyclic():
     for path in (RESOURCES / "workflows").glob("*.yaml"):
-        nodes = yaml.safe_load(path.read_text())["nodes"]
+        nodes = yaml.safe_load(path.read_text(encoding="utf-8"))["nodes"]
         seen = set()
         while len(seen) < len(nodes):
             newly = {n for n, spec in nodes.items() if set(spec["depends_on"]) <= seen} - seen
@@ -425,11 +425,11 @@ def test_frontmatter_and_build_path_guards(tmp_path):
 
 def test_user_prose_not_overwritten(project):
     file = project / "deliverables/stage-04/products/PROD-DEMO1.md"
-    original = file.read_text() + "\nHuman additions\n"
-    file.write_text(original)
+    original = file.read_text(encoding="utf-8") + "\nHuman additions\n"
+    file.write_text(original, encoding="utf-8")
     with pytest.raises(MDPError, match="manually edited"):
         render(project, read_tables(project), "stage-04")
-    assert file.read_text() == original
+    assert file.read_text(encoding="utf-8") == original
 
 
 def test_workbook_edits_not_overwritten(project):

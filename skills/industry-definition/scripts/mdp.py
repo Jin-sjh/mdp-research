@@ -46,6 +46,10 @@ def parser():
 
 
 if __name__ == "__main__":
+    # Keep JSON output readable on Windows even when the legacy console uses cp1252.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     try:
         print(json.dumps(execute(parser().parse_args()), ensure_ascii=False, indent=2))
     except MDPError as exc:

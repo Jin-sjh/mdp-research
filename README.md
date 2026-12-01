@@ -107,8 +107,10 @@ Only generated packages under `skills/` contain discoverable SKILL.md files. The
 build uses the manifest and rejects path traversal/symlinks. See [architecture](docs/architecture.md).
 
 Verified here: local Linux/Python 3.12 deterministic tests, isolated package execution and two
-host-agent behavior tasks. Windows, Python 3.11, the Skills CLI and external Claude Code/Codex CLI
-installation/trigger/resume tests remain unverified. CI is configured but has not run on GitHub.
+host-agent behavior tasks. GitHub CI has now passed on Linux/Python 3.11 and 3.12. Its initial Windows run exposed
+a legacy-encoding issue; explicit UTF-8 handling and a regression test have been added.
+Check the repository Actions results for the current Windows matrix status. Skills CLI and
+external Claude Code/Codex CLI installation/trigger/resume tests remain unverified.
 Schema validation is not verification of factual truth. The renderer emits deterministic data and
 recorded claims; the host must write substantive synthesis into the analysis layer.
 

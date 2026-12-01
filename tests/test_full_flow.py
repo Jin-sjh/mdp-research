@@ -16,10 +16,10 @@ def test_nine_stages_two_synthetic_gates(tmp_path):
     project = tmp_path / "full-synthetic-flow"
     cfg = configuration("full-research")
     config_path = tmp_path / "config.yaml"
-    config_path.write_text(yaml.safe_dump(cfg))
+    config_path.write_text(yaml.safe_dump(cfg), encoding="utf-8")
     initialize(project, config_path)
     atomic_text(project / "evidence/originals/synthetic.txt", "SYNTHETIC data, not real product/user/approval evidence")
-    contracts = json.loads((RESOURCES / "schemas/stage-contracts.json").read_text())
+    contracts = json.loads((RESOURCES / "schemas/stage-contracts.json").read_text(encoding="utf-8"))
 
     def finish(stage, new_tables):
         tables = read_tables(project)

@@ -62,3 +62,14 @@ trusted service. Checkpoint manifests are not backups of source originals.
 If actual projects repeatedly lose provenance, fail recovery, or require more coordination than
 the host can reliably perform, the present skills+files design should be revised or supplemented
 with a lightweight executor. This is the condition that would overturn the first-version design.
+
+
+## 2026-12-01 — Private hosting and Windows encoding correction
+
+Private repository created at https://github.com/Jin-sjh/mdp-research and the full source history uploaded.
+Initial GitHub Actions passed on Ubuntu/Python3.11 and3.12. Windows/Python3.12 failed while
+reading Chinese agents/openai.yaml using cp1252. All Path text reads/writes now declare UTF-8;
+the runtime CLI emits UTF-8, and tests decode CLI output explicitly. Added an encoding-contract
+regression test, rebuilt the twelve distribution packages, and ran local lint and tests:
+**71 passed** on Linux/Python3.12. The corrective CI matrix is tracked in repository Actions.
+Public release, license selection and external host installation Evals remain pending.
