@@ -5,6 +5,7 @@ from copy import deepcopy
 import yaml
 
 from .reporting import export, render
+from .review import serve, write_snapshot
 from .scoring import opportunity_score
 from .storage import (TABLES, MDPError, atomic_text, commit, digest, latest, locked, now, read_json, read_tables, restore, safe, write_json)
 from .validation import check, config, validate
@@ -102,6 +103,12 @@ def execute(args):
             return dict(ok=True, recovered=True)
     if cmd == "merge":
         return merge(project, args.task)
+    if cmd == "review":
+        out = args.out if getattr(args, "out", None) else safe(project, "deliverables/review/index.html")
+        if getattr(args, "watch", False):
+            return serve(project, out, args.port)
+        with locked(project):
+            return write_snapshot(project, out)
     # Serialize even reads requiring a consistent cross-file snapshot.
     with locked(project):
         tables = read_tables(project)

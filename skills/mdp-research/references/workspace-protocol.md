@@ -16,6 +16,12 @@ not proof that a human identity was authenticated. Do not generate a human revie
 Only a human may import their actual DEC; local file checks are not a security boundary.
 checkpoint saves a manifest; it is not a backup of originals. recover rolls back an interrupted
 transaction after the user confirms no writer remains. Never remove another writer's lock.
+One-off helper scripts created at the workspace root during a session are archived to
+_archive/ (e.g. _archive/scripts) when work converges; staging/, checkpoints/, data/ and
+evidence/ are tool dependencies and are never archived or removed.
+The review command renders a read-only HTML approval snapshot (default
+deliverables/review/index.html; --watch serves a local live view). It writes only that
+snapshot and never mutates tables, state, gates, staging or checkpoints.
 Stage04/05 feedback uses feedback command, bounded by max_feedback_rounds; excess unresolved.
 Use [实测]/[来源]/[推导]/[推测] for claims, [待核验] for unresolved status; record one falsifier
 for each material claim. Keep subjective weights separate from facts; the user decides values.

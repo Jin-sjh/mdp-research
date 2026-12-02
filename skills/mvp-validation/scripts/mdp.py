@@ -17,7 +17,7 @@ except ImportError as exc:
 def parser():
     p = argparse.ArgumentParser(description="MDP offline workspace tools; source verification remains human/model work.")
     subs = p.add_subparsers(dest="command", required=True)
-    for cmd in ["init", "next", "validate", "merge", "transition", "checkpoint", "score", "render", "export", "import-approval", "recover", "feedback"]:
+    for cmd in ["init", "next", "validate", "merge", "transition", "checkpoint", "score", "render", "export", "import-approval", "recover", "feedback", "review"]:
         sub = subs.add_parser(cmd)
         sub.add_argument("--project", type=Path, required=True)
         if cmd == "init":
@@ -37,6 +37,12 @@ def parser():
             sub.add_argument("--format", choices=["markdown"] if cmd == "render" else ["xlsx"], required=True)
         if cmd == "export":
             sub.add_argument("--view", choices=["competitors", "opportunities"], required=True)
+        if cmd == "review":
+            sub.add_argument("--out", type=Path, default=None,
+                             help="Snapshot path; default <project>/deliverables/review/index.html")
+            sub.add_argument("--watch", action="store_true",
+                             help="Local live view: rebuild on data change, browser auto-refresh")
+            sub.add_argument("--port", type=int, default=8765)
         if cmd == "import-approval":
             sub.add_argument("--file", type=Path, required=True, help="Human-run only; import the actual decision, never an agent-generated approval.")
         if cmd == "feedback":
