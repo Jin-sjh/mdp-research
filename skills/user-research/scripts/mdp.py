@@ -20,7 +20,9 @@ HELP = {
     "export": "Generate an Excel workbook (competitors or opportunities view).",
     "score": "Compute the score interval and scored-weight coverage of one opportunity. Read-only.",
     "checkpoint": "Record a manifest of the current revision and hashes.",
-    "review": "Render the single-file HTML review page. --watch starts a local server and does not return.",
+    "review": "Rewrite the results dashboard (deliverables/review/index.html): conclusions, progress, every report and "
+              "file in one page. Write commands already refresh it; use this for another --out. --watch starts a local "
+              "server and does not return.",
     "feedback": "Record or resolve a supply/demand feedback item.",
     "import-approval": "Human-run only: import an actual human decision for a gate.",
     "recover": "Roll back an interrupted write.",

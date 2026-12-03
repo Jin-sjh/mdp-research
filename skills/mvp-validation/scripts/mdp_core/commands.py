@@ -7,7 +7,7 @@ from uuid import uuid4
 import yaml
 
 from .reporting import export, render
-from .review import serve, write_snapshot
+from .review import refresh_dashboard, serve, write_snapshot
 from .scoring import opportunity_score
 from .storage import (TABLES, MDPError, atomic_text, commit, digest, latest, locked, now, read_json, read_tables, restore, safe, write_json)
 from .validation import RESOURCES, check, check_config, config, dictionary, required_fields, validate
@@ -214,7 +214,19 @@ def score(project, tables, opportunity):
                 advancement="blocked" if "Fail" in row["hard_gates"].values() else "requires evidence/risk review; no automatic recommendation")
 
 
+# Commands that change the workspace or its deliverables; the results dashboard is rewritten after each.
+DASHBOARD_REFRESH = {"init", "merge", "render", "export", "transition", "import-approval", "feedback",
+                     "checkpoint", "recover"}
+
+
 def execute(args):
+    result = _execute(args)
+    if args.command in DASHBOARD_REFRESH and isinstance(result, dict):
+        result["dashboard"] = refresh_dashboard(args.project.resolve())
+    return result
+
+
+def _execute(args):
     project = args.project.resolve()
     cmd = args.command
     if cmd == "init":

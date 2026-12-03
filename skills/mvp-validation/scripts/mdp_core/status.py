@@ -34,6 +34,8 @@ def status(project):
         steps.append("Run init --project <folder> --config <edited copy of assets/templates/project.yaml>.")
         return out
     out["workspace"] = "initialized"
+    dashboard = safe(project, "deliverables/review/index.html")
+    out["dashboard"] = str(dashboard) if dashboard.is_file() else "not generated yet (any write command creates it)"
     holder = lock_holder(project)
     if holder:
         out["lock"] = dict(holder_pid=holder[1], holder_alive=holder[2])

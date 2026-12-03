@@ -81,7 +81,9 @@ description: Segment a market, estimate TAM/SAM/SOM, and compare candidate segme
 - scripts/mdp.py 需要 Python 3.11+ 和 requirements.txt 里的依赖。缺依赖时告诉用户需要安装什么并征得同意；用户不同意就继续用快速模式，并注明“未经结构校验”。
 - 先完成调研和分析，再把来源、事实和结论整理成批次写入。记账不先于调研。批次用 scaffold 命令生成骨架，不从零手写。
 - validate 只检查结构和引用，不代表事实正确。评审人如实填写为模型评审或人工评审，不冒充人工审批。
-- 对话里的交付要求与快速模式相同：先回答问题，再给文件路径。
+- 成果总览页是 WS/deliverables/review/index.html。每次写入（init、merge、render、export、transition 等）后工具自动重写它，不要手写 HTML 或另做汇总页。初始化后就把这个路径告诉用户，让用户在浏览器里开着：调研进行中它会自动刷新，显示结论、各阶段进度、每份报告和全部文件。
+- 一项调研开始时就把它 transition 到 running，做完一项就立刻写入、render 并结束这一项，不要等全部做完再一起记账，否则用户在总览页上看不到进度。
+- 对话里的交付要求与快速模式相同：先回答问题，再给总览页路径；其他文件都能从总览页点开，不必逐个列出。
 
 本项在工作区里是市场细分阶段（stage-03）：细分写成细分实体记录，成文分析写在 analysis/wiki/segmentation.md，选出的代表产品和用户范围分别交给竞品研究和用户研究。
 
