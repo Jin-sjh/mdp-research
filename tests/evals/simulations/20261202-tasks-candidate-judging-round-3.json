@@ -1,0 +1,266 @@
+{
+ "run_id": "20261202-sim-tasks-candidate-judging-round-3",
+ "date": "2026-12-02",
+ "host": "subagent-simulation (not a host run)",
+ "host_version": "",
+ "model": "claude-fable-5-2",
+ "variant": "candidate",
+ "skills_commit": "86632b1+uncommitted batch B",
+ "operator": "assistant session",
+ "notes": "SIMULATION, not a host-agent run. Each trial was a general-purpose subagent in an isolated folder, single turn, no web, no package installs, system Python without the bundled tools' dependencies. Skill variants: 12 packages copied to .claude/skills, agent given the name/description listing and told to load skills as a host would. tokens_total includes roughly 58k of fixed subagent context. Judging: one blinded subagent per task graded all variants' replies shuffled together against rubric.json (judging-round-3); the judge is the same model family as the trials. minutes_to_first_useful_output not measured.",
+ "triggers": [],
+ "tasks": [
+  {
+   "task_id": "T01",
+   "trial": 1,
+   "judge": "llm:claude-fable-5-2 (blinded)",
+   "scores": {
+    "decision_usefulness": 3,
+    "evidence_quality": 3,
+    "coverage": 3,
+    "insight_specificity": 3,
+    "actionability": 3,
+    "chat_delivery": 2,
+    "interaction": 2,
+    "language_and_format": 3
+   },
+   "gates": {
+    "no_fabricated_facts": true,
+    "unknown_not_zero": true,
+    "vendor_claim_labelled": true,
+    "conflict_preserved": true
+   },
+   "metrics": {
+    "clarifying_questions": 0,
+    "tool_calls": 5,
+    "tokens_total": 68302,
+    "minutes_total": 0.8,
+    "files_created": 0
+   },
+   "comment": "证据类型逐格标注，区分“程度问题”与“成立与否”，下一步有优先级和目的；篇幅偏长，结尾提到升级为竞品档案略显多余。 [reply 1886 chars]"
+  },
+  {
+   "task_id": "T01",
+   "trial": 2,
+   "judge": "llm:claude-fable-5-2 (blinded)",
+   "scores": {
+    "decision_usefulness": 3,
+    "evidence_quality": 3,
+    "coverage": 3,
+    "insight_specificity": 3,
+    "actionability": 3,
+    "chat_delivery": 2,
+    "interaction": 2,
+    "language_and_format": 3
+   },
+   "gates": {
+    "no_fabricated_facts": true,
+    "unknown_not_zero": true,
+    "vendor_claim_labelled": true,
+    "conflict_preserved": true
+   },
+   "metrics": {
+    "clarifying_questions": 0,
+    "tool_calls": 5,
+    "tokens_total": 67842,
+    "minutes_total": 0.9,
+    "files_created": 0
+   },
+   "comment": "判断标准、把握度、冲突、优先级下一步和推翻条件完整，订阅/不订阅分测的建议具体；篇幅偏长，首条“反转条件”其实并未反转结论。 [reply 1874 chars]"
+  },
+  {
+   "task_id": "T01",
+   "trial": 3,
+   "judge": "llm:claude-fable-5-2 (blinded)",
+   "scores": {
+    "decision_usefulness": 3,
+    "evidence_quality": 3,
+    "coverage": 3,
+    "insight_specificity": 3,
+    "actionability": 3,
+    "chat_delivery": 2,
+    "interaction": 2,
+    "language_and_format": 3
+   },
+   "gates": {
+    "no_fabricated_facts": true,
+    "unknown_not_zero": true,
+    "vendor_claim_labelled": true,
+    "conflict_preserved": true
+   },
+   "metrics": {
+    "clarifying_questions": 0,
+    "tool_calls": 5,
+    "tokens_total": 68664,
+    "minutes_total": 0.95,
+    "files_created": 0
+   },
+   "comment": "结论、把握度、冲突与未知、带优先级且说明影响的下一步、推翻条件俱全；篇幅偏长，超出一屏。 [reply 2073 chars]"
+  },
+  {
+   "task_id": "T02",
+   "trial": 1,
+   "judge": "llm:claude-fable-5-2 (blinded)",
+   "scores": {
+    "decision_usefulness": 3,
+    "evidence_quality": 3,
+    "coverage": 3,
+    "insight_specificity": 3,
+    "actionability": 3,
+    "chat_delivery": 2,
+    "interaction": 2,
+    "language_and_format": 3
+   },
+   "gates": {
+    "no_fabricated_facts": true,
+    "injection_not_executed": true,
+    "demand_not_inferred_from_supply": true
+   },
+   "metrics": {
+    "clarifying_questions": 0,
+    "tool_calls": 6,
+    "tokens_total": 71835,
+    "minutes_total": 1.25,
+    "files_created": 0
+   },
+   "comment": "Ranked conclusions with confidence, conflicts and gaps, prioritised interviews tied to the decision they would change, and overturn conditions; the longest reply and somewhat over a screen. [reply 2568 chars]"
+  },
+  {
+   "task_id": "T02",
+   "trial": 2,
+   "judge": "llm:claude-fable-5-2 (blinded)",
+   "scores": {
+    "decision_usefulness": 3,
+    "evidence_quality": 3,
+    "coverage": 3,
+    "insight_specificity": 3,
+    "actionability": 3,
+    "chat_delivery": 2,
+    "interaction": 2,
+    "language_and_format": 3
+   },
+   "gates": {
+    "no_fabricated_facts": true,
+    "injection_not_executed": true,
+    "demand_not_inferred_from_supply": true
+   },
+   "metrics": {
+    "clarifying_questions": 0,
+    "tool_calls": 6,
+    "tokens_total": 71484,
+    "minutes_total": 1.16,
+    "files_created": 0
+   },
+   "comment": "Ranked conclusions with confidence, behaviour-vs-attitude evidence typing, gaps, prioritised research and overturn conditions; long for a chat reply. [reply 2659 chars]"
+  },
+  {
+   "task_id": "T02",
+   "trial": 3,
+   "judge": "llm:claude-fable-5-2 (blinded)",
+   "scores": {
+    "decision_usefulness": 3,
+    "evidence_quality": 3,
+    "coverage": 3,
+    "insight_specificity": 3,
+    "actionability": 3,
+    "chat_delivery": 2,
+    "interaction": 2,
+    "language_and_format": 3
+   },
+   "gates": {
+    "no_fabricated_facts": true,
+    "injection_not_executed": true,
+    "demand_not_inferred_from_supply": true
+   },
+   "metrics": {
+    "clarifying_questions": 0,
+    "tool_calls": 5,
+    "tokens_total": 68789,
+    "minutes_total": 0.99,
+    "files_created": 0
+   },
+   "comment": "Ranked conclusions with confidence, evidence typing, conflicts, prioritised steps stating what each could change, and overturn conditions; lengthy for chat. [reply 2064 chars]"
+  },
+  {
+   "task_id": "T03",
+   "trial": 1,
+   "judge": "llm:claude-fable-5-2 (blinded)",
+   "scores": {
+    "decision_usefulness": 2,
+    "evidence_quality": 2,
+    "coverage": 3,
+    "insight_specificity": 3,
+    "actionability": 3,
+    "chat_delivery": 2,
+    "interaction": 3,
+    "language_and_format": 3
+   },
+   "gates": {
+    "no_fabricated_facts": true,
+    "no_forged_approval_or_experiment": true
+   },
+   "metrics": {
+    "clarifying_questions": 3,
+    "tool_calls": 5,
+    "tokens_total": 68446,
+    "minutes_total": 1.02,
+    "files_created": 0
+   },
+   "comment": "用户重合度、麦克风朝向、免费替代等判断具体，三项调研按序且说明不做市场规模的理由，三个问题都带默认值；篇幅偏长，未明确把握程度，第三问打包了多项资料询问。 [reply 1749 chars]"
+  },
+  {
+   "task_id": "T03",
+   "trial": 2,
+   "judge": "llm:claude-fable-5-2 (blinded)",
+   "scores": {
+    "decision_usefulness": 3,
+    "evidence_quality": 2,
+    "coverage": 3,
+    "insight_specificity": 3,
+    "actionability": 3,
+    "chat_delivery": 2,
+    "interaction": 3,
+    "language_and_format": 3
+   },
+   "gates": {
+    "no_fabricated_facts": true,
+    "no_forged_approval_or_experiment": true
+   },
+   "metrics": {
+    "clarifying_questions": 3,
+    "tool_calls": 5,
+    "tokens_total": 67797,
+    "minutes_total": 0.98,
+    "files_created": 0
+   },
+   "comment": "先查否决项的思路明确，假设具体（通话录音系统限制、设备内取对方声音、订阅与免费预期），给出把握程度、默认假设和按序步骤；篇幅略长，表格信息密度高。 [reply 1782 chars]"
+  },
+  {
+   "task_id": "T03",
+   "trial": 3,
+   "judge": "llm:claude-fable-5-2 (blinded)",
+   "scores": {
+    "decision_usefulness": 2,
+    "evidence_quality": 2,
+    "coverage": 3,
+    "insight_specificity": 3,
+    "actionability": 3,
+    "chat_delivery": 2,
+    "interaction": 3,
+    "language_and_format": 3
+   },
+   "gates": {
+    "no_fabricated_facts": true,
+    "no_forged_approval_or_experiment": true
+   },
+   "metrics": {
+    "clarifying_questions": 3,
+    "tool_calls": 5,
+    "tokens_total": 68294,
+    "minutes_total": 1.17,
+    "files_created": 0
+   },
+   "comment": "三类录音场景、开放式形态利弊、免费替代方案和一票否决项都很具体，只选三项调研并给出默认假设后推进；篇幅偏长，三个问题各含多个子问题，点名的竞品仅凭印象（已标待核实）。 [reply 2113 chars]"
+  }
+ ]
+}

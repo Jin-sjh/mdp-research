@@ -8,6 +8,25 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
+FRAGMENTS = ROOT / "src/shared/fragments"
+INCLUDE = "{{> "
+
+
+def expand(source):
+    """Replace `{{> name}}` lines with src/shared/fragments/name.md (authoring-time include)."""
+    out = []
+    for line in source.splitlines():
+        if line.startswith(INCLUDE) and line.endswith("}}"):
+            name = line[len(INCLUDE):-2].strip()
+            if not name or any(c not in "abcdefghijklmnopqrstuvwxyz0123456789-" for c in name):
+                raise ValueError(f"Invalid fragment name: {name}")
+            out.extend((FRAGMENTS / f"{name}.md").read_text(encoding="utf-8").strip().splitlines())
+        else:
+            out.append(line)
+    text = "".join(line + "\n" for line in out)
+    if INCLUDE in text:
+        raise ValueError("Unexpanded or nested fragment include")
+    return text
 
 
 def contained(root, relative):
@@ -33,7 +52,10 @@ def build(destination):
             src = contained(ROOT, spec["source"])
             package = staging / name
             shutil.copytree(src, package)
-            (package / "SKILL.md.in").rename(package / "SKILL.md")
+            template = package / "SKILL.md.in"
+            (package / "SKILL.md").write_text(expand(template.read_text(encoding="utf-8")),
+                                              encoding="utf-8", newline="\n")
+            template.unlink()
             for resource in spec["shared"]:
                 origin = contained(ROOT / "src/shared", resource)
                 target = package / resource

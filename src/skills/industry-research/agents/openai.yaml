@@ -1,4 +1,4 @@
 interface:
   display_name: "行业与产业研究"
-  short_description: "Evidence-led product research with traceable outputs"
-  default_prompt: "Use $industry-research to research this question with evidence and explicit limitations."
+  short_description: "Market size, trends, structure and value chain with sourced figures"
+  default_prompt: "Use $industry-research to research this industry: size, growth, drivers, structure and value chain, with sources."

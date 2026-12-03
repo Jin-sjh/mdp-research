@@ -1,4 +1,4 @@
 interface:
   display_name: "用户与需求研究"
-  short_description: "Evidence-led product research with traceable outputs"
-  default_prompt: "Use $user-research to research this question with evidence and explicit limitations."
+  short_description: "Analyze feedback and interviews to find evidenced user needs"
+  default_prompt: "Use $user-research to analyze this feedback and tell me which needs are real and how well evidenced."
