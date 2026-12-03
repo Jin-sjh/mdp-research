@@ -128,10 +128,31 @@ it exists, and the wiki draft before that. In the competitor
 stage, products appear side by side in the synthesis for every field where at least one has a
 value; fields with no value are listed in one line per status instead of a row each.
 
+## Upgrading from quick mode
+
+When a quick-mode session has already finished some stages and the user then wants
+traceable records, Excel, a report or review materials, offer to upgrade instead of writing a
+separate file. With the user's consent:
+
+1. Pick the smallest workflow that covers the stages already done plus the ones still
+   planned (for example `opportunity-discovery` or `product-validation`), and initialize as in
+   the quick start. Open the dashboard for the user.
+2. Backfill one completed stage at a time, in dependency order: transition it to running,
+   scaffold a batch, record the sources actually consulted as evidence (URL and access date;
+   no originals you did not save), the facts with their real status, and the conclusions as
+   claims marked source, inferred or speculative as they were in the conversation. Put the
+   prose into the stage's wiki file, merge, render and complete it before the next stage.
+3. Do not redo the research and do not add facts the conversation did not establish. Values
+   that were unknown stay unknown. The stage result records a model review, with a limitation
+   noting that it was backfilled from a quick-mode session.
+4. Write review materials into `analysis/wiki/gate1-brief.md` from
+   assets/templates/gate-brief.md, render, and point the user to the dashboard.
+
 ## Results dashboard
 
 `WS/deliverables/review/index.html` is the one place the user reads results. Do not hand-write
-HTML or a separate summary page; the tool maintains this one.
+HTML or a separate summary page; the tool maintains this one. If the host has a built-in browser
+or preview pane, open the page there right after `init` instead of only printing the path.
 
 - Every write command (`init`, `merge`, `render`, `export`, `transition`, `import-approval`,
   `feedback`, `checkpoint`, `recover`) rewrites it and returns its path as `dashboard`.
