@@ -122,6 +122,11 @@ produce an explicit gap/partial result, not fabricated experiments or completed 
 
 ### What should happen next
 
+By default a skill works in **quick mode**: it researches with the host's tools and answers in
+the chat, conclusion first, with sources, unknowns and next steps, and writes a single Markdown
+report only when the content does not fit or you ask for a file. It uses the structured workspace
+described below when you ask for traceable records, resumable or multi-stage research, or Excel.
+
 The Agent should clarify the decision, scope, materials, intended outputs and workspace;
 choose a specialist or complete workflow; then read/search and analyze. Creating a folder
 or running init alone is not completed research. You can ask it to present a short plan first.
@@ -153,7 +158,7 @@ not an app screenshot or real market evidence.
 | Product dossier | 11 modules: overview, company, needs, design, tech, strengths/limits, business, market validation, moat, ideas, sources | [Synthetic A](examples/synthetic-ai-wearable/deliverables/stage-04/products/PROD-DEMO1.md) |
 | Competitor workbook | Five sheets: basics; positioning/functions; technology; business/market; advantages/ideas | [XLSX](examples/synthetic-ai-wearable/deliverables/competitors.xlsx) |
 | Synthesis | 12 sections covering supply, tradeoffs, mechanisms, transfer and hypotheses | [Synthetic synthesis](examples/synthetic-ai-wearable/deliverables/stage-04/synthesis.md) |
-| Opportunities | Requirement coverage, score bounds, independent evidence/risks and four export views | [Opportunity SOP](skills/opportunity-discovery/references/sop.md) |
+| Opportunities | Requirement coverage, score bounds, independent evidence/risks and four export views | [Method card with a worked scoring example](skills/opportunity-discovery/references/methods.md) |
 | Validation | Concepts, feasibility, pre-registered experiments and Gate briefs | [Experiment template](skills/mvp-validation/assets/templates/experiment.md) |
 
 ## Nine stages, with scoped entry points
@@ -276,9 +281,11 @@ Use the installed package's `scripts/mdp.py --help` and an explicit `--project` 
 
 ## Verification and development
 
-Deterministic CI has passed on **Linux/Windows × Python 3.11/3.12**. The baseline includes 72
-tests for contracts, unknowns/conflicts, scope, scoring, state/approvals, paths, exports, isolation
-and encoding. Two host-Agent behavior tasks were observed, not a statistical success rate.
+Deterministic CI runs on **Linux/Windows × Python 3.11/3.12**. The tests cover contracts,
+unknowns/conflicts, scope, scoring, state/approvals, paths, exports, isolation, encoding and CLI
+recovery; run `python -m pytest -q` for the current count. Skill behaviour is measured separately:
+[tests/evals](tests/evals/README.md) holds trigger prompts, task fixtures and a rubric. Results so
+far are subagent simulations, not runs on a real host, and are not a success rate.
 Latest scope/results: [Actions](https://github.com/Jin-sjh/mdp-research/actions),
 [platform record](docs/platform-support.md), [installation verification](docs/installation-verification.md).
 

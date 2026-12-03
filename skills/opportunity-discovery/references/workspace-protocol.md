@@ -145,9 +145,10 @@ value; fields with no value are listed in one line per status instead of a row e
 
 ## Reference rules
 
-Use an explicit project path outside the skill/repository. Read project.yaml and state.json first.
-Python dependencies: jsonschema, PyYAML, Jinja2, openpyxl. If absent, explain which operation
-cannot run; use manual Markdown and mark validation/export incomplete. Do not auto-install.
+Use an explicit project path outside the skill/repository. Run status first.
+Dependencies: jsonschema, PyYAML, Jinja2, openpyxl; Markdown is optional and only improves the
+review page. If absent, explain which operation cannot run; use manual Markdown and mark
+validation/export incomplete. Do not install without the user's consent.
 Use stable PREFIX-UUID IDs, append new ID+version revisions, exact {id,version} references.
 Evidence is immutable; facts are the sole metric maintenance point; claims hold analysis.
 Facts confirmed/estimated require value, evidence and scope. Unknown/not_disclosed/conflicting/
@@ -156,12 +157,14 @@ Save task data at staging/TASK-ID/batch.json: {task_id, expected_revision, table
 Merge is serialized and idempotent. A same-ID/version content collision writes a conflict file
 and rejects the transaction. Different fact IDs for the same scoped metric remain candidates;
 explicit conflicting adjudication is required before stage completion.
-Run scripts/mdp.py --help for CLI. next checks fresh dependencies. transition requires expected
-revision. completed needs a reviewed stage-result and expected artifacts. Review is an assertion,
-not proof that a human identity was authenticated. Do not generate a human review/authorization.
+Run scripts/mdp.py --help for CLI. next lists stages whose inputs are fresh. transition requires
+the expected revision. completed needs a reviewed stage-result and expected artifacts. A review is
+an assertion, not proof that a human identity was authenticated. Record a model review as a model
+review; never record a human reviewer or an authorization that did not happen.
 Only a human may import their actual DEC; local file checks are not a security boundary.
 checkpoint saves a manifest; it is not a backup of originals. recover rolls back an interrupted
-transaction after the user confirms no writer remains. Never remove another writer's lock.
+transaction after the user confirms no writer remains. Never delete a lock file by hand: unlock
+removes a lock whose holder is gone, and --force needs the user's confirmation.
 One-off helper scripts created at the workspace root during a session are archived to
 _archive/ (e.g. _archive/scripts) when work converges; staging/, checkpoints/, data/ and
 evidence/ are tool dependencies and are never archived or removed.

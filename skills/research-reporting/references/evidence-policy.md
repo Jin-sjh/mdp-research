@@ -52,7 +52,7 @@
 | Research Wiki | Markdown、结构化分析记录 | 结论、推导、假设、反例及知识关联 |
 | Deliverables | Markdown/Word/Excel/PPT | 根据事实与分析生成报告、矩阵、决策视图 |
 
-事实记录最小契约：fact_id、entity_id、field_id、value、unit、currency（适用时）、region、period、product_version、observed_at、evidence_ids、status、updated_at、version。状态区分已确认、估算、未公开、未知、冲突、不适用。不同口径或不同时间的值可并存；来源冲突保留候选及裁决原因，SSOT 指统一维护入口，不代表所有值已真实确认。报告保存引用版本，更新事实时标记受影响报告待刷新。
+事实记录最小契约：id、version、entity_id、field_id、value、unit、currency（适用时）、region、period、product_version、observed_at、evidence_refs、status、updated_at、version。状态区分已确认、估算、未公开、未知、冲突、不适用。不同口径或不同时间的值可并存；来源冲突保留候选及裁决原因，SSOT 指统一维护入口，不代表所有值已真实确认。报告保存引用版本，更新事实时标记受影响报告待刷新。
 
 | 实体 | ID 前缀 | 职责 |
 |---|---|---|
@@ -97,7 +97,7 @@ Base 对应 11 个报告模块，维护通用公司、产品、用户任务、�
 | Agent | 感知、理解、记忆、推理规划、执行、主动服务、个性化 |
 | Subscription | ARR、续费、留存、流失、LTV、CAC、贡献利润 |
 
-举例：AI 智能眼镜 = Base + Hardware + Software + AI + Wearable，实际支持 Agent 或订阅时再添加对应扩展。完整项目字段清单见附录 B。隐私和合规属于所有项目通用风险，不仅是 AI 扩展。
+举例：AI 智能眼镜 = Base + Hardware + Software + AI + Wearable，实际支持 Agent 或订阅时再添加对应扩展。完整字段清单见 assets/field-dictionary，字段与报告模块的对应关系见 references/appendix-mapping.md。隐私和合规属于所有项目通用风险，不仅是 AI 扩展。
 
 
 ## Execution safeguards

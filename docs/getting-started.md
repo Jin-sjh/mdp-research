@@ -3,8 +3,10 @@
 Use an explicit workspace outside this source repository for real research. All examples
 in this repository are synthetic and safe for offline inspection.
 
-1. Review pyproject.toml, then install dependencies using `python -m pip install -e ".[dev]"`.
-2. Install the desired self-contained folder from skills/ using your host's installer.
+1. Install the desired self-contained folder from skills/ using your host's installer.
+2. Structured mode needs Python 3.11+ and the libraries in that folder's requirements.txt:
+   `python -m pip install -r SKILL/requirements.txt`. Quick mode needs neither. Working on this
+   source repository instead? Use `python -m pip install -e ".[dev]"`.
 3. Copy assets/templates/project.yaml from that folder, edit objective, geography, date,
    workflow, extensions, budgets, approval owners and precommitted thresholds.
 4. Run `python SKILL/scripts/mdp.py init --project PATH --config CONFIG`.
