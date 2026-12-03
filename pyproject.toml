@@ -12,6 +12,8 @@ dependencies = ["jsonschema>=4.23,<5", "PyYAML>=6,<7", "Jinja2>=3.1.6,<4", "open
 
 [project.optional-dependencies]
 dev = ["pytest>=8,<10", "ruff>=0.9,<1"]
+# Optional at runtime: the review page renders wiki Markdown as HTML when this is installed.
+review = ["Markdown>=3.4,<4"]
 
 [tool.setuptools]
 packages = []

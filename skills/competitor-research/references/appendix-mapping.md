@@ -2,7 +2,7 @@
 
 All original rows mapped; grouped rows split into atomic facts.
 
-- 产品名称 → `base.name` (P0)
+- 产品名称 → `base.name` (P1)
 - 所属公司及国家与成立时间 → `base.company` (P0)
 - 创始人与团队背景 → `base.founders` (P1)
 - 发布及上市时间 → `base.launch_date` (P0)
@@ -13,8 +13,8 @@ All original rows mapped; grouped rows split into atomic facts.
 - 使用场景 → `base.scenarios` (P0)
 - 核心价值 → `base.value` (P0)
 - 核心功能 → `base.core_features` (P0)
-- 优势功能 → `base.strengths` (P0)
-- 存在缺陷 → `base.limitations` (P0)
+- 优势功能 → `base.strengths` (P1)
+- 存在缺陷 → `base.limitations` (P1)
 - 交互方式 → `base.interaction` (P0)
 - 使用流程 → `base.user_flow` (P1)
 - 隐私安全 → `base.privacy` (P1)
@@ -32,12 +32,12 @@ All original rows mapped; grouped rows split into atomic facts.
 - 付费用户 → `base.paying_users` (P0)
 - 留存 → `base.retention` (P0)
 - 用户反馈 → `base.feedback` (P0)
-- 竞争优势 → `base.competitive_advantage` (P0)
+- 竞争优势 → `base.competitive_advantage` (P1)
 - 核心壁垒 → `base.moat` (P1)
-- 可借鉴内容 → `base.transferable` (P0)
-- 潜在机会假设 → `base.opportunity_hypotheses` (P0)
-- 参考资料 → `base.sources` (P0)
-- 官网 → `base.website` (P0)
+- 可借鉴内容 → `base.transferable` (P1)
+- 潜在机会假设 → `base.opportunity_hypotheses` (P1)
+- 参考资料 → `base.sources` (P1)
+- 官网 → `base.website` (P1)
 - 市场规模 → `base.market_size` (P0)
 - 市场增长率 → `base.growth_rate` (P0)
 - 芯片 → `hardware.chipset` (P1)
@@ -83,4 +83,8 @@ All original rows mapped; grouped rows split into atomic facts.
 
 硬件体验→wearable.*；硬件架构→hardware.*；软件架构→software.*；AI能力→ai.*+agent.*。
 隐私为base通用字段。需求/启发只存来源宣称或分析引用，不当验证事实。
-附录C四视图由OPP/CON/REQ/CLM关联派生，不另维护事实。
+P0 是每个产品必须有记录的字段（查不到时记为未知、未披露或不适用），P1 是有则记录的字段。
+
+竞品工作簿（export --view competitors）有五个工作表：产品基础信息、功能与定位、技术能力、商业与市场表现、竞争优势与启发。前四个来自事实记录，第五个来自结论记录。
+
+机会工作簿（export --view opportunities）有四个工作表：机会发现、能力借鉴、机会评估、立项候选，由机会、概念、需求和结论记录关联派生，不另维护事实。

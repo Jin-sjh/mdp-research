@@ -130,6 +130,9 @@ Python 不是安装器，也不是研究模型；只有调用固定脚本时才�
 
 ### 第一次运行时应该看到什么
 
+技能默认用**快速模式**：直接用宿主的工具调研，在对话里回答，先给结论，再给来源、未知项和下一步；只有内容放不下
+或你要文件时才写一份 Markdown 报告。当你需要可追溯的记录、可续跑或多阶段的调研、或 Excel 时，它才使用下面说的结构化工作区。
+
 Agent 应先明确这次要作的决策、范围、资料和预期产物，选择专项或完整流程，并报告使用的工作区。
 随后开始阅读/检索和分析，不能只创建目录、跑一次 init 就说调研完成。你可以要求它先列一页研究计划再执行。
 
@@ -166,7 +169,7 @@ Agent 应先明确这次要作的决策、范围、资料和预期产物，选�
 | 单品档案 | 11 模块：概况、公司、需求、设计、技术、优劣势、商业、市场验证、壁垒、启发、来源 | [虚拟产品 A](examples/synthetic-ai-wearable/deliverables/stage-04/products/PROD-DEMO1.md) |
 | 竞品工作簿 | 五 Sheet：基础；定位/功能；技术；商业/市场；优势/启发 | [XLSX](examples/synthetic-ai-wearable/deliverables/competitors.xlsx) |
 | 竞品综合报告 | 12 章：范围、图谱、公司、定位、功能、体验、技术、商业、市场、成败、迁移、假设 | [合成综合报告](examples/synthetic-ai-wearable/deliverables/stage-04/synthesis.md) |
-| 机会池 | 覆盖矩阵、六维评分区间、独立证据等级、硬风险和四个机会管理视图 | [机会 SOP](skills/opportunity-discovery/references/sop.md) |
+| 机会池 | 覆盖矩阵、六维评分区间、独立证据等级、硬风险和四个机会管理视图 | [带评分算例的方法卡](skills/opportunity-discovery/references/methods.md) |
 | 产品与验证资料 | ICP、价值主张、备选形态、技术商业可行性、预登记实验和两级评审资料 | [实验模板](skills/mvp-validation/assets/templates/experiment.md) |
 
 ## 三层九阶段怎样衔接
@@ -286,8 +289,10 @@ Agent 依据证据给分并解释理由，Python 按公式计算；脚本检查�
 
 ## 验证与维护
 
-已完成 **Linux/Windows × Python 3.11/3.12** 确定性 CI。基线含 72 项契约、评分、冲突、状态、
-审批、路径、导出、独立包和编码测试；观察过两项宿主行为任务，不将其当作统计成功率。
+确定性 CI 在 **Linux/Windows × Python 3.11/3.12** 上运行，测试覆盖契约、评分、冲突、状态、
+审批、路径、导出、独立包、编码和命令行恢复；当前数量以 `python -m pytest -q` 的输出为准。
+技能的行为另行衡量：[tests/evals](tests/evals/README.md) 里有触发提示、任务夹具和评分表。
+目前的结果来自子代理模拟，不是真实宿主上的运行，也不是成功率。
 当前范围见 [Actions](https://github.com/Jin-sjh/mdp-research/actions)、[平台记录](docs/platform-support.md)
 和[安装验证](docs/installation-verification.md)。
 
