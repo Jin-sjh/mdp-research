@@ -42,7 +42,7 @@ description: Research one product or compare several products and competing solu
 本项在工作区里是竞品阶段（stage-04）：
 
 - 按公司和产品去重建档；价格、销量等指标只在事实表里维护，一个指标一个口径一条记录。
-- 字段从 assets/field-dictionary 里选：基础字段加上适用于该产品的扩展（硬件、软件、AI、穿戴、Agent、订阅）。不适用的扩展不要启用，否则每个产品都要补齐无关的必填字段。
+- 字段从 assets/field-dictionary 里选：基础字段加上适用于该产品的扩展（硬件、软件、AI、穿戴、Agent、订阅）。项目只启用用得到的扩展；产品之间不同时，在产品记录的 attributes.extensions 里写明各自适用哪些。
 - 分析和结论写成 claims，并在 analysis/wiki/competitor-profiles.md 里写成文；render 生成每个产品的档案和综合分析，export 生成五个工作表的对比工作簿。
 - 竞品阶段不能认定需求成立，相关内容只生成假设，交给用户研究检验。
 

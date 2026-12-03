@@ -465,7 +465,7 @@ def test_unknown_p0_fields_are_explicit(project):
     row.update(quality="passed", reviewer="Synthetic review", reviewed_at=DATE)
     tables["results"] = [row]
     assert validate(project, tables, "stage-04")["ok"]
-    tables["facts"] = [r for r in tables["facts"] if r["field_id"] != "base.name"]
+    tables["facts"] = [r for r in tables["facts"] if r["field_id"] != "base.company"]
     # The result must stop referencing deliberately removed revisions.
     row["output_refs"] = [r for r in row["output_refs"] if "MISSING" not in r["id"]]
     with pytest.raises(MDPError, match="P0"):

@@ -7,28 +7,43 @@ Read this before using structured mode. Quick mode does not need a workspace.
 Research first, record second: finish reading and analysis, then write what you found as
 records. Commands below use `mdp.py` for the bundled scripts/mdp.py and `WS` for the workspace.
 
-1. **Dependencies.** Python 3.11+ with jsonschema, PyYAML, Jinja2 and openpyxl (Markdown is
-   optional, for the review page). Every command needs them, including `--help`. If they are
-   missing, tell the user what is needed and ask before installing; without consent, stay in
-   quick mode and mark outputs as not structurally validated.
+1. **Check first.** `mdp.py status --project WS` works on any folder, with or without the
+   libraries. It reports missing dependencies, the revision, stage states, required fields
+   that have no fact yet, and the next step. Run it whenever you are unsure what to do next.
+   Tools need Python 3.11+ with jsonschema, PyYAML, Jinja2 and openpyxl (Markdown is optional,
+   for the review page). If they are missing, tell the user what is needed and ask before
+   installing; without consent, stay in quick mode and mark outputs as not structurally
+   validated. `--help`, `status` and `unlock` work without them.
 2. **Configure.** Copy assets/templates/project.yaml next to the future workspace and edit it:
    `objective`, `geography`, `as_of`, `workflow` (use the smallest that fits, e.g.
-   `competitor-only`) and `extensions`. Keep only the extensions that apply to the products
-   (hardware, software, ai, wearable, agent, subscription). Each enabled extension adds
-   required fields to every product.
-3. **Initialize.** `mdp.py init --project WS --config project.yaml`. `WS` must not exist yet,
-   not even as an empty folder, and must be outside the skill folder.
+   `competitor-only`) and `extensions`. The template enables none. Add only those that apply
+   to the products (hardware, software, ai, wearable, agent, subscription): each adds required
+   fields. When products differ, give a product `"attributes": {"extensions": ["wearable"]}`
+   to say which of the project's extensions apply to it.
+3. **Initialize.** `mdp.py init --project WS --config project.yaml`. `WS` must be absent or
+   empty, and outside the skill folder. A failed init leaves nothing behind.
 4. **Start the stage.** `mdp.py transition --project WS --stage stage-04 --to running --expected-revision 0`.
-   Read the current revision from state.json before every write; `transition`, `merge` and
-   `next` all increase it.
+   Read the current revision from `status` before every write; `transition` and `merge`
+   increase it. `status`, `validate`, `next` and `score` never change anything.
 5. **Save originals** you rely on under `WS/evidence/originals/`, or keep the URL.
-6. **Write a batch** at `WS/staging/TASK-ID/batch.json` (see below), then
-   `mdp.py merge --project WS --task TASK-ID`.
-7. **Write the analysis** as claim records and as prose in `WS/analysis/wiki/` (file names below).
+6. **Start a batch with scaffold.**
+   `mdp.py scaffold --project WS --task T1 --product "Name A" --product "Name B" --fill-missing`
+   writes `WS/staging/T1/batch.json` with the product records, the current revision and an
+   `unknown` placeholder for every required field. Edit that file: add evidence, replace the
+   placeholders you can answer, add claims (format below). Then
+   `mdp.py merge --project WS --task T1`. Later, `scaffold --task T2 --fill-missing` alone adds
+   placeholders for whatever is still missing.
+7. **Write the analysis** as claim records and as prose in `WS/analysis/wiki/` (file names
+   below). Use `## <section name>` headings that match the report's sections; render places
+   each under its section and appends anything else under "分析正文".
 8. **Render and export.** `mdp.py render --project WS --stage stage-04 --format markdown` and
    `mdp.py export --project WS --view competitors --format xlsx`. Do not hand-edit rendered
-   files; the tool refuses to overwrite edited ones.
-9. **Close the stage.** Merge one `results` record for the stage, then
+   files; the tool refuses to overwrite edited ones. Rendering again with unchanged data gives
+   an identical file.
+9. **Close the stage.** `mdp.py scaffold --project WS --task T9 --result stage-04` writes the
+   `results` record with sections, output references and rendered artifacts filled in. Review
+   the content, then set `quality` to "passed" and fill `reviewer`, `reviewed_at` and
+   `limitations`. Merge it, then
    `mdp.py transition --project WS --stage stage-04 --to completed --expected-revision N`.
    If evidence is incomplete, transition to `partial` with `--reason` instead.
 
@@ -97,22 +112,33 @@ base dictionary and of each enabled extension. Where the value is not known, rec
 with status `unknown`, `not_disclosed` or `not_applicable` and a null value. Two known values
 for the same metric and scope need an explicit `conflicting` fact that references both.
 
-`validate` reports one problem at a time. Fix it and run again.
+`validate` and `merge` report every structural problem at once: the error's `problems` list
+names the table, record id and field for each. Budget limits (`limits.max_products`,
+`limits.max_sources_per_product`) are reported as `warnings`, not errors.
 
 ## Where prose goes
 
-`render` fills reports from facts and claims; it does not write analysis. Put written analysis in
-`WS/analysis/wiki/`: scope.md, industry-report.md, segmentation.md, competitor-profiles.md,
+`render` fills data tables from facts and claims, and merges your prose from one wiki file per
+stage. Put written analysis in `WS/analysis/wiki/`: scope.md, industry-report.md, segmentation.md, competitor-profiles.md,
 user-research.md, opportunity-conclusions.md, product-concepts.md, feasibility.md,
-gate1-brief.md and hypothesis-backlog.md. The review page shows these files.
+gate1-brief.md and hypothesis-backlog.md. The review page shows these files. In the competitor
+stage, products appear side by side in the synthesis for every field where at least one has a
+value; fields with no value are listed in one line per status instead of a row each.
 
 ## If something goes wrong
 
-- `writer_busy`: another command holds the workspace lock, or an interrupted one left
-  `.mdp.lock` behind. Do not delete it yourself. Tell the user, and continue only after they
-  confirm no other writer is running and remove it.
+- `stale_lock`: a command was interrupted and its process is gone. Run `mdp.py unlock`, then
+  `recover` if `status` reports an interrupted write.
+- `writer_busy`: another command holds the workspace lock and may still be running. Wait and
+  retry. Use `unlock --force` only after the user confirms no other writer is active. Never
+  delete `.mdp.lock` by hand.
 - `stale_revision`: re-read state.json and use the current revision.
-- `project_exists`: choose a path that does not exist yet.
+- `project_exists`: choose a folder that is absent or empty.
+- `file_in_use`: close the file in Excel or the editor and retry.
+- `modified_deliverable`: a generated file was edited by hand. Move the edits into the wiki
+  file under a matching heading, delete the generated file, render again.
+- `retry_limit`: a stage was restarted more often than `limits.max_retries` allows without
+  completing. Completing a stage resets the count.
 - `missing_dependency`: see step 1.
 - `review --watch` starts a local server and does not return; run it only when the user asks
   for a live view.

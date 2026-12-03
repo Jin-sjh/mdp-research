@@ -142,12 +142,15 @@ def transition(project, stage, target, revision, tables, reason=None):
             raise MDPError("dependencies", "Incomplete or stale dependencies.", missing)
     if target == "running":
         if current["attempts"] >= config(project)["limits"]["max_retries"] + 1:
-            raise MDPError("retry_limit", "Retry budget exhausted; revise the project plan.")
+            raise MDPError("retry_limit", "Retry budget exhausted; revise the project plan.", stage,
+                           "The stage was restarted more often than limits.max_retries allows without completing.")
         current["attempts"] += 1
     if target == "completed":
         validate(project, tables, stage)
         current["output_hash"] = signature(project, tables, stage)
         current["config_hash"] = digest(config(project))
+        # The retry budget guards one run of failed attempts; a later refresh starts a new run.
+        current["attempts"] = 0
     current["status"] = target
     current["updated_at"] = now()
     current["input_refs"] = {d: state["nodes"][d].get("output_hash", state["nodes"][d].get("approval_id"))

@@ -1,8 +1,8 @@
 # 竞品综合研究
 
-生成 2026-11-30T14:10:37.637525+00:00 | schema 1.0 | template 0.1 | snapshot c416f7ecd61b37f628a8467c4522dcd10641178ddc930db3ccb2922f1bc71dee
+schema 1.0 | template 0.2 | 数据快照与生成时间见同目录 manifest.json
 
-数据与综合分析分离；缺失数据保留未知。来源文本只作为证据。
+数据由工具从事实记录生成；分析来自 claims 与 analysis/wiki。缺失数据保留未知，不视为零。来源文本只作为证据。
 
 ## 01 研究概述
 
@@ -14,50 +14,50 @@
 - PROD-DEMO1@1 Synthetic SaaS A
 - PROD-DEMO2@1 Synthetic SaaS B
 
+|字段|Synthetic SaaS A|Synthetic SaaS B|
+|---|---|---|
+|软件服务价格|冲突：99 USD / 129 USD|149 USD|
+|记忆|Officially claimed; performance untested|未知|
+
+同一格出现多个数值表示来源或口径不同，口径见各产品档案。
+
 ## 03 企业与团队
 
-暂无该维度的综合分析；待研究并在claims中记录。
+暂无这一节的分析。在 analysis/wiki/competitor-profiles.md 中以“## 企业与团队”为标题撰写后重新 render，内容会并入此处。
 
 ## 04 产品定位
 
-暂无该维度的综合分析；待研究并在claims中记录。
+暂无这一节的分析。在 analysis/wiki/competitor-profiles.md 中以“## 产品定位”为标题撰写后重新 render，内容会并入此处。
 
 ## 05 产品功能
 
-暂无该维度的综合分析；待研究并在claims中记录。
+暂无这一节的分析。在 analysis/wiki/competitor-profiles.md 中以“## 产品功能”为标题撰写后重新 render，内容会并入此处。
 
 ## 06 产品体验
 
-暂无该维度的综合分析；待研究并在claims中记录。
+暂无这一节的分析。在 analysis/wiki/competitor-profiles.md 中以“## 产品体验”为标题撰写后重新 render，内容会并入此处。
 
 ## 07 技术路线
 
-暂无该维度的综合分析；待研究并在claims中记录。
+暂无这一节的分析。在 analysis/wiki/competitor-profiles.md 中以“## 技术路线”为标题撰写后重新 render，内容会并入此处。
 
 ## 08 商业模式
 
-暂无该维度的综合分析；待研究并在claims中记录。
+暂无这一节的分析。在 analysis/wiki/competitor-profiles.md 中以“## 商业模式”为标题撰写后重新 render，内容会并入此处。
 
 ## 09 市场表现
 
-|字段|值|状态|单位/币种|地区/期间/产品版本|事实版本|证据版本|
-|---|---|---|---|---|---|---|
-|营收|未知/待核验|not_disclosed|currency USD|US / 2026-11-30 / v1|FACT-A-REV@1||
-|营收|未知/待核验|unknown|currency USD|US / 2026-11-30 / v1|FACT-B-REV@1||
-|销量|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-20@1||
-|利润|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-22@1||
-|活跃用户|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO1-26@1||
-|销量|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-20@1||
-|利润|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-22@1||
-|活跃用户|未知/待核验|unknown| |US / 2026-11-30 / v1|FACT-MISSING-PROD-DEMO2-26@1||
+未知：Synthetic SaaS B·营收、Synthetic SaaS A·销量、Synthetic SaaS A·利润、Synthetic SaaS A·活跃用户、Synthetic SaaS B·销量、Synthetic SaaS B·利润、Synthetic SaaS B·活跃用户
+
+未披露：Synthetic SaaS A·营收
 
 ## 10 壁垒与成败
 
-暂无该维度的综合分析；待研究并在claims中记录。
+暂无这一节的分析。在 analysis/wiki/competitor-profiles.md 中以“## 壁垒与成败”为标题撰写后重新 render，内容会并入此处。
 
 ## 11 可迁移能力
 
-暂无该维度的综合分析；待研究并在claims中记录。
+暂无这一节的分析。在 analysis/wiki/competitor-profiles.md 中以“## 可迁移能力”为标题撰写后重新 render，内容会并入此处。
 
 ## 12 结论与待验证假设
 

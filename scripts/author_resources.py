@@ -180,13 +180,13 @@ def make_schemas():
 
 def make_fields():
     base = [
-        ("name", "产品名称", "P0"), ("company", "所属公司及国家与成立时间", "P0"),
+        ("name", "产品名称", "P1"), ("company", "所属公司及国家与成立时间", "P0"),
         ("founders", "创始人与团队背景", "P1"), ("launch_date", "发布及上市时间", "P0"),
         ("funding", "融资轮次金额投资者", "P1"), ("form", "产品形态", "P0"),
         ("target_users", "面向对象", "P0"), ("pain", "解决痛点", "P0"),
         ("scenarios", "使用场景", "P0"), ("value", "核心价值", "P0"),
-        ("core_features", "核心功能", "P0"), ("strengths", "优势功能", "P0"),
-        ("limitations", "存在缺陷", "P0"), ("interaction", "交互方式", "P0"),
+        ("core_features", "核心功能", "P0"), ("strengths", "优势功能", "P1"),
+        ("limitations", "存在缺陷", "P1"), ("interaction", "交互方式", "P0"),
         ("user_flow", "使用流程", "P1"), ("privacy", "隐私安全", "P1"),
         ("pricing.hardware_price", "硬件售价", "P0"), ("pricing.service_price", "软件服务价格", "P0"),
         ("revenue_model", "盈利模式", "P0"), ("channels", "销售渠道", "P1"),
@@ -194,10 +194,10 @@ def make_fields():
         ("crowdfunding", "众筹金额", "P0"), ("preorders", "预订", "P0"),
         ("registered_users", "注册用户", "P0"), ("active_users", "活跃用户", "P0"),
         ("paying_users", "付费用户", "P0"), ("retention", "留存", "P0"),
-        ("feedback", "用户反馈", "P0"), ("competitive_advantage", "竞争优势", "P0"),
-        ("moat", "核心壁垒", "P1"), ("transferable", "可借鉴内容", "P0"),
-        ("opportunity_hypotheses", "潜在机会假设", "P0"), ("sources", "参考资料", "P0"),
-        ("website", "官网", "P0"), ("market_size", "市场规模", "P0"),
+        ("feedback", "用户反馈", "P0"), ("competitive_advantage", "竞争优势", "P1"),
+        ("moat", "核心壁垒", "P1"), ("transferable", "可借鉴内容", "P1"),
+        ("opportunity_hypotheses", "潜在机会假设", "P1"), ("sources", "参考资料", "P1"),
+        ("website", "官网", "P1"), ("market_size", "市场规模", "P0"),
         ("growth_rate", "市场增长率", "P0"),
     ]
     ext = {
@@ -319,7 +319,7 @@ for each material claim. Keep subjective weights separate from facts; the user d
     from make_examples import configuration
     template_config = configuration("full-research", "Edit this research project")
     template_config.update(project_id="MDP-NEW", objective="Replace with your actual decision question",
-                           geography="Specify geography", as_of="2026-11-30")
+                           geography="Specify geography", as_of="2026-11-30", extensions=[])
     text(ASSETS / "templates/project.yaml", yaml.safe_dump(template_config, allow_unicode=True, sort_keys=False))
 
 
