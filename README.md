@@ -137,8 +137,11 @@ produce an explicit gap/partial result, not fabricated experiments or completed 
 
 By default a skill works in **quick mode**: it researches with the host's tools and answers in
 the chat, conclusion first, with sources, unknowns and next steps, and writes a single Markdown
-report only when the content does not fit or you ask for a file. It uses the structured workspace
-described below when you ask for traceable records, resumable or multi-stage research, or Excel.
+report only when the content does not fit or you ask for a file. When a route chains two or more
+research steps, or you ask for traceable records, Excel, a report or review materials, it
+recommends the structured workspace described below, whose results dashboard gathers every
+step, source and review brief in one auto-refreshing page; you decide. A quick-mode session can
+be upgraded midway without redoing the research.
 
 The Agent should clarify the decision, scope, materials, intended outputs and workspace;
 choose a specialist or complete workflow; then read/search and analyze. Creating a folder

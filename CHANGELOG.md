@@ -4,6 +4,10 @@
 
 Changes since 0.1.0-alpha.1. Nothing here has been run on a real host; see docs/progress.md.
 
+- Multi-step routes and requests for reports or review materials now lead to a recommendation
+  of structured mode and its results dashboard instead of a separate Markdown file; the user
+  decides. workspace-protocol.md gains an "Upgrading from quick mode" backfill procedure, and
+  hosts with a browser or preview pane open the dashboard there.
 - Skills default to a quick mode that answers in chat without a workspace. Structured mode is
   used on request. All twelve SKILL.md files are rewritten to a common shape with a shared
   working agreement (at most three questions, conclusion-first delivery, evidence rules).
