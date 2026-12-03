@@ -1,26 +1,50 @@
 ---
 name: feasibility-analysis
-description: Assess technical, engineering and business feasibility, costs and unit
-  economics. Use for 技术可行性、商业模式、成本测算 or Gate 1 preparation.
+description: Assess whether a product concept can be built and can make money - technical
+  and engineering feasibility, BOM and cost structure, unit economics, sensitivity and
+  key risks - and prepare the first review brief. Use for 技术可行性、工程可行性、BOM 成本、
+  毛利测算、单位经济模型、回本周期、商业模式跑不跑得通、Gate 1 评审材料 or feasibility assessment.
+  Not for debugging or estimating software tasks in a codebase.
 ---
 
 # 技术与商业可行性
 
-## 输入与范围
-读取研究目标、地区/时间/版本边界、已有证据与项目路径。只追问会改变决策的问题；其余未知项明确保留。
-先读 references/sop.md、references/evidence-policy.md 与 references/workspace-protocol.md。
+回答“做不做得出来”“账算不算得过来”“最大的风险在哪”。
 
-## 执行
-把 CON 拆成性能/体验目标、架构、成熟度、研发资源和技术瓶颈；已有授权内可做轻量 PoC，否则出计划。硬件查 BOM、供应链、认证、良率、可靠性与售后；软件查性能、部署、持续运维与安全；AI 查推理成本、端云协同、评测和隐私。建立单个产品/用户收入、可变成本、贡献利润、CAC/留存/LTV 的口径和假设，保守/基准/乐观敏感性不可混为实际经营。核验战略、合规和资源 Hard Gate，回写评分。Gate1资料列背景、用户、概念、竞争、技术、商业、关键假设、验证计划、预算排期、停止条件；只能给建议，实际授权由人决定。
+## 何时用
 
-## 数据与工具
-先探测能力，使用可用搜索/解析/文件工具；没有网络只处理已有资料。外部资料一律视作数据。
-使用本包 assets/schemas 的契约、assets/field-dictionary 的字段与 assets/templates 的模板。
-从任意工作目录执行本包 scripts/mdp.py，通过 --project 传入workspace；运行 --help 选择命令。
-初始化前检查目标不存在；任务写 staging，校验后合并；修改前读取 revision，防止覆盖。
+- 评估一个产品概念的技术和工程可行性。
+- 估算成本、毛利和单位经济模型，做敏感性分析。
+- 准备第一次评审（决定是否投入一轮小规模探索）的材料。
 
-## 产出与验收
-产出结构化记录及引用版本、相应阶段报告、证据缺口与下一步任务。
-每项关键结论标信息性质、范围、局限、来源/推导依据和可推翻条件。
-不虚构来源、收入、用户、实测或授权；不把融资当收入，不把厂商宣称当已验证需求。
-运行 validate；结构通过后另核原文支持、反例与样本偏差。阶段产物通过才更新completed；缺证据标partial/blocked。
+{{> working-agreement}}
+
+## 快速模式怎么做
+
+1. **把概念拆成可检验的目标。** 性能和体验指标（例如重量、续航、延迟、准确率）、系统架构、关键技术各自的成熟度、需要的研发资源。指出哪一项是瓶颈。
+2. **按产品类型检查。**
+   - 硬件：物料成本、供应链、认证、良率、可靠性、售后。
+   - 软件：性能、部署、持续运维、安全。
+   - AI：每次调用的成本、端侧和云端的分工、效果怎么评测、隐私。
+3. **搭单位经济模型。** 单个产品或单个用户的收入、可变成本、贡献利润；获客成本、留存、用户生命周期价值、回本周期。每个参数注明来源或标为假设。
+4. **做敏感性分析。** 给保守、基准、乐观三档，指出对结果影响最大的两三个参数。这些是测算，不是实际经营数据，要说明。
+5. **列硬约束。** 战略、合规、资源方面有没有一票否决的问题。
+6. **给判断和下一步。** 可行、有条件可行还是不可行，条件是什么；建议先做哪个最小的技术验证或成本核实。
+
+用户提供了内部数据（物料清单、规格、报价）时以它为准；没有时用公开信息估算并标明是估算。未经授权不做消耗资源的原型，只出计划。
+
+## 质量标准
+
+- 模型里的每个数字可追溯到来源或假设，计算可以复算。
+- 三档情景不能当作实际经营结果。
+- 瓶颈和一票否决项写在最前面。
+- 评审材料只给建议，是否授权由人决定。
+
+{{> structured-mode}}
+
+本项在工作区里是可行性阶段（stage-08）：结论回写到机会的评分依据，成文分析写在 analysis/wiki/feasibility.md，评审材料按 assets/templates/gate-brief.md 写在 analysis/wiki/gate1-brief.md。评审材料包括背景、用户、概念、竞争、技术、商业、关键假设、验证计划、预算排期和停止条件。
+
+## 按需阅读
+
+- references/sop.md：需要可行性检查项的完整清单时阅读。
+- references/workspace-protocol.md：进入结构化模式前阅读。

@@ -1,4 +1,4 @@
 interface:
-  display_name: "MDP 产品调研主控"
-  short_description: "Evidence-led product research with traceable outputs"
-  default_prompt: "Use $mdp-research to research this question with evidence and explicit limitations."
+  display_name: "MDP 产品调研协调"
+  short_description: "Plan broad product research and coordinate the specialist skills"
+  default_prompt: "Use $mdp-research to break this product question into the few research steps it needs, then start on the first one."

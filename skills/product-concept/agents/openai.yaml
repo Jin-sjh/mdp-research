@@ -1,4 +1,4 @@
 interface:
   display_name: "产品概念与定位"
-  short_description: "Evidence-led product research with traceable outputs"
-  default_prompt: "Use $product-concept to research this question with evidence and explicit limitations."
+  short_description: "Turn an opportunity into compared product concepts and positioning"
+  default_prompt: "Use $product-concept to design and compare product concepts for this opportunity, with an MVP boundary."

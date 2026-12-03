@@ -1,4 +1,4 @@
 interface:
   display_name: "证据核查"
-  short_description: "Evidence-led product research with traceable outputs"
-  default_prompt: "Use $evidence-verification to research this question with evidence and explicit limitations."
+  short_description: "Check whether claims and numbers are supported by their sources"
+  default_prompt: "Use $evidence-verification to check these claims against their original sources and flag what does not hold."

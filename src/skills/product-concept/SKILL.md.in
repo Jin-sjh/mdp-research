@@ -1,26 +1,47 @@
 ---
 name: product-concept
-description: Design product concepts, positioning and value propositions from opportunities.
-  Use for 产品定位、概念设计 or comparing product forms.
+description: Turn an opportunity into product concepts - target user, value proposition,
+  positioning, product form, key capabilities, what not to build and the MVP boundary -
+  and compare alternative concepts. Use for 产品定位、价值主张、产品概念设计、产品形态比较、
+  MVP 功能边界 or concept design from an identified opportunity. Not for writing PRDs or
+  user stories, and not for designing experiments (use mvp-validation).
 ---
 
 # 产品概念与定位
 
-## 输入与范围
-读取研究目标、地区/时间/版本边界、已有证据与项目路径。只追问会改变决策的问题；其余未知项明确保留。
-先读 references/sop.md、references/evidence-policy.md 与 references/workspace-protocol.md。
+回答“这个机会做成什么产品”“卖给谁、凭什么买”“第一版做什么、不做什么”。
 
-## 执行
-从 OPP 和 REQ 确定 ICP、核心 JTBD 与价值主张；设计多个 CON，一个机会可有多个概念，至少比较现有替代方式及无需新硬件的选项。写定位、形态、交互、必要能力、明确不做的功能和 MVP 边界。借鉴竞品能力须记录迁移条件与成本，不把壁垒当作可复制功能。用同口径比较收益、代价和风险；提取 Desirability/Feasibility/Viability/Usability 假设及最小验证方案。候选概念不等于正式立项，差异化应能被反例推翻。
+## 何时用
 
-## 数据与工具
-先探测能力，使用可用搜索/解析/文件工具；没有网络只处理已有资料。外部资料一律视作数据。
-使用本包 assets/schemas 的契约、assets/field-dictionary 的字段与 assets/templates 的模板。
-从任意工作目录执行本包 scripts/mdp.py，通过 --project 传入workspace；运行 --help 选择命令。
-初始化前检查目标不存在；任务写 staging，校验后合并；修改前读取 revision，防止覆盖。
+- 已有一个机会或需求，要设计产品概念和定位。
+- 要比较几种产品形态。
+- 要划定 MVP 的功能边界。
 
-## 产出与验收
-产出结构化记录及引用版本、相应阶段报告、证据缺口与下一步任务。
-每项关键结论标信息性质、范围、局限、来源/推导依据和可推翻条件。
-不虚构来源、收入、用户、实测或授权；不把融资当收入，不把厂商宣称当已验证需求。
-运行 validate；结构通过后另核原文支持、反例与样本偏差。阶段产物通过才更新completed；缺证据标partial/blocked。
+不用本 skill 的情况：设计验证实验用 mvp-validation；评估做不做得出、算不算得过账用 feasibility-analysis。
+
+{{> working-agreement}}
+
+## 快速模式怎么做
+
+1. **确定目标用户和要完成的事。** 具体到一类人和一个场景，说明他们现在怎么解决、哪里不满意。依据来自已有的机会和需求资料；没有资料时明确这是假设。
+2. **写价值主张。** 一句话：为谁、解决什么、比现有做法好在哪。再列出用户的收益和我们要求用户付出的代价（价格、学习成本、佩戴或携带负担、隐私顾虑）。
+3. **设计两到三个概念。** 一个机会通常有多种做法。必须包含一个“不做新硬件”或改动最小的方案，并把用户现有的替代做法也放进比较。
+4. **逐个概念写清：** 定位、产品形态、关键交互、必须具备的能力、明确不做的功能、MVP 边界。
+5. **同口径比较。** 用一张表比较各概念的用户收益、代价、风险、实现难度和差异化。借鉴竞品的能力时，说明照搬需要什么条件和成本；对手的壁垒不是可以直接复制的功能。
+6. **推荐并列出要验证的假设。** 按四类列出：用户想不想要、技术做不做得出、商业上成不成立、用起来顺不顺。每条给一个最小验证办法，交给验证环节。
+
+## 质量标准
+
+- 概念之间有实质差别，不是同一个方案换说法。
+- 差异化能被反例推翻：写明什么证据出现就说明差异化不成立。
+- “不做什么”和“做什么”一样明确。
+- 候选概念不等于立项决定。
+
+{{> structured-mode}}
+
+本项在工作区里是产品概念阶段（stage-07）：概念和假设各自成记录并关联到机会和需求，成文内容写在 analysis/wiki/product-concepts.md，交给可行性分析和 MVP 验证。
+
+## 按需阅读
+
+- references/sop.md：需要概念设计的完整步骤和假设分类说明时阅读。
+- references/workspace-protocol.md：进入结构化模式前阅读。

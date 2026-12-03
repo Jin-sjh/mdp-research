@@ -1,4 +1,4 @@
 interface:
-  display_name: "MVP实验与立项"
-  short_description: "Evidence-led product research with traceable outputs"
-  default_prompt: "Use $mvp-validation to research this question with evidence and explicit limitations."
+  display_name: "MVP 实验与立项"
+  short_description: "Design minimal experiments and evaluate results for initiation"
+  default_prompt: "Use $mvp-validation to rank the riskiest assumptions and design the cheapest experiments to test them."

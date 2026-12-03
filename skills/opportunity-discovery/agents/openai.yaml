@@ -1,4 +1,4 @@
 interface:
   display_name: "机会识别与评估"
-  short_description: "Evidence-led product research with traceable outputs"
-  default_prompt: "Use $opportunity-discovery to research this question with evidence and explicit limitations."
+  short_description: "Find unmet needs from supply and demand, then rank opportunities"
+  default_prompt: "Use $opportunity-discovery to find the gaps between these needs and existing products and rank the opportunities."

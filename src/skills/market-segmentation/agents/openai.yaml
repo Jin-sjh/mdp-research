@@ -1,4 +1,4 @@
 interface:
   display_name: "赛道与市场细分"
-  short_description: "Evidence-led product research with traceable outputs"
-  default_prompt: "Use $market-segmentation to research this question with evidence and explicit limitations."
+  short_description: "Segment a market, size TAM/SAM/SOM and pick where to enter"
+  default_prompt: "Use $market-segmentation to segment this market, size the segments and recommend where to enter."
