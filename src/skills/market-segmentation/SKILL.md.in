@@ -45,5 +45,7 @@ description: Segment a market, estimate TAM/SAM/SOM, and compare candidate segme
 
 ## 按需阅读
 
+- references/methods.md：需要选细分维度、自下而上测算、三层市场或吸引力与匹配度比较的具体做法时阅读。
+- references/source-strategy.md：联网调研需要多轮搜索时阅读：怎么搜、什么问题找什么来源、查到什么程度可以停。
 - references/sop.md：需要细分标签体系和测算口径的完整说明时阅读。
 - references/workspace-protocol.md：进入结构化模式前阅读。

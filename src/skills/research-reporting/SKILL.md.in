@@ -46,5 +46,6 @@ description: Turn existing research findings and workspace data into reports and
 
 ## 按需阅读
 
+- references/sop.md：三种常用结构、表格规则和交付前检查，整理正式报告时阅读。
 - references/workspace-protocol.md：进入结构化模式前阅读。
 - references/appendix-mapping.md：需要字段与报告模块、工作表的对应关系时阅读。

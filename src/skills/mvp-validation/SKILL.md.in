@@ -50,5 +50,6 @@ description: Design the cheapest experiments that test a product's riskiest assu
 
 ## 按需阅读
 
+- references/methods.md：需要假设排序、实验选型、事先写好的实验卡、样本和阈值或读结果的具体做法时阅读。
 - references/sop.md：需要各类实验方法的适用条件和立项评审标准时阅读。
 - references/workspace-protocol.md：进入结构化模式前阅读。
