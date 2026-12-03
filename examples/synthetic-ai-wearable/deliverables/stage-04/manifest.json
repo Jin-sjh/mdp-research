@@ -1,14 +1,14 @@
 {
-  "snapshot_hash": "3a57607a59ce8351d8dc271858d19e1b746b42ae016318b1356f4b1785c832ae",
+  "snapshot_hash": "ed3ade3e5abd5d58f50109690edcdc2e464b6509bdb04228d6d11d57ce63c679",
   "paths": [
     "deliverables/stage-04/products/PROD-DEMO1.md",
     "deliverables/stage-04/products/PROD-DEMO2.md",
     "deliverables/stage-04/synthesis.md"
   ],
-  "generated_at": "2026-11-30T14:10:37.055343+00:00",
+  "generated_at": "2026-12-03T03:22:23.140073+00:00",
   "artifact_hashes": {
-    "deliverables/stage-04/products/PROD-DEMO1.md": "b8b1a23d6fed305632e2b1c63fe143f0321239b26ba177f180cf7c7ee60d9de2",
-    "deliverables/stage-04/products/PROD-DEMO2.md": "8e603c0a92b37d9625a1acf96222f8b52c2ec84b3b8d57ee585df5094d6b09cc",
-    "deliverables/stage-04/synthesis.md": "3670b7d6561172ff02ddb627aed47f0ae26c5c358513abab9e326fe0b7ec7e6e"
+    "deliverables/stage-04/products/PROD-DEMO1.md": "d625ac10d565a95deb738744ab8df1b7b42486b9ec009d29c6d3ce818b6b5345",
+    "deliverables/stage-04/products/PROD-DEMO2.md": "ba61778a60a0fd468ff23aaa70cca84b4a3213f089802add43b7afe838e6cac6",
+    "deliverables/stage-04/synthesis.md": "fb57ec1e0f71609e43a2f24e65f83115a3688b01a223873aff565596691c1ce3"
   }
 }

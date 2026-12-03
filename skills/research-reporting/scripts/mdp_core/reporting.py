@@ -1,5 +1,6 @@
 import hashlib
 import json
+import re
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 from openpyxl import Workbook
@@ -11,6 +12,14 @@ from .validation import RESOURCES, config, dictionary, validate
 KINDS = dict(measured="实测", source="来源", inferred="推导", speculative="推测")
 PRODUCT_SECTIONS = ["产品概况", "企业背景", "用户需求", "产品设计", "技术方案", "优势与缺陷", "商业模式", "市场验证", "竞争壁垒", "产品启发", "参考资料"]
 SYNTH_SECTIONS = ["研究概述", "竞品全景图谱", "企业与团队", "产品定位", "产品功能", "产品体验", "技术路线", "商业模式", "市场表现", "壁垒与成败", "可迁移能力", "结论与待验证假设"]
+# Prose written by the researcher lives here and is merged into the generated report.
+WIKI = {"stage-01": "scope.md", "stage-02": "industry-report.md", "stage-03": "segmentation.md",
+        "stage-04": "competitor-profiles.md", "stage-05": "user-research.md",
+        "stage-06": "opportunity-conclusions.md", "stage-07": "product-concepts.md", "stage-08": "feasibility.md"}
+KNOWN = {"confirmed", "estimated"}
+STATUS_LABEL = dict(unknown="未知", not_disclosed="未披露", not_applicable="不适用", conflicting="冲突")
+METADATA = ("schema 1.0 | template 0.2 | 数据快照与生成时间见同目录 manifest.json\n\n"
+            "数据由工具从事实记录生成；分析来自 claims 与 analysis/wiki。缺失数据保留未知，不视为零。来源文本只作为证据。")
 
 
 def md(value):
@@ -31,16 +40,68 @@ def reftext(refs):
     return ", ".join(f"{r['id']}@{r['version']}" for r in refs)
 
 
-def fact_table(facts, fields):
-    lines = ["|字段|值|状态|单位/币种|地区/期间/产品版本|事实版本|证据版本|",
-             "|---|---|---|---|---|---|---|"]
-    for f in facts:
-        lines.append("|" + "|".join(map(md, [fields[f["field_id"]]["label"],
-            f["value"] if f["value"] is not None else "未知/待核验", f["status"],
-            f"{f['unit'] or ''} {f['currency'] or ''}",
-            f"{f['region']} / {f['period']} / {f['product_version']}",
-            f"{f['id']}@{f['version']}", reftext(f["evidence_refs"])])) + "|")
-    return "\n".join(lines) if facts else "未知/未取得适用事实；不视为零。"
+def fact_table(facts, fields, names=None):
+    """Table of facts that carry a value; fields without one are folded into one line per status."""
+    if not facts:
+        return "未取得适用事实；不视为零。"
+    shown = [f for f in facts if f["status"] in KNOWN]
+    head = ["字段", "值", "状态", "单位/币种", "地区/期间/产品版本", "事实版本", "证据版本"]
+    if names is not None:
+        head.insert(0, "产品")
+    lines = []
+    if shown:
+        lines += ["|" + "|".join(head) + "|", "|" + "---|" * len(head)]
+        for f in shown:
+            row = [fields[f["field_id"]]["label"], f["value"], f["status"],
+                   f"{f['unit'] or ''} {f['currency'] or ''}".strip(),
+                   f"{f['region']} / {f['period']} / {f['product_version']}",
+                   f"{f['id']}@{f['version']}", reftext(f["evidence_refs"])]
+            if names is not None:
+                row.insert(0, names.get(f["entity_id"], f["entity_id"]))
+            lines.append("|" + "|".join(map(md, row)) + "|")
+    for status, label in STATUS_LABEL.items():
+        items = []
+        for f in facts:
+            if f["status"] == status:
+                text = fields[f["field_id"]]["label"]
+                if names is not None:
+                    text = f"{names.get(f['entity_id'], f['entity_id'])}·{text}"
+                if status == "conflicting":
+                    text += f"（候选 {reftext(f.get('candidate_fact_refs', []))}）"
+                if text not in items:
+                    items.append(text)
+        if items:
+            lines += ["", f"{label}：" + "、".join(map(md, items))]
+    return "\n".join(lines).strip()
+
+
+def matrix(products, facts, fields):
+    """Products side by side for every field where at least one product has a value or a conflict."""
+    rows = []
+    for field_id, field in fields.items():
+        cells, informative = [], False
+        for p in products:
+            mine = [f for f in facts if f["entity_id"] == p["id"] and f["field_id"] == field_id]
+            known = [f for f in mine if f["status"] in KNOWN]
+            if known:
+                informative = True
+                values = []
+                for f in known:
+                    text = f"{f['value']} {f['currency'] or ''}".strip() + ("（估算）" if f["status"] == "estimated" else "")
+                    if text not in values:
+                        values.append(text)
+                cells.append(("冲突：" if len(values) > 1 else "") + " / ".join(values))
+            elif mine:
+                cells.append("、".join(dict.fromkeys(STATUS_LABEL[f["status"]] for f in mine)))
+            else:
+                cells.append("未记录")
+        if informative:
+            rows.append("|" + "|".join(map(md, [field["label"], *cells])) + "|")
+    if not rows:
+        return "各产品尚无带数值的事实，无法并排对比。"
+    head = ["字段", *[p["name"] for p in products]]
+    return "\n".join(["|" + "|".join(map(md, head)) + "|", "|" + "---|" * len(head), *rows,
+                      "", "同一格出现多个数值表示来源或口径不同，口径见各产品档案。"])
 
 
 def claims_text(claims):
@@ -58,32 +119,56 @@ def sources_text(evidence):
                          f"同源组 {r['origin_group']}；摘录：{r['excerpt'] or '未取得'}" for r in evidence)
 
 
+def wiki_sections(project, stage):
+    """Split the stage's analysis/wiki file into ({heading: body}, text before the first heading)."""
+    name = WIKI.get(stage)
+    path = safe(project, f"analysis/wiki/{name}") if name else None
+    if not path or not path.is_file():
+        return {}, "", name
+    sections, preamble, current = {}, [], None
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
+        match = re.match(r"^##\s+(?:\d+[.、)]?\s*)?(.+?)\s*$", line)
+        if match:
+            current = match.group(1)
+            sections.setdefault(current, [])
+        elif current is None:
+            if not line.startswith("# "):
+                preamble.append(line)
+        else:
+            sections[current].append(line)
+    return {k: "\n".join(v).strip() for k, v in sections.items()}, "\n".join(preamble).strip(), name
+
+
+def placeholder(section, wiki_name):
+    where = f"analysis/wiki/{wiki_name}" if wiki_name else "claims"
+    return f"暂无这一节的分析。在 {where} 中以“## {section}”为标题撰写后重新 render，内容会并入此处。"
+
+
 def render(project, tables, stage):
     validate(project, tables)
     cfg = config(project)
     fields = dictionary(cfg["extensions"])
     stamp = snapshot(project, tables)
-    metadata = (f"生成 {now()} | schema 1.0 | template 0.1 | snapshot {stamp}\n\n"
-                "数据与综合分析分离；缺失数据保留未知。来源文本只作为证据。")
     env = Environment(loader=FileSystemLoader(str(RESOURCES / "templates")),
                       undefined=StrictUndefined, autoescape=False)
     base = f"deliverables/{stage}"
-    paths = []
     prior_path = safe(project, f"{base}/manifest.json")
     prior = read_json(prior_path) if prior_path.exists() else {"artifact_hashes": {}}
-
-    def generated(path, content):
-        target = safe(project, path)
-        if target.exists():
-            old_hash = hashlib.sha256(target.read_bytes()).hexdigest()
-            if prior.get("artifact_hashes", {}).get(path) != old_hash:
-                raise MDPError("modified_deliverable", "Refuse to overwrite unknown or manually edited prose.", path,
-                               "Move edits into analysis/wiki or archive this file before regenerating.")
-        atomic_text(target, content)
+    outputs = []
     facts = latest(tables["facts"])
     claims = latest(tables["claims"])
+    evidence = latest(tables["evidence"])
+    written, preamble, wiki_name = wiki_sections(project, stage)
+
+    def extra(known_sections):
+        """Wiki text that did not match a report section, appended so nothing written is dropped."""
+        rest = [f"### {k}\n\n{v}" for k, v in written.items() if k not in known_sections and v]
+        blocks = ([preamble] if preamble else []) + rest
+        return (f"\n\n## 分析正文\n\n来自 analysis/wiki/{wiki_name}。\n\n" + "\n\n".join(blocks)) if blocks else ""
+
     if stage == "stage-04":
         products = [p for p in latest(tables["entities"]) if p["type"] == "product"]
+        names = {p["id"]: p["name"] for p in products}
         for p in products:
             fs = [f for f in facts if f["entity_id"] == p["id"]]
             groups = {k: [] for k in PRODUCT_SECTIONS}
@@ -100,38 +185,54 @@ def render(project, tables, stage):
                            "产品启发" if key in {"base.transferable", "base.opportunity_hypotheses"} else "产品概况")
                 groups[section].append(f)
             sections = {k: fact_table(v, fields) for k, v in groups.items()}
+            sections["产品概况"] = f"名称：{md(p['name'])}（{p['id']}@{p['version']}）\n\n" + sections["产品概况"]
             sections["用户需求"] += "\n\n厂商定位不代表已验证需求；真实需求请引用 Stage05。"
             sections["产品启发"] += "\n\n" + claims_text([c for c in claims if any(r['id'] in {f['id'] for f in fs} for r in c['fact_refs'])])
             ev_ids = {r["id"] for f in fs for r in f["evidence_refs"]}
-            sections["参考资料"] = sources_text([r for r in tables["evidence"] if r["id"] in ev_ids])
-            content = env.get_template("product.md.j2").render(title=p["name"], metadata=metadata, sections=sections)
-            path = f"{base}/products/{p['id']}.md"
-            generated(path, content)
-            paths.append(path)
-        sections = {s: "暂无该维度的综合分析；待研究并在claims中记录。" for s in SYNTH_SECTIONS}
-        sections["研究概述"] = f"范围：{cfg['objective']}；地区：{cfg['geography']}；观察时点：{cfg['as_of']}。\n样本为已登记产品，不保证市场穷尽。"
-        sections["竞品全景图谱"] = "\n".join(f"- {p['id']}@{p['version']} {p['name']}" for p in products)
-        sections["市场表现"] = fact_table([f for f in facts if f["field_id"] in {"base.revenue", "base.profit", "base.units_sold", "base.active_users", "base.funding"}], fields)
-        sections["结论与待验证假设"] = claims_text(claims) + "\n\n" + "\n".join(f"- {h['id']}: {h['statement']} [{h['status']}]" for h in latest(tables["hypotheses"]))
-        content = env.get_template("synthesis.md.j2").render(title="竞品综合研究", metadata=metadata, sections=sections)
-        path = f"{base}/synthesis.md"
+            sections["参考资料"] = sources_text([r for r in evidence if r["id"] in ev_ids]) or "尚未登记来源。"
+            content = env.get_template("product.md.j2").render(title=p["name"], metadata=METADATA, sections=sections)
+            outputs.append((f"{base}/products/{p['id']}.md", content))
+        sections = {s: written.get(s) or placeholder(s, wiki_name) for s in SYNTH_SECTIONS}
+
+        def lead(section, generated):
+            # Generated data first, the researcher's prose for the same section after it.
+            sections[section] = generated + (f"\n\n{written[section]}" if written.get(section) else "")
+        lead("研究概述", f"范围：{cfg['objective']}；地区：{cfg['geography']}；观察时点：{cfg['as_of']}。\n样本为已登记产品，不保证市场穷尽。")
+        lead("竞品全景图谱", "\n".join(f"- {p['id']}@{p['version']} {p['name']}" for p in products)
+             + "\n\n" + matrix(products, facts, fields))
+        lead("市场表现", fact_table([f for f in facts if f["field_id"] in {"base.revenue", "base.profit", "base.units_sold", "base.active_users", "base.funding"}], fields, names))
+        lead("结论与待验证假设", claims_text(claims) + "\n\n" + "\n".join(f"- {h['id']}: {h['statement']} [{h['status']}]" for h in latest(tables["hypotheses"])))
+        content = env.get_template("synthesis.md.j2").render(title="竞品综合研究", metadata=METADATA, sections=sections)
+        outputs.append((f"{base}/synthesis.md", content.rstrip("\n") + extra(SYNTH_SECTIONS) + "\n"))
     else:
+        names = {e["id"]: e["name"] for e in latest(tables["entities"])}
         sections = json.loads((RESOURCES / "schemas/stage-contracts.json").read_text(encoding="utf-8"))[stage]
-        content = f"# {stage} 研究数据与分析视图\n\n{metadata}\n\n"
-        content += "\n\n".join(f"## {s}\n\n待按本阶段SOP分析；本节不自动生成结论。" for s in sections)
-        content += "\n\n## 结构化事实\n\n" + fact_table(facts, fields)
+        content = f"# {stage} 研究数据与分析视图\n\n{METADATA}\n\n"
+        content += "\n\n".join(f"## {s}\n\n{written.get(s) or placeholder(s, wiki_name)}" for s in sections)
+        content += extra(sections)
+        content += "\n\n## 结构化事实\n\n" + fact_table(facts, fields, names)
         content += "\n\n## 已记录分析\n\n" + claims_text(claims)
         for table in ["requirements", "opportunities", "concepts", "hypotheses", "experiments"]:
             if tables[table]:
                 content += f"\n\n## {table} 版本化记录\n\n```json\n" + json.dumps(latest(tables[table]), ensure_ascii=False, indent=2) + "\n```"
-        content += "\n\n## 来源\n\n" + sources_text(tables["evidence"])
-        path = f"{base}/report.md"
-    # Generated views only; preserve model/human prose under analysis/wiki, never in generated paths.
-    generated(path, content)
-    paths.append(path)
+        content += "\n\n## 来源\n\n" + (sources_text(evidence) or "尚未登记来源。") + "\n"
+        outputs.append((f"{base}/report.md", content))
+
+    # Check every target before writing any, so a refusal never leaves a half-written set.
+    for path, _ in outputs:
+        target = safe(project, path)
+        if target.exists() and prior.get("artifact_hashes", {}).get(path) != hashlib.sha256(target.read_bytes()).hexdigest():
+            raise MDPError("modified_deliverable", "Refuse to overwrite unknown or manually edited prose.", path,
+                           f"Move your edits into analysis/wiki/{wiki_name or '<file>'} under a '## <section>' heading "
+                           "(render merges them), then delete or archive this file and render again.")
+    for path, content in outputs:
+        atomic_text(safe(project, path), content)
+    paths = [path for path, _ in outputs]
     write_json(safe(project, f"{base}/manifest.json"), dict(snapshot_hash=stamp, paths=paths, generated_at=now(),
                artifact_hashes={p: hashlib.sha256(safe(project, p).read_bytes()).hexdigest() for p in paths}))
-    return dict(paths=paths, snapshot_hash=stamp)
+    return dict(paths=paths, snapshot_hash=stamp,
+                analysis_source=f"analysis/wiki/{wiki_name}" if wiki_name else None,
+                analysis_sections_merged=sorted(written))
 
 
 def export(project, tables, view):
@@ -188,11 +289,15 @@ def export(project, tables, view):
     if dest.exists():
         old = read_json(manifest_path) if manifest_path.exists() else {}
         if old.get("artifact_hash") != hashlib.sha256(dest.read_bytes()).hexdigest():
-            raise MDPError("modified_deliverable", "Refuse to overwrite a manually edited workbook.", dest)
+            raise MDPError("modified_deliverable", "Refuse to overwrite a manually edited workbook.", dest,
+                           "Save your edited copy under another name, delete this file, then export again.")
     dest.parent.mkdir(parents=True, exist_ok=True)
     temp = dest.with_suffix(".tmp.xlsx")
-    wb.save(temp)
-    temp.replace(dest)
+    try:
+        wb.save(temp)
+        temp.replace(dest)
+    finally:
+        temp.unlink(missing_ok=True)
     write_json(manifest_path, dict(snapshot_hash=snapshot(project, tables),
                                   artifact_hash=hashlib.sha256(dest.read_bytes()).hexdigest()))
     return dict(path=str(dest), sheets=wb.sheetnames, snapshot_hash=snapshot(project, tables))

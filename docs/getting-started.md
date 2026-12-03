@@ -8,11 +8,15 @@ in this repository are synthetic and safe for offline inspection.
 3. Copy assets/templates/project.yaml from that folder, edit objective, geography, date,
    workflow, extensions, budgets, approval owners and precommitted thresholds.
 4. Run `python SKILL/scripts/mdp.py init --project PATH --config CONFIG`.
-5. Ask the host to follow the skill. Run `next` and read state before each resumed task.
+5. Ask the host to follow the skill. Run `status` before each resumed task: it reports
+   dependencies, stage states, required fields still missing and the next step, and changes nothing.
 
 ## Structured task submission
 
-Put records into `staging/TASK-ID/batch.json`:
+Start a batch with `scaffold --project PATH --task TASK-ID --product "Name" --fill-missing`; it
+writes the product records, the current revision and `unknown` placeholders for required fields.
+`scaffold --task TASK-ID --result stage-04` writes the stage-result record. Edit the generated
+file, which has this shape:
 
 ```json
 {"task_id":"TASK-ID","expected_revision":0,"tables":{"entities":[],"evidence":[],"facts":[],"claims":[]}}
@@ -55,6 +59,7 @@ MVP execution. Hard Fail blocks approval; unresolved risks require bounded Condi
 
 ## Recovery
 
-Run next and validate first. If an interrupted-write journal exists, confirm no writer is active
-before recovering. A leftover lock requires manual diagnosis; do not automatically delete it.
+Run status first. If it reports an interrupted write, confirm no writer is active and run
+recover. If it reports a lock whose holder is gone, run unlock; a lock whose holder may still be
+running is removed only with `unlock --force` after a person confirms no writer is active.
 Use checkpoint manifests for revision/hash inspection and separately back up originals.

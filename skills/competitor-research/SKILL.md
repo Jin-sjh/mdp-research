@@ -75,15 +75,16 @@ description: Research one product or compare several products and competing solu
 只在用户需要可追溯记录、续跑或多阶段调研时使用。先读 references/workspace-protocol.md，里面有工作区的操作步骤、批次格式和常见错误。
 
 - 工作区放在用户指定的路径，不放在 skill 目录里。已有工作区先读 state.json，不重建、不覆盖。
+- 不确定该做什么时运行 scripts/mdp.py status：它不改动任何东西，会报告依赖、阶段状态、还缺哪些必填字段和下一步。
 - scripts/mdp.py 需要 Python 3.11+ 和 requirements.txt 里的依赖。缺依赖时告诉用户需要安装什么并征得同意；用户不同意就继续用快速模式，并注明“未经结构校验”。
-- 先完成调研和分析，再把来源、事实和结论整理成批次写入。记账不先于调研。
+- 先完成调研和分析，再把来源、事实和结论整理成批次写入。记账不先于调研。批次用 scaffold 命令生成骨架，不从零手写。
 - validate 只检查结构和引用，不代表事实正确。评审人如实填写为模型评审或人工评审，不冒充人工审批。
 - 对话里的交付要求与快速模式相同：先回答问题，再给文件路径。
 
 本项在工作区里是竞品阶段（stage-04）：
 
 - 按公司和产品去重建档；价格、销量等指标只在事实表里维护，一个指标一个口径一条记录。
-- 字段从 assets/field-dictionary 里选：基础字段加上适用于该产品的扩展（硬件、软件、AI、穿戴、Agent、订阅）。不适用的扩展不要启用，否则每个产品都要补齐无关的必填字段。
+- 字段从 assets/field-dictionary 里选：基础字段加上适用于该产品的扩展（硬件、软件、AI、穿戴、Agent、订阅）。项目只启用用得到的扩展；产品之间不同时，在产品记录的 attributes.extensions 里写明各自适用哪些。
 - 分析和结论写成 claims，并在 analysis/wiki/competitor-profiles.md 里写成文；render 生成每个产品的档案和综合分析，export 生成五个工作表的对比工作簿。
 - 竞品阶段不能认定需求成立，相关内容只生成假设，交给用户研究检验。
 

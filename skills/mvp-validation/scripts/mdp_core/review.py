@@ -10,15 +10,13 @@ import json
 import os
 import threading
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import datetime
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 try:
     import markdown as _markdown
 except ImportError:
     _markdown = None
-
-TZ = timezone(timedelta(hours=8))
 
 STAGE_SKILL = {
     "stage-01": "industry-definition", "stage-02": "industry-research",
@@ -129,6 +127,50 @@ def tab_prov(order, stages):
             f'<em>本视图产出阶段·skill（点回流程地图）</em></div>')
 
 
+def field_labels():
+    labels = {}
+    root = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                        "assets", "field-dictionary")
+    if os.path.isdir(root):
+        for name in sorted(os.listdir(root)):
+            if name.endswith(".json"):
+                with open(os.path.join(root, name), encoding="utf-8") as f:
+                    for field in json.load(f):
+                        labels[field["field_id"]] = field["label"]
+    return labels
+
+
+def comparison_table(entities, facts):
+    """Products side by side for every field where at least one product has a recorded value."""
+    products = [e for e in entities if e.get("type") == "product"]
+    if not products:
+        return "<p><em>（尚无产品记录）</em></p>"
+    labels = field_labels()
+    status_text = {"unknown": "未知", "not_disclosed": "未披露", "not_applicable": "不适用", "conflicting": "冲突"}
+    by_field = {}
+    for f in facts:
+        by_field.setdefault(f.get("field_id"), {}).setdefault(f.get("entity_id"), []).append(f)
+    rows = []
+    for field_id, per_product in by_field.items():
+        if not any(f.get("status") in ("confirmed", "estimated") for fs in per_product.values() for f in fs):
+            continue
+        cells = [esc(labels.get(field_id, field_id))]
+        for p in products:
+            mine = per_product.get(p["id"], [])
+            known = [f for f in mine if f.get("status") in ("confirmed", "estimated")]
+            if known:
+                values = list(dict.fromkeys(f"{f.get('value')} {f.get('currency') or ''}".strip() for f in known))
+                cells.append(esc(("冲突：" if len(values) > 1 else "") + " / ".join(values)))
+            elif mine:
+                cells.append(esc("、".join(dict.fromkeys(status_text.get(f.get("status"), "?") for f in mine))))
+            else:
+                cells.append("<em>未记录</em>")
+        rows.append(cells)
+    if not rows:
+        return "<p><em>（各产品尚无带数值的事实）</em></p>"
+    return table(["字段", *[p.get("name", p["id"]) for p in products]], rows)
+
+
 def build(project):
     ws = str(project)
     with open(os.path.join(ws, "state.json"), encoding="utf-8") as f:
@@ -144,6 +186,8 @@ def build(project):
     reqs = latest(load_jsonl(os.path.join(ws, "data/requirements.jsonl")))
     claims = latest(load_jsonl(os.path.join(ws, "analysis/claims.jsonl")))
     sources = latest(load_jsonl(os.path.join(ws, "evidence/sources.jsonl")))
+    cmp_tbl = comparison_table(latest(load_jsonl(os.path.join(ws, "data/entities.jsonl"))),
+                               latest(load_jsonl(os.path.join(ws, "data/facts.jsonl"))))
 
     wiki = os.path.join(ws, "analysis/wiki")
     deliv = os.path.join(ws, "deliverables")
@@ -233,7 +277,7 @@ def build(project):
 
     design_md = [fn for fn in sorted(os.listdir(deliv)) if fn.endswith(".md")] if os.path.isdir(deliv) else []
 
-    gen_at = datetime.now(TZ).isoformat(timespec="seconds")
+    gen_at = datetime.now().astimezone().isoformat(timespec="seconds")
     meta = f"rev{rev} · 生成 {gen_at} · 项目 {esc(state.get('project_id', ''))}"
     if not _markdown:
         meta += " · markdown 库缺失：纯文本渲染未校验"
@@ -260,7 +304,8 @@ def build(project):
         "users": {"title": "用户需求", "prov": ["stage-05", "stage-07"], "html":
                   block(order, "需求记录", ["stage-05"], req_tbl)
                   + block(order, "概念 ICP/JTBD", ["stage-07"], con_tbl)},
-        "competitors": {"title": "竞品", "prov": ["stage-04"], "html": ""},
+        "competitors": {"title": "竞品", "prov": ["stage-04"], "html":
+                        block(order, "产品事实对比", ["stage-04"], cmp_tbl)},
         "market": {"title": "市场行业", "prov": ["stage-01", "stage-02", "stage-03"], "html": ""},
         "design": {"title": "设计可行性", "prov": ["stage-07", "stage-08"], "html": design_blocks},
         "evidence": {"title": "证据缺口", "prov": [], "html":
@@ -369,7 +414,8 @@ RELOAD_JS = """
 
 
 def render_page(data, live_rev=None):
-    blob = json.dumps(data, ensure_ascii=False)
+    # "</" inside a script block would end it early (for example "</script>" in wiki text).
+    blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     p = data.get("progress", {})
     hprog = (f'<div class="hprog"><span>进度 {p.get("done", 0)}/{p.get("total", 0)} 阶段</span>'
              f'<div class="progbar"><i style="width:{p.get("pct", 0)}%"></i></div></div>')
@@ -386,8 +432,10 @@ def render_page(data, live_rev=None):
 
 def watch_signature(ws):
     sig = []
+    skipped = {"staging", "checkpoints", "_archive", "__pycache__", "review"}
     for root, _, files in os.walk(ws):
-        if any(p in root for p in ("staging", "checkpoints", "_archive", "__pycache__", "review")):
+        # Compare folder names inside the workspace only; the path to the workspace may contain these words.
+        if skipped & set(os.path.relpath(root, ws).split(os.sep)):
             continue
         for fn in files:
             if fn.endswith((".jsonl", ".md", ".json")):

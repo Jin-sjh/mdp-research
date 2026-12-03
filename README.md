@@ -246,7 +246,10 @@ See the [workspace guide](docs/getting-started.md) for configuration, state and 
 
 | Command | Fixed operation |
 |---|---|
+| `status` | Report dependencies, stage states, missing required fields and the next step; read-only, works without the libraries |
 | `init` / `next` | Create a workspace / list eligible or blocked work |
+| `scaffold` | Generate a starter batch: product records, `unknown` placeholders for required fields, or a stage-result record |
+| `unlock` | Remove a lock left by a process that is no longer running |
 | `validate` | Check schemas, exact references, scope and completion prerequisites |
 | `merge` / `checkpoint` | Idempotently merge staged tasks / record state and hashes |
 | `score` | Compute six-dimensional bounds and scored-weight coverage |

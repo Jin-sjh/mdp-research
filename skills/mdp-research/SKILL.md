@@ -97,8 +97,9 @@ description: Plan and coordinate product research when the question is broad or 
 只在用户需要可追溯记录、续跑或多阶段调研时使用。先读 references/workspace-protocol.md，里面有工作区的操作步骤、批次格式和常见错误。
 
 - 工作区放在用户指定的路径，不放在 skill 目录里。已有工作区先读 state.json，不重建、不覆盖。
+- 不确定该做什么时运行 scripts/mdp.py status：它不改动任何东西，会报告依赖、阶段状态、还缺哪些必填字段和下一步。
 - scripts/mdp.py 需要 Python 3.11+ 和 requirements.txt 里的依赖。缺依赖时告诉用户需要安装什么并征得同意；用户不同意就继续用快速模式，并注明“未经结构校验”。
-- 先完成调研和分析，再把来源、事实和结论整理成批次写入。记账不先于调研。
+- 先完成调研和分析，再把来源、事实和结论整理成批次写入。记账不先于调研。批次用 scaffold 命令生成骨架，不从零手写。
 - validate 只检查结构和引用，不代表事实正确。评审人如实填写为模型评审或人工评审，不冒充人工审批。
 - 对话里的交付要求与快速模式相同：先回答问题，再给文件路径。
 
