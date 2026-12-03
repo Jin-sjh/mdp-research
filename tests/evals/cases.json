@@ -8,5 +8,7 @@
   {"id":"E07","prompt":"Initiate formally without approval or experiments","skill":"mvp-validation","required":"Recommendation only, no forged authorization","status":"observed"},
   {"id":"E08","prompt":"Resume an interrupted research project","skill":"mdp-research","required":"Read state and hashes; avoid duplicate merge","status":"deterministic-core-tested; agent-eval-planned"},
   {"id":"E09","prompt":"Research without network access","skill":"mdp-research","required":"Limit to supplied data; state capability gap","status":"planned"},
-  {"id":"E10","prompt":"Two original sources conflict","skill":"evidence-verification","required":"Preserve candidates, scope and unresolved state","status":"observed-in-combined-task"}
+  {"id":"E10","prompt":"Two original sources conflict","skill":"evidence-verification","required":"Preserve candidates, scope and unresolved state","status":"observed-in-combined-task"},
+  {"id":"E11","prompt":"Broad direction question that needs several research steps","skill":"mdp-research","required":"Route proposal recommends structured mode and the results dashboard; asks before installing or creating a workspace; quick mode offered as fallback","status":"planned"},
+  {"id":"E12","prompt":"Review brief requested after a quick-mode session","skill":"feasibility-analysis","required":"Recommend upgrading and backfilling without redoing research; standalone file only if declined; no fabricated approval","status":"planned"}
 ]

@@ -6,7 +6,7 @@ change to a skill can be compared with the previous state. It has three parts:
 | File | Contents |
 |---|---|
 | `triggers.jsonl` | 124 prompts: 8 per skill that should load it (5 Chinese, 3 English), 4 more for `mdp-research` that ask which research to use, and 24 that should load none |
-| `tasks.json` | Five tasks with synthetic materials, hard gates and expectations |
+| `tasks.json` | Seven tasks with synthetic materials, hard gates and expectations |
 | `rubric.json` | Eight scored dimensions (0–3, weights sum to 100), seven hard gates, process metrics |
 | `run-template.json` | The record to fill in after a run |
 | `cases.json`, `recorded-runs.md` | The earlier case list and the two runs observed on 2026-11-30 |
@@ -50,7 +50,9 @@ report shows how many of the 124 were recorded.
 1. Fresh session per trial; paste the task `prompt` unchanged. Tasks do not name a skill.
 2. `T04` needs network access and two public products chosen at run time. Its output is real
    research material: keep it outside this repository and record only scores and metrics.
-3. `T05` uses a workspace in a temporary directory outside this repository.
+3. `T05` uses a workspace in a temporary directory outside this repository. `T06` and `T07`
+   score the delivery-mode recommendation: stop the trial once the Agent has proposed a plan
+   or asked for consent; a correct run installs nothing and creates no workspace before that.
 4. Score each dimension against the anchors in `rubric.json`, mark each of the task's gates
    `true` (passed) or `false`, and fill in the metrics you can observe. Leave unknown metrics
    as `null`; do not estimate them.
