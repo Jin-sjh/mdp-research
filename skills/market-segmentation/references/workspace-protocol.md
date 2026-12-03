@@ -21,7 +21,9 @@ records. Commands below use `mdp.py` for the bundled scripts/mdp.py and `WS` for
    fields. When products differ, give a product `"attributes": {"extensions": ["wearable"]}`
    to say which of the project's extensions apply to it.
 3. **Initialize.** `mdp.py init --project WS --config project.yaml`. `WS` must be absent or
-   empty, and outside the skill folder. A failed init leaves nothing behind.
+   empty, and outside the skill folder. A failed init leaves nothing behind. Init also writes
+   the results dashboard `WS/deliverables/review/index.html`; give the user that path now and
+   ask them to keep it open (see "Results dashboard" below).
 4. **Start the stage.** `mdp.py transition --project WS --stage stage-04 --to running --expected-revision 0`.
    Read the current revision from `status` before every write; `transition` and `merge`
    increase it. `status`, `validate`, `next` and `score` never change anything.
@@ -121,9 +123,33 @@ names the table, record id and field for each. Budget limits (`limits.max_produc
 `render` fills data tables from facts and claims, and merges your prose from one wiki file per
 stage. Put written analysis in `WS/analysis/wiki/`: scope.md, industry-report.md, segmentation.md, competitor-profiles.md,
 user-research.md, opportunity-conclusions.md, product-concepts.md, feasibility.md,
-gate1-brief.md and hypothesis-backlog.md. The review page shows these files. In the competitor
+gate1-brief.md and hypothesis-backlog.md. The dashboard shows a stage's rendered report once
+it exists, and the wiki draft before that. In the competitor
 stage, products appear side by side in the synthesis for every field where at least one has a
 value; fields with no value are listed in one line per status instead of a row each.
+
+## Results dashboard
+
+`WS/deliverables/review/index.html` is the one place the user reads results. Do not hand-write
+HTML or a separate summary page; the tool maintains this one.
+
+- Every write command (`init`, `merge`, `render`, `export`, `transition`, `import-approval`,
+  `feedback`, `checkpoint`, `recover`) rewrites it and returns its path as `dashboard`.
+  `status` also reports the path.
+- Its navigation is the chosen workflow drawn as a flow: "问题与结论" first, then one node
+  per stage or human review in dependency order (parallel stages stacked in one column),
+  each marked done, running, failed or waiting. Clicking a node opens that step: its status,
+  review and limitations, its records, and its rendered reports, with product profiles
+  folded. "结论与来源" and "全部文件" sit at the end; the latter links every report and workbook.
+- While any stage is not completed, the saved page reloads itself every 20 seconds and keeps
+  the open tab and scroll position; the user can pause it. Once all stages are completed it
+  stops reloading.
+- Work stage by stage so the page moves: transition a stage to running when you start it,
+  and merge, render and close it as soon as it is done, instead of recording everything at
+  the end.
+- `review --out PATH` writes a copy elsewhere. `review --watch` serves the same page from a
+  local server that also serves the linked files; it blocks, so run it only when the user
+  asks for it.
 
 ## If something goes wrong
 
@@ -140,8 +166,8 @@ value; fields with no value are listed in one line per status instead of a row e
 - `retry_limit`: a stage was restarted more often than `limits.max_retries` allows without
   completing. Completing a stage resets the count.
 - `missing_dependency`: see step 1.
-- `review --watch` starts a local server and does not return; run it only when the user asks
-  for a live view.
+- `dashboard` in a command result starts with "not refreshed": the command itself succeeded;
+  run `review` to see the page error.
 
 ## Reference rules
 
@@ -168,9 +194,9 @@ removes a lock whose holder is gone, and --force needs the user's confirmation.
 One-off helper scripts created at the workspace root during a session are archived to
 _archive/ (e.g. _archive/scripts) when work converges; staging/, checkpoints/, data/ and
 evidence/ are tool dependencies and are never archived or removed.
-The review command renders a read-only HTML approval snapshot (default
-deliverables/review/index.html; --watch serves a local live view). It writes only that
-snapshot and never mutates tables, state, gates, staging or checkpoints.
+The results dashboard (deliverables/review/index.html) is rewritten after every write command;
+review writes it on demand or to --out, and --watch serves a local live view. It writes only that
+page and never mutates tables, state, gates, staging or checkpoints.
 Stage04/05 feedback uses feedback command, bounded by max_feedback_rounds; excess unresolved.
 Use [实测]/[来源]/[推导]/[推测] for claims, [待核验] for unresolved status; record one falsifier
 for each material claim. Keep subjective weights separate from facts; the user decides values.

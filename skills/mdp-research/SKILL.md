@@ -125,14 +125,16 @@ description: Plan and coordinate product research when the question is broad or 
 - scripts/mdp.py 需要 Python 3.11+ 和 requirements.txt 里的依赖。缺依赖时告诉用户需要安装什么并征得同意；用户不同意就继续用快速模式，并注明“未经结构校验”。
 - 先完成调研和分析，再把来源、事实和结论整理成批次写入。记账不先于调研。批次用 scaffold 命令生成骨架，不从零手写。
 - validate 只检查结构和引用，不代表事实正确。评审人如实填写为模型评审或人工评审，不冒充人工审批。
-- 对话里的交付要求与快速模式相同：先回答问题，再给文件路径。
+- 成果总览页是 WS/deliverables/review/index.html。每次写入（init、merge、render、export、transition 等）后工具自动重写它，不要手写 HTML 或另做汇总页。初始化后就把这个路径告诉用户，让用户在浏览器里开着：调研进行中它会自动刷新，显示结论、各阶段进度、每份报告和全部文件。
+- 一项调研开始时就把它 transition 到 running，做完一项就立刻写入、render 并结束这一项，不要等全部做完再一起记账，否则用户在总览页上看不到进度。
+- 对话里的交付要求与快速模式相同：先回答问题，再给总览页路径；其他文件都能从总览页点开，不必逐个列出。
 
 协调多阶段工作区时另外注意：
 
 - 工作流定义在 assets/workflows，用选路时定下的那一种；局部任务不选完整流程。
 - 续跑时先运行 next 和 validate，查看过期的结果、阻塞项和输入版本，不重复已经有效的工作。
 - 用户确认计划并选择结构化模式之后，才初始化工作区；需要一页流程说明时用 assets/templates/flow-map.md。
-- 每个阶段完成后运行 checkpoint；需要给人审阅时运行 review 生成单文件评审包。review 只读取并展示，不改变任何记录。
+- 每个阶段完成后运行 checkpoint。给人审阅时直接发成果总览页（deliverables/review/index.html），它已经包含各阶段报告、评分和全部文件链接；只有要另存一份时才运行 review --out。总览页只读取并展示，不改变任何记录。
 - 人的实际评审决定由本人导入，不替人生成或导入批准记录。
 
 ## 按需阅读

@@ -90,7 +90,7 @@ description: Plan and coordinate product research when the question is broad or 
 - 工作流定义在 assets/workflows，用选路时定下的那一种；局部任务不选完整流程。
 - 续跑时先运行 next 和 validate，查看过期的结果、阻塞项和输入版本，不重复已经有效的工作。
 - 用户确认计划并选择结构化模式之后，才初始化工作区；需要一页流程说明时用 assets/templates/flow-map.md。
-- 每个阶段完成后运行 checkpoint；需要给人审阅时运行 review 生成单文件评审包。review 只读取并展示，不改变任何记录。
+- 每个阶段完成后运行 checkpoint。给人审阅时直接发成果总览页（deliverables/review/index.html），它已经包含各阶段报告、评分和全部文件链接；只有要另存一份时才运行 review --out。总览页只读取并展示，不改变任何记录。
 - 人的实际评审决定由本人导入，不替人生成或导入批准记录。
 
 ## 按需阅读
