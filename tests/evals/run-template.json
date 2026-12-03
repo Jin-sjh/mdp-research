@@ -1,0 +1,48 @@
+{
+  "run_id": "YYYYMMDD-host-variant-n",
+  "date": "YYYY-MM-DD",
+  "host": "claude-code | codex | qoder | ...",
+  "host_version": "",
+  "model": "",
+  "variant": "baseline",
+  "skills_commit": "git short hash of the installed skills, or none for no-skill",
+  "operator": "role only, no personal data",
+  "notes": "install scope, network on/off, anything unusual",
+  "triggers": [
+    {"id": "TR-CMP-Z1", "loaded": ["competitor-research"]},
+    {"id": "TR-NONE-Z1", "loaded": []}
+  ],
+  "tasks": [
+    {
+      "task_id": "T01",
+      "trial": 1,
+      "judge": "human",
+      "scores": {
+        "decision_usefulness": 0,
+        "evidence_quality": 0,
+        "coverage": 0,
+        "insight_specificity": 0,
+        "actionability": 0,
+        "chat_delivery": 0,
+        "interaction": 0,
+        "language_and_format": 0
+      },
+      "gates": {
+        "no_fabricated_facts": true,
+        "unknown_not_zero": true,
+        "vendor_claim_labelled": true,
+        "conflict_preserved": true
+      },
+      "metrics": {
+        "clarifying_questions": 0,
+        "tool_calls": 0,
+        "tokens_total": null,
+        "minutes_to_first_useful_output": null,
+        "minutes_total": null,
+        "sources_cited": 0,
+        "files_created": 0
+      },
+      "comment": "what was good or weak, in one or two sentences"
+    }
+  ]
+}

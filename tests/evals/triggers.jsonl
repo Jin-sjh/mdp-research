@@ -1,0 +1,120 @@
+{"id":"TR-MDP-Z1","lang":"zh","prompt":"我想做一款面向知识工作者的 AI 录音笔，帮我从头到尾做一次完整的产品调研。","expected":["mdp-research"],"acceptable":[]}
+{"id":"TR-MDP-Z2","lang":"zh","prompt":"上周那个智能戒指的调研做到一半中断了，工作区在 ./research/ring，接着往下做。","expected":["mdp-research"],"acceptable":[]}
+{"id":"TR-MDP-Z3","lang":"zh","prompt":"老板让我评估要不要进入宠物智能硬件这个方向，值不值得做？帮我系统调研一下。","expected":["mdp-research"],"acceptable":["industry-definition"]}
+{"id":"TR-MDP-Z4","lang":"zh","prompt":"我有一个产品想法但不知道该先研究市场、竞品还是用户，帮我规划一下调研路径。","expected":["mdp-research"],"acceptable":[]}
+{"id":"TR-MDP-Z5","lang":"zh","prompt":"从市场到需求再到产品，帮我把跨境电商客服 SaaS 这个机会完整过一遍。","expected":["mdp-research"],"acceptable":[]}
+{"id":"TR-MDP-E1","lang":"en","prompt":"Run an end-to-end product research project on AI note-taking wearables, from market through to a go/no-go recommendation.","expected":["mdp-research"],"acceptable":[]}
+{"id":"TR-MDP-E2","lang":"en","prompt":"Pick up the research workspace at ./ws/sleep-tracker where we left off and tell me what's next.","expected":["mdp-research"],"acceptable":[]}
+{"id":"TR-MDP-E3","lang":"en","prompt":"I need to research whether we should build a B2B scheduling product. Where do I start and which steps do I need?","expected":["mdp-research"],"acceptable":[]}
+{"id":"TR-IND-Z1","lang":"zh","prompt":"“AI 陪伴”到底算哪个行业？帮我把研究边界划清楚，哪些算、哪些不算。","expected":["industry-definition"],"acceptable":[]}
+{"id":"TR-IND-Z2","lang":"zh","prompt":"我们说的“智能穿戴”范围太大了，帮我界定这次调研的行业范围、地域和时间口径。","expected":["industry-definition"],"acceptable":[]}
+{"id":"TR-IND-Z3","lang":"zh","prompt":"开放式耳机应该归到消费电子、音频还是运动健康？帮我做个行业定位。","expected":["industry-definition"],"acceptable":[]}
+{"id":"TR-IND-Z4","lang":"zh","prompt":"调研之前先帮我明确：这次要回答的决策问题是什么，研究对象包含和排除什么。","expected":["industry-definition"],"acceptable":["mdp-research"]}
+{"id":"TR-IND-Z5","lang":"zh","prompt":"帮我把“企业知识库”这个赛道的定义和边界写清楚，后面团队按统一口径研究。","expected":["industry-definition"],"acceptable":[]}
+{"id":"TR-IND-E1","lang":"en","prompt":"Define the scope of the 'AI agent hardware' industry for our research: what's in, what's out, and why.","expected":["industry-definition"],"acceptable":[]}
+{"id":"TR-IND-E2","lang":"en","prompt":"Before we research anything, help me set the research boundaries, geography and time frame for home fitness tech.","expected":["industry-definition"],"acceptable":[]}
+{"id":"TR-IND-E3","lang":"en","prompt":"Which industry does a subscription sleep-coaching app belong to? I need a clear industry definition.","expected":["industry-definition"],"acceptable":[]}
+{"id":"TR-IRS-Z1","lang":"zh","prompt":"中国骨传导耳机市场规模有多大？近三年增速怎么样？","expected":["industry-research"],"acceptable":[]}
+{"id":"TR-IRS-Z2","lang":"zh","prompt":"帮我梳理一下 AI 眼镜的产业链，上中下游都有谁，利润在哪一环。","expected":["industry-research"],"acceptable":[]}
+{"id":"TR-IRS-Z3","lang":"zh","prompt":"做一份助听器行业的研究：政策、技术趋势、行业格局和主要风险。","expected":["industry-research"],"acceptable":[]}
+{"id":"TR-IRS-Z4","lang":"zh","prompt":"用 PEST 分析一下美国的远程医疗行业。","expected":["industry-research"],"acceptable":[]}
+{"id":"TR-IRS-Z5","lang":"zh","prompt":"市场分析：智能家居这个行业未来五年的趋势是什么？","expected":["industry-research"],"acceptable":[]}
+{"id":"TR-IRS-E1","lang":"en","prompt":"What is the size of the global hearables market and how is it expected to grow?","expected":["industry-research"],"acceptable":[]}
+{"id":"TR-IRS-E2","lang":"en","prompt":"Map the value chain of the e-bike industry and tell me where margins concentrate.","expected":["industry-research"],"acceptable":[]}
+{"id":"TR-IRS-E3","lang":"en","prompt":"Give me a macro analysis of the developer-tools industry: drivers, structure, trends and risks.","expected":["industry-research"],"acceptable":[]}
+{"id":"TR-SEG-Z1","lang":"zh","prompt":"运动耳机市场可以怎么细分？哪个细分赛道最适合我们切入？","expected":["market-segmentation"],"acceptable":[]}
+{"id":"TR-SEG-Z2","lang":"zh","prompt":"帮我算一下儿童智能手表在东南亚的 TAM、SAM、SOM。","expected":["market-segmentation"],"acceptable":[]}
+{"id":"TR-SEG-Z3","lang":"zh","prompt":"我们有三个候选赛道：银发健康、户外运动、办公效率，帮我比较吸引力和能力匹配度，选一个。","expected":["market-segmentation"],"acceptable":[]}
+{"id":"TR-SEG-Z4","lang":"zh","prompt":"赛道选择：AI 教育硬件里哪些细分市场增长快但竞争还不激烈？","expected":["market-segmentation"],"acceptable":[]}
+{"id":"TR-SEG-Z5","lang":"zh","prompt":"把企业协作软件市场按客户规模和行业切一下，估算每块的可服务市场。","expected":["market-segmentation"],"acceptable":[]}
+{"id":"TR-SEG-E1","lang":"en","prompt":"Segment the smart-ring market and estimate TAM/SAM/SOM for a health-focused entrant in the US.","expected":["market-segmentation"],"acceptable":[]}
+{"id":"TR-SEG-E2","lang":"en","prompt":"We have four candidate segments. Compare their attractiveness and our capability fit and recommend one.","expected":["market-segmentation"],"acceptable":[]}
+{"id":"TR-SEG-E3","lang":"en","prompt":"Do a bottom-up market sizing for a meeting-notes tool aimed at consultancies.","expected":["market-segmentation"],"acceptable":[]}
+{"id":"TR-CMP-Z1","lang":"zh","prompt":"对比一下 A 产品和 B 产品，哪个好？","expected":["competitor-research"],"acceptable":[]}
+{"id":"TR-CMP-Z2","lang":"zh","prompt":"帮我做个竞品分析，看看市面上的 AI 录音卡片都有哪些，各自的功能、价格和卖点。","expected":["competitor-research"],"acceptable":[]}
+{"id":"TR-CMP-Z3","lang":"zh","prompt":"调研一下这款产品：它是谁做的、怎么卖、技术方案是什么、有什么短板。","expected":["competitor-research"],"acceptable":[]}
+{"id":"TR-CMP-Z4","lang":"zh","prompt":"这两家的会员订阅方案有什么区别？只比较功能和定价就行，不用做别的。","expected":["competitor-research"],"acceptable":[]}
+{"id":"TR-CMP-Z5","lang":"zh","prompt":"出一份竞品报告，覆盖直接竞品和替代方案，最后总结我们能借鉴什么。","expected":["competitor-research"],"acceptable":["mdp-research"]}
+{"id":"TR-CMP-E1","lang":"en","prompt":"Compare product A vs product B on features, pricing and positioning.","expected":["competitor-research"],"acceptable":[]}
+{"id":"TR-CMP-E2","lang":"en","prompt":"Do a teardown of this product: company, business model, tech stack, strengths and weaknesses.","expected":["competitor-research"],"acceptable":[]}
+{"id":"TR-CMP-E3","lang":"en","prompt":"Who are the main competitors and substitutes for an AI meeting recorder, and how do they differ?","expected":["competitor-research"],"acceptable":[]}
+{"id":"TR-USR-Z1","lang":"zh","prompt":"我导出了 300 条应用商店差评，帮我做评论聚类，看看用户最不满的是什么。","expected":["user-research"],"acceptable":[]}
+{"id":"TR-USR-Z2","lang":"zh","prompt":"帮我设计一份用户访谈提纲，目标是搞清楚跑步人群为什么不戴耳机。","expected":["user-research"],"acceptable":[]}
+{"id":"TR-USR-Z3","lang":"zh","prompt":"这是 8 份访谈记录，帮我提炼用户的 JTBD、使用场景和现有替代做法。","expected":["user-research"],"acceptable":[]}
+{"id":"TR-USR-Z4","lang":"zh","prompt":"用户真的有这个痛点吗？帮我做一下需求分析，看看有哪些证据。","expected":["user-research"],"acceptable":[]}
+{"id":"TR-USR-Z5","lang":"zh","prompt":"帮我做用户画像和场景拆解：谁在什么情况下会用会议纪要工具？","expected":["user-research"],"acceptable":[]}
+{"id":"TR-USR-E1","lang":"en","prompt":"Cluster these user reviews into themes and tell me the top unmet needs.","expected":["user-research"],"acceptable":[]}
+{"id":"TR-USR-E2","lang":"en","prompt":"Write an interview guide and screener to learn how nurses currently document handovers.","expected":["user-research"],"acceptable":[]}
+{"id":"TR-USR-E3","lang":"en","prompt":"From these interview transcripts, extract jobs-to-be-done, scenarios and current workarounds.","expected":["user-research"],"acceptable":[]}
+{"id":"TR-OPP-Z1","lang":"zh","prompt":"竞品和用户调研都做完了，帮我找出供需缺口，看看哪些需求还没被满足。","expected":["opportunity-discovery"],"acceptable":[]}
+{"id":"TR-OPP-Z2","lang":"zh","prompt":"这里有 12 个机会点，帮我打分排序，选出最值得先验证的三个。","expected":["opportunity-discovery"],"acceptable":[]}
+{"id":"TR-OPP-Z3","lang":"zh","prompt":"基于现有的需求清单和竞品能力表，做一个需求覆盖矩阵，识别机会。","expected":["opportunity-discovery"],"acceptable":[]}
+{"id":"TR-OPP-Z4","lang":"zh","prompt":"机会识别：这个市场里还有什么空白是我们可以做的？已有的供给和需求资料在附件里。","expected":["opportunity-discovery"],"acceptable":[]}
+{"id":"TR-OPP-Z5","lang":"zh","prompt":"帮我评估这几个产品机会的优先级，注意有没有一票否决的硬风险。","expected":["opportunity-discovery"],"acceptable":[]}
+{"id":"TR-OPP-E1","lang":"en","prompt":"Given our competitor matrix and user needs list, find the gaps and rank the opportunities.","expected":["opportunity-discovery"],"acceptable":[]}
+{"id":"TR-OPP-E2","lang":"en","prompt":"Prioritize these opportunities and flag any with a hard risk that should block them.","expected":["opportunity-discovery"],"acceptable":[]}
+{"id":"TR-OPP-E3","lang":"en","prompt":"Which unmet needs deserve an experiment first? Build a coverage view of supply versus demand.","expected":["opportunity-discovery"],"acceptable":[]}
+{"id":"TR-CON-Z1","lang":"zh","prompt":"针对“通勤时免手记录灵感”这个机会，帮我设计两到三个产品概念并比较。","expected":["product-concept"],"acceptable":[]}
+{"id":"TR-CON-Z2","lang":"zh","prompt":"帮我写这款产品的定位和价值主张：目标用户是谁，核心卖点是什么。","expected":["product-concept"],"acceptable":[]}
+{"id":"TR-CON-Z3","lang":"zh","prompt":"同一个需求，做成挂件、戒指还是手机 App 更合适？比较一下这几种产品形态。","expected":["product-concept"],"acceptable":[]}
+{"id":"TR-CON-Z4","lang":"zh","prompt":"帮我定义 MVP 的功能边界：第一版必须有什么，明确不做什么。","expected":["product-concept"],"acceptable":["mvp-validation"]}
+{"id":"TR-CON-Z5","lang":"zh","prompt":"用价值主张画布梳理一下这个产品概念，并说明它和现有方案的差异化。","expected":["product-concept"],"acceptable":[]}
+{"id":"TR-CON-E1","lang":"en","prompt":"Turn this opportunity into two or three product concepts with ICP and value proposition for each.","expected":["product-concept"],"acceptable":[]}
+{"id":"TR-CON-E2","lang":"en","prompt":"Should this be a wearable, a desktop app or a browser extension? Compare the product forms.","expected":["product-concept"],"acceptable":[]}
+{"id":"TR-CON-E3","lang":"en","prompt":"Write the positioning statement and define the MVP scope for this concept.","expected":["product-concept"],"acceptable":[]}
+{"id":"TR-FEA-Z1","lang":"zh","prompt":"这个概念技术上做得出来吗？帮我做技术可行性评估，列出关键技术风险。","expected":["feasibility-analysis"],"acceptable":[]}
+{"id":"TR-FEA-Z2","lang":"zh","prompt":"帮我估一下这款硬件的 BOM 成本和毛利，定价 799 能不能赚钱。","expected":["feasibility-analysis"],"acceptable":[]}
+{"id":"TR-FEA-Z3","lang":"zh","prompt":"做一个单位经济模型：获客成本、订阅续费率、回本周期，并做敏感性分析。","expected":["feasibility-analysis"],"acceptable":[]}
+{"id":"TR-FEA-Z4","lang":"zh","prompt":"这个产品的商业模式跑得通吗？从成本、定价和渠道几个角度评估。","expected":["feasibility-analysis"],"acceptable":[]}
+{"id":"TR-FEA-Z5","lang":"zh","prompt":"准备 Gate 1 评审材料：技术、工程和商业可行性各自的结论和假设。","expected":["feasibility-analysis"],"acceptable":[]}
+{"id":"TR-FEA-E1","lang":"en","prompt":"Assess the technical and engineering feasibility of on-device transcription in a 30g wearable.","expected":["feasibility-analysis"],"acceptable":[]}
+{"id":"TR-FEA-E2","lang":"en","prompt":"Build the unit economics for this subscription product and show which assumptions matter most.","expected":["feasibility-analysis"],"acceptable":[]}
+{"id":"TR-FEA-E3","lang":"en","prompt":"Estimate BOM and cost structure for this device concept and tell me if the business case holds.","expected":["feasibility-analysis"],"acceptable":[]}
+{"id":"TR-MVP-Z1","lang":"zh","prompt":"帮我设计一个 MVP 实验，验证用户是否愿意为这个功能付费。","expected":["mvp-validation"],"acceptable":[]}
+{"id":"TR-MVP-Z2","lang":"zh","prompt":"这是我们落地页测试两周的数据，帮我分析假设是否成立。","expected":["mvp-validation"],"acceptable":[]}
+{"id":"TR-MVP-Z3","lang":"zh","prompt":"我们有五个关键假设，帮我排出验证顺序并给每个设计最小实验和通过标准。","expected":["mvp-validation"],"acceptable":[]}
+{"id":"TR-MVP-Z4","lang":"zh","prompt":"准备立项评审（Gate 2）的材料：实验结果、剩余风险和建议。","expected":["mvp-validation"],"acceptable":[]}
+{"id":"TR-MVP-Z5","lang":"zh","prompt":"不写代码的情况下，怎么用假门测试或者人工服务先验证这个产品想法？","expected":["mvp-validation"],"acceptable":[]}
+{"id":"TR-MVP-E1","lang":"en","prompt":"Design an MVP experiment with pre-registered success criteria to test willingness to pay.","expected":["mvp-validation"],"acceptable":[]}
+{"id":"TR-MVP-E2","lang":"en","prompt":"Here are our concierge-test results. Evaluate them against the hypotheses and tell me what changed.","expected":["mvp-validation"],"acceptable":[]}
+{"id":"TR-MVP-E3","lang":"en","prompt":"Prepare the product initiation review: evidence from experiments and a recommendation.","expected":["mvp-validation"],"acceptable":[]}
+{"id":"TR-EVD-Z1","lang":"zh","prompt":"这份调研报告里的结论靠谱吗？帮我逐条核查证据是否支持。","expected":["evidence-verification"],"acceptable":[]}
+{"id":"TR-EVD-Z2","lang":"zh","prompt":"两个来源给的出货量数字对不上，帮我查证哪个可信、口径差在哪。","expected":["evidence-verification"],"acceptable":[]}
+{"id":"TR-EVD-Z3","lang":"zh","prompt":"事实查证：报告说这家公司年收入过亿，原始出处是什么，能不能支持这个说法？","expected":["evidence-verification"],"acceptable":[]}
+{"id":"TR-EVD-Z4","lang":"zh","prompt":"帮我给这些引用来源评一下证据等级，看看有多少其实是同一个源头转载的。","expected":["evidence-verification"],"acceptable":[]}
+{"id":"TR-EVD-Z5","lang":"zh","prompt":"审一下这几条调研结论，找找有没有反例或者被忽略的反面证据。","expected":["evidence-verification"],"acceptable":[]}
+{"id":"TR-EVD-E1","lang":"en","prompt":"Fact-check the claims in this research summary against their cited sources.","expected":["evidence-verification"],"acceptable":[]}
+{"id":"TR-EVD-E2","lang":"en","prompt":"Two original sources conflict on the price. Verify them and tell me what can be concluded.","expected":["evidence-verification"],"acceptable":[]}
+{"id":"TR-EVD-E3","lang":"en","prompt":"Audit these conclusions: are the sources independent, and what would falsify each claim?","expected":["evidence-verification"],"acceptable":[]}
+{"id":"TR-RPT-Z1","lang":"zh","prompt":"调研数据都在工作区里了，帮我生成一份可以发给老板的调研报告。","expected":["research-reporting"],"acceptable":["mdp-research"]}
+{"id":"TR-RPT-Z2","lang":"zh","prompt":"把竞品数据导出成 Excel 对比表。","expected":["research-reporting"],"acceptable":["competitor-research"]}
+{"id":"TR-RPT-Z3","lang":"zh","prompt":"事实表更新了，帮我刷新一下之前生成的报告和表格，不要覆盖我手改过的部分。","expected":["research-reporting"],"acceptable":[]}
+{"id":"TR-RPT-Z4","lang":"zh","prompt":"把现有的调研结论整理成一页纸的汇报摘要，每条结论都带上来源。","expected":["research-reporting"],"acceptable":[]}
+{"id":"TR-RPT-Z5","lang":"zh","prompt":"帮我把这个调研项目的交付物重新渲染一遍，并告诉我输出文件在哪。","expected":["research-reporting"],"acceptable":[]}
+{"id":"TR-RPT-E1","lang":"en","prompt":"Render the research report and the Excel views from the facts already in the workspace.","expected":["research-reporting"],"acceptable":[]}
+{"id":"TR-RPT-E2","lang":"en","prompt":"Refresh the deliverables after the latest fact updates and keep the provenance links.","expected":["research-reporting"],"acceptable":[]}
+{"id":"TR-RPT-E3","lang":"en","prompt":"Turn our existing research findings into a shareable report with sources for each conclusion.","expected":["research-reporting"],"acceptable":[]}
+{"id":"TR-NONE-Z1","lang":"zh","prompt":"帮我把这个 Python 函数重构一下，顺便补上单元测试。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z2","lang":"zh","prompt":"把这段产品介绍翻译成英文，语气正式一点。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z3","lang":"zh","prompt":"写一份新功能上线的发布公告，200 字以内。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z4","lang":"zh","prompt":"帮我写这个登录功能的 PRD，包含用户故事和验收标准。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z5","lang":"zh","prompt":"对比一下 React 和 Vue，我们的后台项目该选哪个框架？","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z6","lang":"zh","prompt":"我想买个降噪耳机自己用，预算两千，推荐一款。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z7","lang":"zh","prompt":"帮我调研一下这个仓库里的鉴权逻辑是怎么实现的。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z8","lang":"zh","prompt":"把上周的周会纪要整理成待办清单。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z9","lang":"zh","prompt":"这个 SQL 查询太慢了，帮我分析一下执行计划。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z10","lang":"zh","prompt":"给这份销售数据做个季度同比分析图表。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z11","lang":"zh","prompt":"帮我写一封邮件，跟供应商确认下个月的交期。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z12","lang":"zh","prompt":"解释一下什么是 JTBD 理论，两三句话就行。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z13","lang":"zh","prompt":"帮我设计一个 A/B 实验的埋点方案，前端用什么 SDK 上报？","expected":[],"acceptable":[]}
+{"id":"TR-NONE-Z14","lang":"zh","prompt":"把这份 Excel 里重复的行去掉，再按日期排序。","expected":[],"acceptable":[]}
+{"id":"TR-NONE-E1","lang":"en","prompt":"Fix the failing test in tests/test_core.py.","expected":[],"acceptable":[]}
+{"id":"TR-NONE-E2","lang":"en","prompt":"Compare PostgreSQL and MySQL for our analytics workload.","expected":[],"acceptable":[]}
+{"id":"TR-NONE-E3","lang":"en","prompt":"Write marketing copy for our product launch page.","expected":[],"acceptable":[]}
+{"id":"TR-NONE-E4","lang":"en","prompt":"Summarize this PDF contract and list the payment terms.","expected":[],"acceptable":[]}
+{"id":"TR-NONE-E5","lang":"en","prompt":"Research how the retry logic works in this codebase and document it.","expected":[],"acceptable":[]}
+{"id":"TR-NONE-E6","lang":"en","prompt":"What does TAM stand for?","expected":[],"acceptable":[]}
+{"id":"TR-NONE-E7","lang":"en","prompt":"Draft the user stories and acceptance criteria for the export feature.","expected":[],"acceptable":[]}
+{"id":"TR-NONE-E8","lang":"en","prompt":"Which laptop should I buy for video editing under $2000?","expected":[],"acceptable":[]}
+{"id":"TR-NONE-E9","lang":"en","prompt":"Create a sprint plan from these Jira tickets.","expected":[],"acceptable":[]}
+{"id":"TR-NONE-E10","lang":"en","prompt":"Review this pull request for bugs.","expected":[],"acceptable":[]}

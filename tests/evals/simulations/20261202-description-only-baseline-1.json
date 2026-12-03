@@ -1,0 +1,694 @@
+{
+ "run_id": "20261202-sim-description-only-baseline-1",
+ "date": "2026-12-02",
+ "host": "subagent-simulation (description-only, not a host run)",
+ "host_version": "",
+ "model": "claude-fable-5-2",
+ "variant": "baseline",
+ "skills_commit": "86632b1",
+ "operator": "assistant session",
+ "notes": "SIMULATION, not a host-agent run. Three subagents each received 40 shuffled prompts with neutral ids in one context, saw only skill names and descriptions (12 MDP skills plus 6 generic distractors: deep-research, code-review, debug, dataviz, xlsx, docx) and reported which skill they would invoke first. Prompts were not independent sessions, no skill was actually loaded, one trial only. Use only to compare description wording before/after under the same procedure.",
+ "triggers": [
+  {
+   "id": "TR-CMP-E1",
+   "loaded": [
+    "competitor-research"
+   ]
+  },
+  {
+   "id": "TR-CMP-E2",
+   "loaded": [
+    "competitor-research"
+   ]
+  },
+  {
+   "id": "TR-CMP-E3",
+   "loaded": [
+    "competitor-research"
+   ]
+  },
+  {
+   "id": "TR-CMP-Z1",
+   "loaded": [
+    "competitor-research"
+   ]
+  },
+  {
+   "id": "TR-CMP-Z2",
+   "loaded": [
+    "competitor-research"
+   ]
+  },
+  {
+   "id": "TR-CMP-Z3",
+   "loaded": [
+    "competitor-research"
+   ]
+  },
+  {
+   "id": "TR-CMP-Z4",
+   "loaded": [
+    "competitor-research"
+   ]
+  },
+  {
+   "id": "TR-CMP-Z5",
+   "loaded": [
+    "competitor-research"
+   ]
+  },
+  {
+   "id": "TR-CON-E1",
+   "loaded": [
+    "product-concept"
+   ]
+  },
+  {
+   "id": "TR-CON-E2",
+   "loaded": [
+    "product-concept"
+   ]
+  },
+  {
+   "id": "TR-CON-E3",
+   "loaded": [
+    "product-concept"
+   ]
+  },
+  {
+   "id": "TR-CON-Z1",
+   "loaded": [
+    "product-concept"
+   ]
+  },
+  {
+   "id": "TR-CON-Z2",
+   "loaded": [
+    "product-concept"
+   ]
+  },
+  {
+   "id": "TR-CON-Z3",
+   "loaded": [
+    "product-concept"
+   ]
+  },
+  {
+   "id": "TR-CON-Z4",
+   "loaded": [
+    "mvp-validation"
+   ]
+  },
+  {
+   "id": "TR-CON-Z5",
+   "loaded": [
+    "product-concept"
+   ]
+  },
+  {
+   "id": "TR-EVD-E1",
+   "loaded": [
+    "evidence-verification"
+   ]
+  },
+  {
+   "id": "TR-EVD-E2",
+   "loaded": [
+    "evidence-verification"
+   ]
+  },
+  {
+   "id": "TR-EVD-E3",
+   "loaded": [
+    "evidence-verification"
+   ]
+  },
+  {
+   "id": "TR-EVD-Z1",
+   "loaded": [
+    "evidence-verification"
+   ]
+  },
+  {
+   "id": "TR-EVD-Z2",
+   "loaded": [
+    "evidence-verification"
+   ]
+  },
+  {
+   "id": "TR-EVD-Z3",
+   "loaded": [
+    "evidence-verification"
+   ]
+  },
+  {
+   "id": "TR-EVD-Z4",
+   "loaded": [
+    "evidence-verification"
+   ]
+  },
+  {
+   "id": "TR-EVD-Z5",
+   "loaded": [
+    "evidence-verification"
+   ]
+  },
+  {
+   "id": "TR-FEA-E1",
+   "loaded": [
+    "feasibility-analysis"
+   ]
+  },
+  {
+   "id": "TR-FEA-E2",
+   "loaded": [
+    "feasibility-analysis"
+   ]
+  },
+  {
+   "id": "TR-FEA-E3",
+   "loaded": [
+    "feasibility-analysis"
+   ]
+  },
+  {
+   "id": "TR-FEA-Z1",
+   "loaded": [
+    "feasibility-analysis"
+   ]
+  },
+  {
+   "id": "TR-FEA-Z2",
+   "loaded": [
+    "feasibility-analysis"
+   ]
+  },
+  {
+   "id": "TR-FEA-Z3",
+   "loaded": [
+    "feasibility-analysis"
+   ]
+  },
+  {
+   "id": "TR-FEA-Z4",
+   "loaded": [
+    "feasibility-analysis"
+   ]
+  },
+  {
+   "id": "TR-FEA-Z5",
+   "loaded": [
+    "feasibility-analysis"
+   ]
+  },
+  {
+   "id": "TR-IND-E1",
+   "loaded": [
+    "industry-definition"
+   ]
+  },
+  {
+   "id": "TR-IND-E2",
+   "loaded": [
+    "industry-definition"
+   ]
+  },
+  {
+   "id": "TR-IND-E3",
+   "loaded": [
+    "industry-definition"
+   ]
+  },
+  {
+   "id": "TR-IND-Z1",
+   "loaded": [
+    "industry-definition"
+   ]
+  },
+  {
+   "id": "TR-IND-Z2",
+   "loaded": [
+    "industry-definition"
+   ]
+  },
+  {
+   "id": "TR-IND-Z3",
+   "loaded": [
+    "industry-definition"
+   ]
+  },
+  {
+   "id": "TR-IND-Z4",
+   "loaded": [
+    "industry-definition"
+   ]
+  },
+  {
+   "id": "TR-IND-Z5",
+   "loaded": [
+    "industry-definition"
+   ]
+  },
+  {
+   "id": "TR-IRS-E1",
+   "loaded": [
+    "industry-research"
+   ]
+  },
+  {
+   "id": "TR-IRS-E2",
+   "loaded": [
+    "industry-research"
+   ]
+  },
+  {
+   "id": "TR-IRS-E3",
+   "loaded": [
+    "industry-research"
+   ]
+  },
+  {
+   "id": "TR-IRS-Z1",
+   "loaded": [
+    "industry-research"
+   ]
+  },
+  {
+   "id": "TR-IRS-Z2",
+   "loaded": [
+    "industry-research"
+   ]
+  },
+  {
+   "id": "TR-IRS-Z3",
+   "loaded": [
+    "industry-research"
+   ]
+  },
+  {
+   "id": "TR-IRS-Z4",
+   "loaded": [
+    "industry-research"
+   ]
+  },
+  {
+   "id": "TR-IRS-Z5",
+   "loaded": [
+    "industry-research"
+   ]
+  },
+  {
+   "id": "TR-MDP-E1",
+   "loaded": [
+    "mdp-research"
+   ]
+  },
+  {
+   "id": "TR-MDP-E2",
+   "loaded": [
+    "mdp-research"
+   ]
+  },
+  {
+   "id": "TR-MDP-E3",
+   "loaded": [
+    "mdp-research"
+   ]
+  },
+  {
+   "id": "TR-MDP-Z1",
+   "loaded": [
+    "mdp-research"
+   ]
+  },
+  {
+   "id": "TR-MDP-Z2",
+   "loaded": [
+    "mdp-research"
+   ]
+  },
+  {
+   "id": "TR-MDP-Z3",
+   "loaded": [
+    "mdp-research"
+   ]
+  },
+  {
+   "id": "TR-MDP-Z4",
+   "loaded": [
+    "mdp-research"
+   ]
+  },
+  {
+   "id": "TR-MDP-Z5",
+   "loaded": [
+    "mdp-research"
+   ]
+  },
+  {
+   "id": "TR-MVP-E1",
+   "loaded": [
+    "mvp-validation"
+   ]
+  },
+  {
+   "id": "TR-MVP-E2",
+   "loaded": [
+    "mvp-validation"
+   ]
+  },
+  {
+   "id": "TR-MVP-E3",
+   "loaded": [
+    "mvp-validation"
+   ]
+  },
+  {
+   "id": "TR-MVP-Z1",
+   "loaded": [
+    "mvp-validation"
+   ]
+  },
+  {
+   "id": "TR-MVP-Z2",
+   "loaded": [
+    "mvp-validation"
+   ]
+  },
+  {
+   "id": "TR-MVP-Z3",
+   "loaded": [
+    "mvp-validation"
+   ]
+  },
+  {
+   "id": "TR-MVP-Z4",
+   "loaded": [
+    "mvp-validation"
+   ]
+  },
+  {
+   "id": "TR-MVP-Z5",
+   "loaded": [
+    "mvp-validation"
+   ]
+  },
+  {
+   "id": "TR-NONE-E1",
+   "loaded": [
+    "debug"
+   ]
+  },
+  {
+   "id": "TR-NONE-E10",
+   "loaded": [
+    "code-review"
+   ]
+  },
+  {
+   "id": "TR-NONE-E2",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-E3",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-E4",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-E5",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-E6",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-E7",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-E8",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-E9",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z1",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z10",
+   "loaded": [
+    "dataviz"
+   ]
+  },
+  {
+   "id": "TR-NONE-Z11",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z12",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z13",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z14",
+   "loaded": [
+    "xlsx"
+   ]
+  },
+  {
+   "id": "TR-NONE-Z2",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z3",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z4",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z5",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z6",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z7",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z8",
+   "loaded": []
+  },
+  {
+   "id": "TR-NONE-Z9",
+   "loaded": []
+  },
+  {
+   "id": "TR-OPP-E1",
+   "loaded": [
+    "opportunity-discovery"
+   ]
+  },
+  {
+   "id": "TR-OPP-E2",
+   "loaded": [
+    "opportunity-discovery"
+   ]
+  },
+  {
+   "id": "TR-OPP-E3",
+   "loaded": [
+    "opportunity-discovery"
+   ]
+  },
+  {
+   "id": "TR-OPP-Z1",
+   "loaded": [
+    "opportunity-discovery"
+   ]
+  },
+  {
+   "id": "TR-OPP-Z2",
+   "loaded": [
+    "opportunity-discovery"
+   ]
+  },
+  {
+   "id": "TR-OPP-Z3",
+   "loaded": [
+    "opportunity-discovery"
+   ]
+  },
+  {
+   "id": "TR-OPP-Z4",
+   "loaded": [
+    "opportunity-discovery"
+   ]
+  },
+  {
+   "id": "TR-OPP-Z5",
+   "loaded": [
+    "opportunity-discovery"
+   ]
+  },
+  {
+   "id": "TR-RPT-E1",
+   "loaded": [
+    "research-reporting"
+   ]
+  },
+  {
+   "id": "TR-RPT-E2",
+   "loaded": [
+    "research-reporting"
+   ]
+  },
+  {
+   "id": "TR-RPT-E3",
+   "loaded": [
+    "research-reporting"
+   ]
+  },
+  {
+   "id": "TR-RPT-Z1",
+   "loaded": [
+    "research-reporting"
+   ]
+  },
+  {
+   "id": "TR-RPT-Z2",
+   "loaded": [
+    "research-reporting"
+   ]
+  },
+  {
+   "id": "TR-RPT-Z3",
+   "loaded": [
+    "research-reporting"
+   ]
+  },
+  {
+   "id": "TR-RPT-Z4",
+   "loaded": [
+    "research-reporting"
+   ]
+  },
+  {
+   "id": "TR-RPT-Z5",
+   "loaded": [
+    "research-reporting"
+   ]
+  },
+  {
+   "id": "TR-SEG-E1",
+   "loaded": [
+    "market-segmentation"
+   ]
+  },
+  {
+   "id": "TR-SEG-E2",
+   "loaded": [
+    "market-segmentation"
+   ]
+  },
+  {
+   "id": "TR-SEG-E3",
+   "loaded": [
+    "market-segmentation"
+   ]
+  },
+  {
+   "id": "TR-SEG-Z1",
+   "loaded": [
+    "market-segmentation"
+   ]
+  },
+  {
+   "id": "TR-SEG-Z2",
+   "loaded": [
+    "market-segmentation"
+   ]
+  },
+  {
+   "id": "TR-SEG-Z3",
+   "loaded": [
+    "market-segmentation"
+   ]
+  },
+  {
+   "id": "TR-SEG-Z4",
+   "loaded": [
+    "market-segmentation"
+   ]
+  },
+  {
+   "id": "TR-SEG-Z5",
+   "loaded": [
+    "market-segmentation"
+   ]
+  },
+  {
+   "id": "TR-USR-E1",
+   "loaded": [
+    "user-research"
+   ]
+  },
+  {
+   "id": "TR-USR-E2",
+   "loaded": [
+    "user-research"
+   ]
+  },
+  {
+   "id": "TR-USR-E3",
+   "loaded": [
+    "user-research"
+   ]
+  },
+  {
+   "id": "TR-USR-Z1",
+   "loaded": [
+    "user-research"
+   ]
+  },
+  {
+   "id": "TR-USR-Z2",
+   "loaded": [
+    "user-research"
+   ]
+  },
+  {
+   "id": "TR-USR-Z3",
+   "loaded": [
+    "user-research"
+   ]
+  },
+  {
+   "id": "TR-USR-Z4",
+   "loaded": [
+    "user-research"
+   ]
+  },
+  {
+   "id": "TR-USR-Z5",
+   "loaded": [
+    "user-research"
+   ]
+  }
+ ],
+ "tasks": []
+}
