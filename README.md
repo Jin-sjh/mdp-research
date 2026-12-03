@@ -97,24 +97,37 @@ Python dependencies are only needed when the bundled utilities are used; full st
 <a id="first-task"></a>
 ## Give the Agent its first research task
 
-**Explore an opportunity:**
+Replace the brackets and send. Evidence rules and human reviews are written into the Skills,
+so the prompt only needs your direction.
+
+**Not sure which research you need:**
 
 ```text
-Use mdp-research to explore AI wearable opportunities for knowledge workers.
-Scope: China and the US; state the observation date. First define the decision and
-boundaries, then research supply and user demand independently. Deliver opportunities,
-counterevidence and a minimal validation plan. Preserve unknown revenue and untested
-capabilities. Obtain actual human authorization before experiments or product initiation.
+Use mdp-research: I want to [one sentence on what you need to find out]. Pick the right kind of research for me.
 ```
 
-**Compare products only:**
+The Agent replies with a one-screen recommendation and starts after you confirm.
+
+**You know the task.** The Skills form a pipeline and each task runs part of it:
 
 ```text
-Use competitor-research to compare [product A] and [product B] in [market/version].
-Produce dossiers, a comparable matrix and transferable-capability analysis.
-Separate vendor claims from measurement, unknown revenue from zero, and inferred
-demand from real user evidence. Do not run the complete nine-stage workflow.
+industry definition → industry research → segmentation → competitors + users → opportunities → concept → feasibility → validation
 ```
+
+```text
+Use mdp-research to tell me whether [direction] is worth pursuing.
+```
+
+```text
+Use mdp-research to find opportunities in [segment]: what existing products deliver and what users still lack.
+```
+
+```text
+Use competitor-research to compare [product A] and [product B].
+```
+
+Templates for every task, single steps and optional add-on sentences (your own material, a
+plan first, Excel, continuing a workspace): [Prompt templates](docs/prompt-templates.md).
 
 The Agent loads the skill, uses available search/read tools, records evidence, reasons and
 writes the analysis. It calls utilities when appropriate. Missing tools or evidence must
@@ -137,9 +150,7 @@ Skill installation: `deliverables/stage-04/products/`, `deliverables/stage-04/sy
 Only actually generated files count as delivery; manual-mode paths must be reported explicitly.
 
 ```text
-Use mdp-research to continue workspace [actual path]. Read state, reference versions and
-checkpoints, inspect stale results/conflicts/blockers, then continue the next task without
-repeating valid completed work.
+Use mdp-research to continue the research at [workspace path].
 ```
 
 For a change, say “Add product C in the same scope, refresh affected comparisons and claims,

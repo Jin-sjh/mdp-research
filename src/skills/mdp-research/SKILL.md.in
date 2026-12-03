@@ -3,7 +3,7 @@ name: mdp-research
 description: Plan and coordinate product research when the question is broad or spans
   several kinds of research (market, competitors, users, opportunities, feasibility),
   or resume an existing MDP research workspace. Use for 这个方向值不值得做、要不要进入某个市场、
-  完整产品调研、调研规划、继续调研. For one well-defined task (compare products, cluster
+  完整产品调研、调研规划、该用哪种调研、继续调研. For one well-defined task (compare products, cluster
   reviews, size a market) use the matching specialist skill instead.
 ---
 
@@ -14,7 +14,7 @@ description: Plan and coordinate product research when the question is broad or 
 ## 何时用
 
 - 问题宽泛，或者要同时看市场、竞品、用户、机会、可行性中的几项。
-- 用户不确定该先研究什么，需要一份调研计划。
+- 用户不确定该先研究什么，或者不知道该用哪一项调研。
 - 继续一个已有的调研工作区。
 
 任务单一且明确时，不用本 skill，直接用对应的专项 skill：
@@ -35,9 +35,33 @@ description: Plan and coordinate product research when the question is broad or 
 
 {{> working-agreement}}
 
+## 先选路
+
+用哪一项或哪几项调研由你来选，用户只需要说出想弄清楚的事，不需要知道 skill 和工作流的名字。动手前先按这张表定下路线：
+
+| 用户的任务 | 串起来的调研 | 工作流 |
+|---|---|---|
+| 只问上表中的一件事 | 对应的那一个专项 | 只做竞品是 competitor-only，只做用户是 user-only |
+| 看市场、选赛道 | 行业界定 → 行业研究 → 市场细分 | market-research |
+| 在一个赛道里找机会 | 竞品和用户（分开做）→ 机会 | opportunity-discovery |
+| 已有机会或想法，要推到可验证 | 产品概念 → 可行性 → 评审 → 验证实验 → 评审 | product-validation |
+| 明确要求完整调研 | 全部九项，含两次评审 | full-research |
+| 一个方向值不值得做，或者说不清要什么 | 按下一节的规划挑出必要的两三项 | 能覆盖它们的最短一种 |
+
+用户已经做过前几步时，从下一步接入：把已有结果当作输入，说明它的来源和时间，不重做。
+
+路线只含一个专项时，直接交给它开始。路线跨多项，或者用户问的就是“该用哪种调研”时，先给一份**选路建议**，一屏以内，包含：
+
+1. 走哪条路线，为什么不选更长或更短的那条。
+2. 每一步会产出什么。
+3. 需要用户提供什么；最多 2 个问题，各带默认假设。
+4. 一句可以直接发送的提示词，用户下次能用它跳过选路。
+
+给出选路建议后等用户确认再开始调研。用户已经点明路线时，按用户点明的走。
+
 ## 怎么规划一次调研
 
-计划在对话里给出，不写成文件。目标是让用户看完就知道这件事该怎么判断，而不是看到一张流程图。
+用于“一个方向值不值得做”这类宽泛问题。计划在对话里给出，不写成文件。目标是让用户看完就知道这件事该怎么判断，而不是看到一张流程图。
 
 1. **说清决策。** 谁要做什么决定（做、不做、先小步验证），什么信息会改变这个决定。
 2. **拆成 3–5 个针对本案例的关键问题。** 不要照搬阶段清单。通常要覆盖：
@@ -48,7 +72,7 @@ description: Plan and coordinate product research when the question is broad or 
    - 做不做得了：技术、合规、团队和资源。
    每个问题给出你的初步判断或假设，并标明“待核实”，不要只列空框架。
 3. **指出最可能一票否决的问题**，建议先查它。
-4. **只选回答这些问题所需的调研。** 九个阶段是可选的菜单，不是必经流程；多数问题只需要其中两三项。说明每一步产出什么、需要用户提供什么内部资料。
+4. **只选回答这些问题所需的调研。** 九个阶段是可选的菜单，不是必经流程；多数问题只需要其中两三项。这一步就是这类问题的选路建议：说明每一步产出什么、需要用户提供什么内部资料。
 5. **说明当前条件下的边界。** 没有联网或没有资料时，现在能做什么、不能做什么。
 6. **结尾。** 最多 3 个问题，同时给出你的默认假设，并说明用户不回答时你会按假设从哪一步开始。
 
@@ -63,7 +87,7 @@ description: Plan and coordinate product research when the question is broad or 
 
 协调多阶段工作区时另外注意：
 
-- 六种工作流定义在 assets/workflows：full-research、market-research、competitor-only、user-only、opportunity-discovery、product-validation。按上面的计划选最小够用的一种，局部任务不选完整流程。
+- 工作流定义在 assets/workflows，用选路时定下的那一种；局部任务不选完整流程。
 - 续跑时先运行 next 和 validate，查看过期的结果、阻塞项和输入版本，不重复已经有效的工作。
 - 用户确认计划并选择结构化模式之后，才初始化工作区；需要一页流程说明时用 assets/templates/flow-map.md。
 - 每个阶段完成后运行 checkpoint；需要给人审阅时运行 review 生成单文件评审包。review 只读取并展示，不改变任何记录。

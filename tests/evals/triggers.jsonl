@@ -3,9 +3,13 @@
 {"id":"TR-MDP-Z3","lang":"zh","prompt":"老板让我评估要不要进入宠物智能硬件这个方向，值不值得做？帮我系统调研一下。","expected":["mdp-research"],"acceptable":["industry-definition"]}
 {"id":"TR-MDP-Z4","lang":"zh","prompt":"我有一个产品想法但不知道该先研究市场、竞品还是用户，帮我规划一下调研路径。","expected":["mdp-research"],"acceptable":[]}
 {"id":"TR-MDP-Z5","lang":"zh","prompt":"从市场到需求再到产品，帮我把跨境电商客服 SaaS 这个机会完整过一遍。","expected":["mdp-research"],"acceptable":[]}
+{"id":"TR-MDP-Z6","lang":"zh","prompt":"我想知道给夜班护士做一款交接班记录工具有没有戏，帮我选合适的调研方式。","expected":["mdp-research"],"acceptable":[]}
+{"id":"TR-MDP-Z7","lang":"zh","prompt":"你们这套调研技能有十几个，我只想搞清楚骑行头盔还有什么机会，该用哪个或者哪几个？","expected":["mdp-research"],"acceptable":["opportunity-discovery"]}
 {"id":"TR-MDP-E1","lang":"en","prompt":"Run an end-to-end product research project on AI note-taking wearables, from market through to a go/no-go recommendation.","expected":["mdp-research"],"acceptable":[]}
 {"id":"TR-MDP-E2","lang":"en","prompt":"Pick up the research workspace at ./ws/sleep-tracker where we left off and tell me what's next.","expected":["mdp-research"],"acceptable":[]}
 {"id":"TR-MDP-E3","lang":"en","prompt":"I need to research whether we should build a B2B scheduling product. Where do I start and which steps do I need?","expected":["mdp-research"],"acceptable":[]}
+{"id":"TR-MDP-E4","lang":"en","prompt":"I want to find out whether a smart pillbox for older people living alone has a chance. Pick the right kind of research for me.","expected":["mdp-research"],"acceptable":[]}
+{"id":"TR-MDP-E5","lang":"en","prompt":"There are a dozen research skills installed here. Which one, or which combination, fits figuring out what to build for delivery riders?","expected":["mdp-research"],"acceptable":[]}
 {"id":"TR-IND-Z1","lang":"zh","prompt":"“AI 陪伴”到底算哪个行业？帮我把研究边界划清楚，哪些算、哪些不算。","expected":["industry-definition"],"acceptable":[]}
 {"id":"TR-IND-Z2","lang":"zh","prompt":"我们说的“智能穿戴”范围太大了，帮我界定这次调研的行业范围、地域和时间口径。","expected":["industry-definition"],"acceptable":[]}
 {"id":"TR-IND-Z3","lang":"zh","prompt":"开放式耳机应该归到消费电子、音频还是运动健康？帮我做个行业定位。","expected":["industry-definition"],"acceptable":[]}

@@ -43,25 +43,26 @@ Generated section headings alone do not establish research quality.
 
 ## Example instructions
 
+State the direction only; the Skills carry the evidence rules.
+
 ```text
-Use competitor-research for A and B, US v1. Preserve conflicting prices and unpublished
-revenue. Produce dossiers, a comparison and supply-side hypotheses, not validated demand.
+Use mdp-research: I want to [one sentence on what you need to find out]. Pick the right kind of research for me.
 ```
 
 ```text
-Use user-research on these comments. Preserve originals, distinguish user statements
-from inferred JTBD, show sampling bias and counterexamples, and leave weak needs pending.
+Use mdp-research to find opportunities in [segment]: what existing products deliver and what users still lack.
 ```
 
 ```text
-Use opportunity-discovery on these independent tracks. Report value bounds, scored-weight
-coverage, evidence and hard risks separately. Do not invent precommitted thresholds.
+Use competitor-research to compare [product A] and [product B].
 ```
 
 ```text
-Use mvp-validation to design minimal tests for the three riskiest hypotheses. No actual
-experiments have run; produce a pre-registered plan and authorization needs, not results.
+Use mvp-validation to design the cheapest experiments that test [concept].
 ```
+
+Templates for every task, each single step and the optional add-on sentences are in
+[Prompt templates](prompt-templates.md).
 
 ## Workflows and completion
 

@@ -5,7 +5,7 @@ change to a skill can be compared with the previous state. It has three parts:
 
 | File | Contents |
 |---|---|
-| `triggers.jsonl` | 120 prompts: 8 per skill that should load it (5 Chinese, 3 English) and 24 that should load none |
+| `triggers.jsonl` | 124 prompts: 8 per skill that should load it (5 Chinese, 3 English), 4 more for `mdp-research` that ask which research to use, and 24 that should load none |
 | `tasks.json` | Five tasks with synthetic materials, hard gates and expectations |
 | `rubric.json` | Eight scored dimensions (0–3, weights sum to 100), seven hard gates, process metrics |
 | `run-template.json` | The record to fill in after a run |
@@ -43,7 +43,7 @@ Use the same host, model and network setting across the variants being compared,
 An item counts as a *hit* when a skill in `expected` was loaded, *acceptable* when only a skill
 in `acceptable` was, *wrong* when a different MDP skill was, and *missed* when none was. For
 should-not-trigger items, any MDP skill is a *false trigger*. A partial pass is allowed; the
-report shows how many of the 120 were recorded.
+report shows how many of the 124 were recorded.
 
 ## Running the tasks
 
