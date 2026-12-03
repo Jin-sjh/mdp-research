@@ -112,6 +112,7 @@ description: Plan and coordinate product research when the question is broad or 
 
 ## 按需阅读
 
+- references/source-strategy.md：联网调研需要多轮搜索时阅读：怎么搜、什么问题找什么来源、查到什么程度可以停。
 - references/sop.md：各阶段的精简步骤，专项 skill 未安装时使用。
 - references/workspace-protocol.md：进入结构化模式前阅读。
 - references/evidence-policy.md：需要给证据分级，或对证据规则有疑问时阅读。

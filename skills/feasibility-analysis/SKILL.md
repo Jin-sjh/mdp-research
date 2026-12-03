@@ -87,5 +87,7 @@ description: Assess whether a product concept can be built and can make money - 
 
 ## 按需阅读
 
+- references/methods.md：需要指标拆解、成本估算、单位经济模型、敏感性分析或评审材料的具体做法时阅读。
+- references/source-strategy.md：联网调研需要多轮搜索时阅读：怎么搜、什么问题找什么来源、查到什么程度可以停。
 - references/sop.md：需要可行性检查项的完整清单时阅读。
 - references/workspace-protocol.md：进入结构化模式前阅读。

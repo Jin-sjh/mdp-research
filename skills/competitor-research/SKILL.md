@@ -89,6 +89,9 @@ description: Research one product or compare several products and competing solu
 
 ## 按需阅读
 
+- references/methods.md：需要竞品发现、单品拆解、对比矩阵、持有成本或综合分析的具体做法时阅读。
+- references/example.md：想对照一次完整回复的篇幅、顺序和标注方式时阅读（虚构案例）。
+- references/source-strategy.md：联网调研需要多轮搜索时阅读：怎么搜、什么问题找什么来源、查到什么程度可以停。
 - references/sop.md：需要完整的调研维度清单（14 个维度、单产品 11 个模块、综合分析 12 章）时阅读。
 - references/workspace-protocol.md：进入结构化模式前阅读。
 - references/evidence-policy.md：需要给证据分级，或处理来源冲突时阅读。

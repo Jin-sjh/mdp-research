@@ -84,5 +84,7 @@ description: Check whether research claims and numbers hold up - trace each clai
 
 ## 按需阅读
 
+- references/sop.md：逐条核查的完整步骤、常见的不支持类型和输出格式，核查三条以上主张时阅读。
+- references/source-strategy.md：联网调研需要多轮搜索时阅读：怎么搜、什么问题找什么来源、查到什么程度可以停。
 - references/evidence-policy.md：需要证据等级（E0–E5）和信息性质标签的定义时阅读。
 - references/workspace-protocol.md：进入结构化模式前阅读。

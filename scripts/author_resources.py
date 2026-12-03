@@ -22,8 +22,8 @@ def text(path, value):
 def seed(path, value):
     """Write a bootstrap draft only when the file is absent.
 
-    SKILL.md.in and workspace-protocol.md are maintained by hand after the v0.1
-    bootstrap; regenerating them here would discard that work.
+    SKILL.md.in, SOPs, stage templates and workspace-protocol.md are maintained by
+    hand after the v0.1 bootstrap; regenerating them here would discard that work.
     """
     if not path.exists():
         text(path, value)
@@ -294,24 +294,24 @@ for each material claim. Keep subjective weights separate from facts; the user d
             sop += "\n\nUse workflow YAML; read workspace-protocol for recovery and approval rules.\n"
         else:
             sop = "# Task SOP\n\n" + procedure
-        text(src / "references/sop.md", sop)
+        seed(src / "references/sop.md", sop)
         template = f"# {label}\n\n> scope: {{scope}} | as_of: {{as_of}} | schema: 1.0 | template: 0.1\n"
         for section in sections:
             template += f"\n## {section}\n\n记录可追溯的事实/分析及引用版本；未知保留状态。\n"
         template += "\n## 局限、可推翻条件及后续\n\n列反例、证据缺口和下一项验证任务。\n"
-        text(ASSETS / f"templates/{name}.md", template)
+        seed(ASSETS / f"templates/{name}.md", template)
     product = ["产品概况", "企业背景", "用户需求", "产品设计", "技术方案", "优势与缺陷", "商业模式", "市场验证", "竞争壁垒", "产品启发", "参考资料"]
     synth = ["研究概述", "竞品全景图谱", "企业与团队", "产品定位", "产品功能", "产品体验", "技术路线", "商业模式", "市场表现", "壁垒与成败", "可迁移能力", "结论与待验证假设"]
     for name, sections in [("product", product), ("synthesis", synth)]:
         text(ASSETS / f"templates/{name}.md.j2", "# {{ title }}\n\n{{ metadata }}\n\n" +
              "\n\n".join(f"## {i:02} {s}\n\n{{{{ sections.get('{s}', '未知/待核验；请补充带引用的分析。') }}}}" for i, s in enumerate(sections, 1)) + "\n")
-    text(ASSETS / "templates/gate-brief.md", "# Gate评审资料（建议，不是授权）\n\n" +
+    seed(ASSETS / "templates/gate-brief.md", "# Gate评审资料（建议，不是授权）\n\n" +
          "\n\n".join(f"## {s}\n\n记录事实/分析引用、局限和未知项。" for s in
                      ["背景与机会", "用户与场景", "产品概念", "竞争与替代", "技术方案", "商业模型", "关键假设", "实验与预设指标", "资源与排期", "风险、终止与复评"]) + "\n")
-    text(ASSETS / "templates/experiment.md", "# 实验（计划与实际分开）\n\n" +
+    seed(ASSETS / "templates/experiment.md", "# 实验（计划与实际分开）\n\n" +
          "\n\n".join(f"## {s}\n\n" for s in ["HYP与CON引用", "对象与采样", "预登记时间及版本", "成功/失败阈值", "方法与周期", "预算与停止条件", "实际授权引用", "原始观测及异常", "结论、反证与局限", "后续行动"]))
     emit(ROOT / "packaging/skills-manifest.json", {s[0]: {"source": f"src/skills/{s[0]}",
-         "shared": ["references/evidence-policy.md", "references/workspace-protocol.md", "references/appendix-mapping.md", "assets", "scripts", "LICENSE", "NOTICE", "COMMERCIAL-LICENSE.md", "requirements.txt"]} for s in ALL})
+         "shared": ["references/evidence-policy.md", "references/workspace-protocol.md", "references/source-strategy.md", "references/appendix-mapping.md", "assets", "scripts", "LICENSE", "NOTICE", "COMMERCIAL-LICENSE.md", "requirements.txt"]} for s in ALL})
     decisions = methodology.split("### 1.4 八项设计决策", 1)[1].split("## 二、", 1)[0]
     text(ROOT / "framework/design-decisions.md", "# D01–D08\n\n" + decisions)
     text(ROOT / "framework/research-principles.md", "# Research principles\n\n" + policy)

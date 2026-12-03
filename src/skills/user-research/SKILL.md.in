@@ -54,6 +54,9 @@ description: Find out what users actually need - analyze reviews, feedback and i
 
 ## 按需阅读
 
+- references/methods.md：需要评论聚类、写清用户想完成的事、证据强度阶梯、访谈提纲或筛选方法的具体做法时阅读。
+- references/example.md：想对照一次完整回复的篇幅、顺序和标注方式时阅读（虚构案例）。
+- references/source-strategy.md：联网调研需要多轮搜索时阅读：怎么搜、什么问题找什么来源、查到什么程度可以停。
 - references/sop.md：需要采样方法、访谈问法对照表和需求状态定义时阅读。
 - references/workspace-protocol.md：进入结构化模式前阅读。
 - references/evidence-policy.md：需要给证据分级时阅读。

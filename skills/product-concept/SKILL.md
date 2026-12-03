@@ -84,5 +84,6 @@ description: Turn an opportunity into product concepts - target user, value prop
 
 ## 按需阅读
 
+- references/methods.md：需要价值主张画布、定位陈述、概念对比、第一版边界或假设分类的具体做法时阅读。
 - references/sop.md：需要概念设计的完整步骤和假设分类说明时阅读。
 - references/workspace-protocol.md：进入结构化模式前阅读。
