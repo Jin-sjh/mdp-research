@@ -40,7 +40,7 @@
 - 案例由 skills 实际跑出。多阶段案例用结构化模式，保留操作日志和检查点；单技能案例用技能默认的快速模式，不建工作区，只有一份带来源的报告，没有结构校验。
 - 人工只改排版，不改结论。跑得不理想的地方如实保留。
 - `deliverables/` 里的完整报告和评审材料由 `scripts/build_showcase.py <case>` 从工作区拼接。
-- 案例展示站（卡片墙加每个案例的回放页）由 `scripts/build_showcase_site.py` 生成到 `site/`，案例清单在 `cases.json`，专业报告清单在 `references.json`，卡片插图在 `assets/`（为本站自绘的示意图，不用第三方图片）。回放页上的每一句话都取自工作区记录或交付物；装了 `markdown` 包时，报告也会被渲染成网页。本地预览：在 `showcase/` 下运行 `python -m http.server`，打开 `/site/`。展示站尚未发布。
+- 案例展示站（卡片墙加每个案例的回放页）由 `scripts/build_showcase_site.py` 生成到 `site/`，案例清单在 `cases.json`，专业报告清单在 `references.json`，卡片插图在 `assets/`（为本站自绘的示意图，不用第三方图片）。回放页上的每一句话都取自工作区记录或交付物；装了 `markdown` 包时，报告也会被渲染成网页。在线地址：https://jin-sjh.github.io/mdp-research/site/（`main` 上 `showcase/` 有更新时由 `.github/workflows/pages.yml` 自动发布；站点需先在本地重新生成并提交）。也可以直接双击 `site/index.html` 离线查看。
 
 **与专业报告对照**
 
