@@ -1,0 +1,32 @@
+schema_version: '1.0'
+project_id: MDP-SHOWCASE-RECORDER
+name: AI 录音硬件：硬件加订阅算不算得过来（showcase，方法演示）
+objective: 虚构的听岸声学想知道要不要推出一款 AI 录音硬件并以硬件加订阅收费，做成什么样、卖给谁、账在什么条件下算得过来。我方画像为假设，市场与竞品使用真实公开资料。
+locale: zh-CN
+geography: 全球视野，重点美国与中国大陆
+as_of: '2026-12-04'
+workflow: full-research
+depth: standard
+extensions:
+- hardware
+- software
+- ai
+- subscription
+limits:
+  max_products: 8
+  max_feedback_rounds: 2
+  max_retries: 2
+  max_sources_per_product: 20
+opportunity_weights:
+  user_value: 25
+  demand_intensity: 20
+  differentiation: 20
+  technical_feasibility: 15
+  business_value: 10
+  market_space: 10
+outputs:
+- markdown
+- json
+- xlsx
+thresholds: {}
+approval_owners: []

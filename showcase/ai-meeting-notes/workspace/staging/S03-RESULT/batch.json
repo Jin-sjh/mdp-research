@@ -1,0 +1,367 @@
+{
+ "task_id": "S03-RESULT",
+ "expected_revision": 10,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-03",
+    "version": 1,
+    "stage": "stage-03",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-AIMEETINGNOTES",
+      "version": 1
+     },
+     {
+      "id": "SEG-STANDALONE",
+      "version": 1
+     },
+     {
+      "id": "SEG-PLATFORM",
+      "version": 1
+     },
+     {
+      "id": "SEG-VERTICAL",
+      "version": 1
+     },
+     {
+      "id": "CO-OTTER",
+      "version": 1
+     },
+     {
+      "id": "CO-FIREFLIES",
+      "version": 1
+     },
+     {
+      "id": "CO-GRANOLA",
+      "version": 1
+     },
+     {
+      "id": "CO-GONG",
+      "version": 1
+     },
+     {
+      "id": "CO-TENCENT",
+      "version": 1
+     },
+     {
+      "id": "CO-DINGTALK",
+      "version": 1
+     },
+     {
+      "id": "CO-FEISHU",
+      "version": 1
+     },
+     {
+      "id": "CO-IFLYTEK",
+      "version": 1
+     },
+     {
+      "id": "SEG-GENERAL",
+      "version": 1
+     },
+     {
+      "id": "SEG-SALES",
+      "version": 1
+     },
+     {
+      "id": "SEG-RESEARCH",
+      "version": 1
+     },
+     {
+      "id": "SEG-HR",
+      "version": 1
+     },
+     {
+      "id": "SEG-CROSSBORDER",
+      "version": 1
+     },
+     {
+      "id": "SEG-EDU",
+      "version": 1
+     },
+     {
+      "id": "SEG-GOV-PRIVATE",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-100M",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-2025",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-SUIT",
+      "version": 1
+     },
+     {
+      "id": "EVD-FIREFLIES-1B",
+      "version": 1
+     },
+     {
+      "id": "EVD-FIREFLIES-BIPA",
+      "version": 1
+     },
+     {
+      "id": "EVD-GRANOLA-C",
+      "version": 1
+     },
+     {
+      "id": "EVD-FATHOM-SH",
+      "version": 1
+     },
+     {
+      "id": "EVD-GONG-300M",
+      "version": 1
+     },
+     {
+      "id": "EVD-ZOOM-AIC",
+      "version": 1
+     },
+     {
+      "id": "EVD-GOOGLE-BUNDLE",
+      "version": 1
+     },
+     {
+      "id": "EVD-TEAMS-PREMIUM",
+      "version": 1
+     },
+     {
+      "id": "EVD-MS-BOTBLOCK",
+      "version": 1
+     },
+     {
+      "id": "EVD-STANFORD-BOTS",
+      "version": 1
+     },
+     {
+      "id": "EVD-TXMEETING-AI",
+      "version": 1
+     },
+     {
+      "id": "EVD-TXMEETING-PAID",
+      "version": 1
+     },
+     {
+      "id": "EVD-DT-USERS",
+      "version": 1
+     },
+     {
+      "id": "EVD-DT-AI1",
+      "version": 1
+     },
+     {
+      "id": "EVD-WEWORK-ORG",
+      "version": 1
+     },
+     {
+      "id": "EVD-FEISHU-ARR",
+      "version": 1
+     },
+     {
+      "id": "EVD-FEISHU-MIAOJI",
+      "version": 1
+     },
+     {
+      "id": "EVD-FEISHU-APPSTORE",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFLY-100M",
+      "version": 1
+     },
+     {
+      "id": "EVD-TINGWU-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-VOLC-ASR",
+      "version": 1
+     },
+     {
+      "id": "EVD-DEEPSEEK-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-MEGAVIEW",
+      "version": 1
+     },
+     {
+      "id": "EVD-RECURRENT",
+      "version": 1
+     },
+     {
+      "id": "EVD-MOKA-EVA",
+      "version": 1
+     },
+     {
+      "id": "EVD-NBS-2025",
+      "version": 1
+     },
+     {
+      "id": "EVD-CENSUS-OCC",
+      "version": 1
+     },
+     {
+      "id": "EVD-ECON-CENSUS-2",
+      "version": 1
+     },
+     {
+      "id": "EVD-ECON-CENSUS-4",
+      "version": 1
+     },
+     {
+      "id": "EVD-HR-2025",
+      "version": 1
+     },
+     {
+      "id": "EVD-CROSSBORDER",
+      "version": 1
+     },
+     {
+      "id": "EVD-ODI-2024",
+      "version": 1
+     },
+     {
+      "id": "EVD-CNNIC-57",
+      "version": 1
+     },
+     {
+      "id": "EVD-FEISHU-SEAT",
+      "version": 1
+     },
+     {
+      "id": "EVD-TX-IFANR",
+      "version": 1
+     },
+     {
+      "id": "FACT-OTTER-ARR",
+      "version": 1
+     },
+     {
+      "id": "FACT-OTTER-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-GONG-ARR",
+      "version": 1
+     },
+     {
+      "id": "FACT-TX-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-DT-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-DT-PAYING",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-CN",
+      "version": 1
+     },
+     {
+      "id": "FACT-SAM-SALES",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOM-ZHANQIAO",
+      "version": 1
+     },
+     {
+      "id": "FACT-HR-AGENCIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-BIZSERV",
+      "version": 1
+     },
+     {
+      "id": "FACT-CROSSBORDER",
+      "version": 1
+     },
+     {
+      "id": "FACT-SAM-RESEARCH",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-BUNDLE-FIRST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-OVERSEAS-PAYS",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-BUNDLE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-CNSCALE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-COST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-VERTICAL",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-BOTRISK",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-RECOMMEND",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-SAM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-SOM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-NOGENERAL",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "分类维度",
+     "赛道地图",
+     "TAM-SAM-SOM",
+     "能力匹配",
+     "候选及排除理由"
+    ],
+    "artifacts": [
+     "deliverables/stage-03/report.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "细分在用户研究之前划定，是假设；国内销售人员、咨询调研从业者没有官方数字；SAM 除钉钉付费企业数外全部是假设，上下限相差十倍以上；SOM 只算现有客户；平台价格和免费额度未知；栈桥的能力来自任务书假设。评审为模型自评，没有人工评审。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-04"
+   }
+  ]
+ }
+}

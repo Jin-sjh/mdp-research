@@ -1,0 +1,740 @@
+{
+ "task_id": "S05-USERS",
+ "expected_revision": 17,
+ "tables": {
+  "evidence": [
+   {
+    "id": "EVD-UR-TPO",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Oura 的 Trustpilot 评价（最新页与 1 至 3 星页）",
+    "publisher": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/ouraring.com",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "电池 10 至 16 个月衰减、更换时旧戒指先被停用、翻新机、AI 客服；也有快速免费更换的好评（转述，经自动摘要）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-tp-oura"
+   },
+   {
+    "id": "EVD-UR-TPO-SHIFT",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Oura 的 Trustpilot 评价，关键词“shift”",
+    "publisher": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/ouraring.com?search=shift",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "倒班用户称应用默认夜间睡眠、把夜班活动记到前一天，申请退款并转向 Ultrahuman；另一位因此给差评但保留戒指（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-tp-oura"
+   },
+   {
+    "id": "EVD-UR-TPO-CYCLE",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Oura 的 Trustpilot 评价，关键词“cycle”与“pregnant”",
+    "publisher": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/ouraring.com?search=cycle",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "备孕用户在换机期间数据断档；也有用户认为预测准确、孕期功能满意（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-tp-oura"
+   },
+   {
+    "id": "EVD-UR-TPU",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Ultrahuman 的 Trustpilot 评价",
+    "publisher": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/ultrahuman.com",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "约一年电池衰减；付费插件被视为变相收费；有人为可靠性换回 Oura（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-tp-uh"
+   },
+   {
+    "id": "EVD-UR-TPU-SHIFT",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Ultrahuman 的 Trustpilot 评价，关键词“shift”",
+    "publisher": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/ultrahuman.com?search=shift",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "医生建议用于睡眠，倒班模式比通用睡眠建议有用（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-tp-uh"
+   },
+   {
+    "id": "EVD-UR-TPR",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "RingConn 的 Trustpilot 评价",
+    "publisher": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/ringconn.com",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "为免订阅费而选择；约一年电池衰减；周期预测按日历推算；有人用于观察呼吸机治疗（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-tp-rc"
+   },
+   {
+    "id": "EVD-UR-AS-QRING",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "QRing 应用评论（低价白牌戒指）",
+    "publisher": "苹果应用商店",
+    "url": "https://apps.apple.com/us/app/id6473672621",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "多位夜班或晚班用户称白天睡眠不被记录；周期 30 至 55 天不受支持；为测体温买的戒指在更新后失去该功能（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-as-qring"
+   },
+   {
+    "id": "EVD-UR-AS-UH",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Ultrahuman 应用评论",
+    "publisher": "苹果应用商店",
+    "url": "https://apps.apple.com/us/app/id1491286709",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "夜班用户同时试用 Oura 与 Ultrahuman，前者记不到白天睡眠，留下后者；另一位夜班用户一年半后电池不足 8 小时且无更换（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-as-uh"
+   },
+   {
+    "id": "EVD-UR-AS-ZEPP",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Zepp 应用评论（美国区）",
+    "publisher": "苹果应用商店",
+    "url": "https://apps.apple.com/us/app/id1127269366",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "夜班睡眠被当作小睡、数据更少，联系厂商无回复（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-as-zepp"
+   },
+   {
+    "id": "EVD-UR-AS-OURA-CN",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Oura 应用评论（中国区）",
+    "publisher": "苹果应用商店",
+    "url": "https://apps.apple.com/cn/app/id1043837948",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "会员费相同而中文版功能缩水、AI 功能在本地区被移除；不在当地销售和售后；语言不便送给父母（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-as-oura-cn"
+   },
+   {
+    "id": "EVD-UR-AS-EVIE",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Evie 应用评论",
+    "publisher": "苹果应用商店",
+    "url": "https://apps.apple.com/us/app/id1636846759",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "数月内电池故障；客服慢；有人买了第四枚（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-as-evie"
+   },
+   {
+    "id": "EVD-UR-SC",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "三星社区 Galaxy Ring 版",
+    "publisher": "Samsung Community",
+    "url": "https://community.samsung.com/us/topics/Galaxy-Ring/us_GalaxyRing",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "10 至 11 个月电池衰减，更换件再次故障，有人付费更换（转述，经自动摘要）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-sc"
+   },
+   {
+    "id": "EVD-UR-HN-DRAWER",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Hacker News 评论",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=41744810",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "第二枚戒指约三年后电池撑不过一天，未同步数据丢失，放进抽屉，认为不值得每两三年换一次（转述）",
+    "published_at": "2024-10-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-hn"
+   },
+   {
+    "id": "EVD-UR-HN-SUB",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Hacker News 评论",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=41744623",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "用了七年的老款用户因订阅不升级，自己用 Python 分析数据（转述）",
+    "published_at": "2024-10-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-hn"
+   },
+   {
+    "id": "EVD-UR-HN-APNEA",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Hacker News 评论",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=43647882",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "用 RingConn 的呼吸暂停监测查看哪几晚没戴呼吸机（转述）",
+    "published_at": "2025-04-10",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-hn"
+   },
+   {
+    "id": "EVD-UR-HN-GYM",
+    "version": 1,
+    "source_type": "user_review",
+    "title": "Hacker News 评论",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=41745787",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "老款已坏不再买；会刮花，举重时得摘下（转述）",
+    "published_at": "2024-10-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ur-hn"
+   }
+  ],
+  "requirements": [
+   {
+    "id": "REQ-BATTERY-LONGEVITY",
+    "version": 1,
+    "user_segment": "各品牌的已购用户",
+    "scenario_refs": [],
+    "raw_expression": "用了 10 到 16 个月，电池从一周掉到不到一天（转述）",
+    "jtbd": "买一次能用好几年",
+    "pain": "电池衰减后无法更换，只能换新；更换政策不一",
+    "frequency": "64 条提及，40 条行为，所有品牌都有",
+    "intensity": "高：涉及重新购买或放弃",
+    "current_solution": "申请更换、付费换新、放弃",
+    "payment_behavior": "有人付费更换，有人重买，有人放弃",
+    "sampling": "266 条公开第一手陈述（149 条行为、117 条看法），2024-06 至 2026-12；Trustpilot 144、苹果应用商店 59、Hacker News 47、其他 16；有关键词引导，中文仅 8 条",
+    "status": "partial",
+    "scope": "公开评论中的已购用户",
+    "limitations": "Trustpilot 和三星社区偏向故障；条数不是比例",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-TPO",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPU",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-SC",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-DRAWER",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-DATA-CONTINUITY",
+    "version": 1,
+    "user_segment": "备孕女性和依赖连续数据的人",
+    "scenario_refs": [],
+    "raw_expression": "换新戒指时旧的先被停用，中间断了数据（转述）",
+    "jtbd": "换设备或更新应用时数据不断档",
+    "pain": "换机断档、更新后功能消失、未同步数据丢失",
+    "frequency": "约 10 条提及，多为行为",
+    "intensity": "高：备孕时断档影响判断",
+    "current_solution": "忍受断档",
+    "payment_behavior": "会员费照扣",
+    "sampling": "266 条公开第一手陈述（149 条行为、117 条看法），2024-06 至 2026-12；Trustpilot 144、苹果应用商店 59、Hacker News 47、其他 16；有关键词引导，中文仅 8 条",
+    "status": "partial",
+    "scope": "公开评论中的已购用户",
+    "limitations": "条数少",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-TPO-CYCLE",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-QRING",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-DRAWER",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-CYCLE-TEMP",
+    "version": 1,
+    "user_segment": "记录周期、备孕、怀孕的女性",
+    "scenario_refs": [],
+    "raw_expression": "周期 30 到 55 天，应用按日历推算，不用测到的体温（转述）",
+    "jtbd": "用体温判断排卵和周期，支持不规律周期和怀孕",
+    "pain": "低价和不收费戒指按日历推算；不支持怀孕；不能接入已在用的生育工具",
+    "frequency": "32 条提及，15 条行为",
+    "intensity": "中高",
+    "current_solution": "Natural Cycles、单独的周期应用、苹果手表",
+    "payment_behavior": "有人专为免费周期功能买 RingConn；有人买了第四枚 Evie",
+    "sampling": "266 条公开第一手陈述（149 条行为、117 条看法），2024-06 至 2026-12；Trustpilot 144、苹果应用商店 59、Hacker News 47、其他 16；有关键词引导，中文仅 8 条",
+    "status": "partial",
+    "scope": "公开评论中的已购用户",
+    "limitations": "Oura 的同类功能多数被称赞；失败集中在低价和不收费品牌",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-TPO-CYCLE",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-QRING",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPR",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-EVIE",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-NO-SUBSCRIPTION",
+    "version": 1,
+    "user_segment": "对价格敏感、反感订阅的用户",
+    "scenario_refs": [],
+    "raw_expression": "为订阅费不升级；为免订阅费选了别家（转述）",
+    "jtbd": "买断后不再付费",
+    "pain": "订阅费；付费插件被视为变相收费",
+    "frequency": "38 条提及，26 条行为",
+    "intensity": "中",
+    "current_solution": "选择不收费品牌",
+    "payment_behavior": "有人换到不收费品牌后抱怨硬件更差又换回来",
+    "sampling": "266 条公开第一手陈述（149 条行为、117 条看法），2024-06 至 2026-12；Trustpilot 144、苹果应用商店 59、Hacker News 47、其他 16；有关键词引导，中文仅 8 条",
+    "status": "partial",
+    "scope": "公开评论中的已购用户",
+    "limitations": "Hacker News 天然反感订阅",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-HN-SUB",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPR",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPU",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-TRAINING-WEAR",
+    "version": 1,
+    "user_segment": "力量训练、攀岩、格斗运动者",
+    "scenario_refs": [],
+    "raw_expression": "握杠会刮花，只能摘下来，最该记录的时候没记录（转述）",
+    "jtbd": "训练时也能戴、训练也被记录",
+    "pain": "不舒服、刮花、丢失；没有力量训练模式",
+    "frequency": "24 条提及，13 条行为",
+    "intensity": "中",
+    "current_solution": "改戴手表或胸带；便宜戒指当一次性；保护套",
+    "payment_behavior": "有人试戴 48 小时后没买；有人丢了没再买",
+    "sampling": "266 条公开第一手陈述（149 条行为、117 条看法），2024-06 至 2026-12；Trustpilot 144、苹果应用商店 59、Hacker News 47、其他 16；有关键词引导，中文仅 8 条",
+    "status": "partial",
+    "scope": "公开评论中的已购用户",
+    "limitations": "也有人对训练时摘下无所谓",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-HN-GYM",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-SHIFT-SLEEP",
+    "version": 1,
+    "user_segment": "夜班、倒班、晚班劳动者",
+    "scenario_refs": [],
+    "raw_expression": "应用默认晚上睡觉，白天的睡眠完全不记录（转述）",
+    "jtbd": "不管什么时候睡、睡几段都被正确记录",
+    "pain": "白天和分段睡眠被丢弃、记成小睡或记到错误的日期；不能手动编辑",
+    "frequency": "12 条提及，3 条行为",
+    "intensity": "中：数据缺失，但不至于不能用",
+    "current_solution": "换 Ultrahuman（有倒班模式）；同时戴苹果手表",
+    "payment_behavior": "有人申请退款并换品牌",
+    "sampling": "266 条公开第一手陈述（149 条行为、117 条看法），2024-06 至 2026-12；Trustpilot 144、苹果应用商店 59、Hacker News 47、其他 16；有关键词引导，中文仅 8 条",
+    "status": "partial",
+    "scope": "公开评论中的已购用户，以英文渠道为主",
+    "limitations": "以看法为主；5 条来自同一个白牌应用；没有找到护士；已有对手在做",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-TPO-SHIFT",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-QRING",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-UH",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-ZEPP",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPU-SHIFT",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-APNEA-CREDIBLE",
+    "version": 1,
+    "user_segment": "睡眠呼吸暂停患者及疑似者",
+    "scenario_refs": [],
+    "raw_expression": "医生不认戒指的数据，退货（转述）",
+    "jtbd": "先发现问题，再看治疗有没有效果，数据能给医生看",
+    "pain": "功能读不出数、耗电；医生不认",
+    "frequency": "25 条提及，17 条行为",
+    "intensity": "高，但涉及医疗器械边界",
+    "current_solution": "医用血氧戒指、呼吸机数据、苹果手表",
+    "payment_behavior": "有人退货；也有人由此去做检查并接受治疗",
+    "sampling": "266 条公开第一手陈述（149 条行为、117 条看法），2024-06 至 2026-12；Trustpilot 144、苹果应用商店 59、Hacker News 47、其他 16；有关键词引导，中文仅 8 条",
+    "status": "partial",
+    "scope": "公开评论中的已购用户",
+    "limitations": "任务书排除需要医疗器械注册的功能",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-HN-APNEA",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPR",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-CN-LOCAL",
+    "version": 1,
+    "user_segment": "中国大陆和港台用户",
+    "scenario_refs": [],
+    "raw_expression": "会员费一样，中文版功能少，AI 功能被拿掉（转述）",
+    "jtbd": "在本地买得到、修得了、功能不缩水",
+    "pain": "头部不在当地销售和售后；本地化缩水",
+    "frequency": "8 条提及，3 条行为",
+    "intensity": "未知",
+    "current_solution": "不明",
+    "payment_behavior": "无",
+    "sampling": "266 条公开第一手陈述（149 条行为、117 条看法），2024-06 至 2026-12；Trustpilot 144、苹果应用商店 59、Hacker News 47、其他 16；有关键词引导，中文仅 8 条",
+    "status": "pending",
+    "scope": "中文应用商店评论",
+    "limitations": "中文渠道几乎没有读到，证据很弱",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-AS-OURA-CN",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S05-TOPTHEMES",
+    "version": 1,
+    "statement": "[来源] 266 条公开陈述里，提到最多的是电池衰减（64 条，40 条行为）和售后更换（56 条），横跨所有品牌，集中在 10 到 18 个月。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-TPO",
+      "version": 1,
+      "grade": "E2",
+      "reason": "Trustpilot，偏向故障与纠纷。"
+     },
+     {
+      "evidence_id": "EVD-UR-SC",
+      "version": 1,
+      "grade": "E2",
+      "reason": "售后求助版。"
+     },
+     {
+      "evidence_id": "EVD-UR-HN-DRAWER",
+      "version": 1,
+      "grade": "E2",
+      "reason": "技术社区评论。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "公开评论中的已购用户，2024-06 至 2026-12",
+    "limitations": "条数不是比例；采样有关键词引导；部分来源经自动摘要转述。",
+    "falsifier": "补齐亚马逊和中文电商评论后，电池不再是提及最多的问题。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S05-SHIFT",
+    "version": 1,
+    "statement": "[推导] 轮班者的痛点真实但证据弱：12 条里只有 3 条是行为，没有找到护士；而且 Ultrahuman 已经有倒班模式，用过的人满意。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-TPO-SHIFT",
+      "version": 1,
+      "grade": "E2",
+      "reason": "倒班用户退款换品牌。"
+     },
+     {
+      "evidence_id": "EVD-UR-AS-QRING",
+      "version": 1,
+      "grade": "E2",
+      "reason": "多条白天睡眠不记录的抱怨，同一个白牌应用。"
+     },
+     {
+      "evidence_id": "EVD-UR-AS-ZEPP",
+      "version": 1,
+      "grade": "E2",
+      "reason": "夜班睡眠被当作小睡。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-UR-AS-UH",
+      "version": 1,
+      "grade": "E2",
+      "reason": "夜班用户在对比后选择 Ultrahuman 并满意。"
+     },
+     {
+      "evidence_id": "EVD-UR-TPU-SHIFT",
+      "version": 1,
+      "grade": "E2",
+      "reason": "倒班模式被称有用。"
+     }
+    ],
+    "scope": "公开评论，以英文渠道为主",
+    "limitations": "没有访谈；中文渠道缺失；关键词搜索可能漏掉不用“shift”一词的人。",
+    "falsifier": "访谈找到大量倒班者对现有产品的具体不满，且 Ultrahuman 在中国大陆不可得。",
+    "status": "conflicting"
+   },
+   {
+    "id": "CLM-S05-CYCLE",
+    "version": 1,
+    "statement": "[推导] 女性周期是证据最多、行为最多的人群，失败集中在不收订阅费的和低价的戒指：按日历推算、忽略体温，换机时断档。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-AS-QRING",
+      "version": 1,
+      "grade": "E2",
+      "reason": "不规律周期不受支持。"
+     },
+     {
+      "evidence_id": "EVD-UR-TPO-CYCLE",
+      "version": 1,
+      "grade": "E2",
+      "reason": "换机断档。"
+     },
+     {
+      "evidence_id": "EVD-UR-TPR",
+      "version": 1,
+      "grade": "E2",
+      "reason": "不收费品牌的周期功能被批评。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-UR-TPO-CYCLE",
+      "version": 1,
+      "grade": "E2",
+      "reason": "有 Oura 用户认为预测准确、孕期功能满意。"
+     }
+    ],
+    "scope": "公开评论中的已购用户",
+    "limitations": "条数受关键词引导；更年期证据太少。",
+    "falsifier": "中文渠道或访谈显示国内女性用户对现有周期功能满意。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S05-NOCHINA",
+    "version": 1,
+    "statement": "[来源] 中国大陆用户几乎没有覆盖：266 条里只有 8 条中文，知乎、什么值得买、京东、小红书都没有读到。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-AS-OURA-CN",
+      "version": 1,
+      "grade": "E2",
+      "reason": "仅有的中文来源之一。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "本次采样",
+    "limitations": "这是本阶段对澄序最大的缺口。",
+    "falsifier": "补齐中文渠道。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S04-NOSEGMENT",
+    "version": 2,
+    "statement": "[来源] 六款产品里没有一款把轮班或夜班人群写进定位；各家的人群描述都停留在“关注睡眠、恢复、健康的人”。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-OURA-STORE",
+      "version": 1,
+      "grade": "E2",
+      "reason": "官方产品页。"
+     },
+     {
+      "evidence_id": "EVD-UH-STORE",
+      "version": 1,
+      "grade": "E2",
+      "reason": "官方产品页。"
+     },
+     {
+      "evidence_id": "EVD-RC-SITE",
+      "version": 1,
+      "grade": "E2",
+      "reason": "官方首页。"
+     },
+     {
+      "evidence_id": "EVD-ISHO-LAUNCH",
+      "version": 1,
+      "grade": "E2",
+      "reason": "发布报道。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-UR-AS-UH",
+      "version": 1,
+      "grade": "E2",
+      "reason": "用户研究发现 Ultrahuman 应用内已有倒班模式，夜班用户对比后选择了它。"
+     },
+     {
+      "evidence_id": "EVD-UR-TPU-SHIFT",
+      "version": 1,
+      "grade": "E2",
+      "reason": "倒班模式被用户称有用。"
+     }
+    ],
+    "scope": "美国与中国大陆，2026-12",
+    "limitations": "只读了产品页和发布报道，应用内是否有倒班模式没有逐一核实。用户研究阶段按本条的推翻条件将其推翻：产品页的定位文字里确实没有轮班人群，但应用内已有对应功能。",
+    "falsifier": "任何一款产品的应用内提供按班次调整的睡眠分析。",
+    "status": "refuted"
+   },
+   {
+    "id": "CLM-S03-RECOMMEND",
+    "version": 2,
+    "statement": "[推导] 首选假设是轮班与夜班人群，从中国大陆的护士切入：没有找到专门面向他们的戒指，与澄序的睡眠算法重合，且避开美国的专利门槛。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "澄序的能力来自任务书假设。"
+     },
+     {
+      "evidence_id": "EVD-NHC-2024",
+      "version": 1,
+      "grade": "E5",
+      "reason": "护士人数为官方统计。"
+     },
+     {
+      "evidence_id": "EVD-ITC-1398",
+      "version": 1,
+      "grade": "E5",
+      "reason": "专利执法发生在美国。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-UR-AS-UH",
+      "version": 1,
+      "grade": "E2",
+      "reason": "“没有专门面向他们的戒指”不成立：Ultrahuman 已有倒班模式。"
+     },
+     {
+      "evidence_id": "EVD-UR-TPO-SHIFT",
+      "version": 1,
+      "grade": "E2",
+      "reason": "轮班者的抱怨存在，但用户研究没有找到任何护士。"
+     }
+    ],
+    "scope": "中国大陆",
+    "limitations": "细分在用户研究之前划定；“没有品牌专门做”不等于有需求。用户研究之后：理由之一已被推翻，首选是否保留交由机会阶段重新比较。",
+    "falsifier": "用户研究找不到轮班者的特殊抱怨，或显示护士上班不能戴戒指。",
+    "status": "inconclusive"
+   }
+  ]
+ }
+}

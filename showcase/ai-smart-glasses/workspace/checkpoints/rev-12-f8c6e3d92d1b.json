@@ -1,0 +1,103 @@
+{
+  "project_id": "MDP-SHOWCASE-AIGLASSES",
+  "revision": 12,
+  "snapshot_hash": "f8c6e3d92d1bcd0a9b1f761a5af2210ef233c9e16260a4c8127f111ab441e0ef",
+  "state": {
+    "schema_version": "1.0",
+    "project_id": "MDP-SHOWCASE-AIGLASSES",
+    "workflow": "full-research",
+    "revision": 12,
+    "merged_tasks": {
+      "S01-SCOPE": "b61d384e27de98a97246f0f3c0f7597907db03fa69c5de40c224171c27feb68b",
+      "S01-RESULT": "1c927014fe7a87a60ddf6f9993fd7e208d2e05bf8d05ce3de19471f3f459f618",
+      "S02-INDUSTRY": "d9b89768e10cf72b18fcd6ab1463904a2cb26cc972d545ed8858b26e6e3de409",
+      "S02-RESULT": "19e630dccd0721a092bdad026b49bb2cbb4c52c3beb7f76199d82c2dddf18b64",
+      "S03-SEGMENT": "2514067d4cfc54672dd3d517c031819066abed0b4246d9a04346b2877e1a8d9c",
+      "S03-RESULT": "86661ea78a6860c3a062c354799db8dcc6d5160693c787232ee26c5a983683b1"
+    },
+    "feedback": [],
+    "nodes": {
+      "stage-01": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T06:40:28.994760+00:00",
+        "input_refs": {},
+        "output_hash": "a3c38e9f61ba7761450302ca96093f890bee7489581c62a2c083b186f9f494ab",
+        "config_hash": "f6dabadd48c8da21b992c945fae448ceb2edd498e15c6d4307f26ef11d9005f6"
+      },
+      "stage-02": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T06:49:22.719467+00:00",
+        "input_refs": {
+          "stage-01": "a3c38e9f61ba7761450302ca96093f890bee7489581c62a2c083b186f9f494ab"
+        },
+        "output_hash": "6af9220a129e5bc7e9cd997ec110ab2ceb52461c32a28642b388072ea6ef228b",
+        "config_hash": "f6dabadd48c8da21b992c945fae448ceb2edd498e15c6d4307f26ef11d9005f6"
+      },
+      "stage-03": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T06:52:30.462837+00:00",
+        "input_refs": {
+          "stage-02": "6af9220a129e5bc7e9cd997ec110ab2ceb52461c32a28642b388072ea6ef228b"
+        },
+        "output_hash": "e50f579c7bb38633ada2ad30369b7e7f58e84a7ed44bedd6f72d41cc3a9e48a1",
+        "config_hash": "f6dabadd48c8da21b992c945fae448ceb2edd498e15c6d4307f26ef11d9005f6"
+      },
+      "stage-04": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-05": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-06": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-07": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-08": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-01": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-09": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-02": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      }
+    }
+  },
+  "created_at": "2026-12-04T06:52:31.329325+00:00",
+  "note": "Manifest only; research originals must be backed up separately."
+}

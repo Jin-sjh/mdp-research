@@ -112,7 +112,7 @@ def md_text(text):
 
 
 def md(path):
-    if not os.path.exists(path):
+    if not os.path.isfile(path):
         return None
     with open(path, encoding="utf-8") as f:
         return md_text(f.read())

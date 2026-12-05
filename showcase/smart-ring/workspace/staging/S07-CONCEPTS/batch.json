@@ -1,0 +1,558 @@
+{
+ "task_id": "S07-CONCEPTS",
+ "expected_revision": 32,
+ "tables": {
+  "concepts": [
+   {
+    "id": "CON-APP-ONLY",
+    "version": 1,
+    "name": "概念一：先不做硬件",
+    "opportunity_refs": [
+     {
+      "id": "OPP-CYCLE-TEMP",
+      "version": 1
+     }
+    ],
+    "requirement_refs": [
+     {
+      "id": "REQ-CYCLE-TEMP",
+      "version": 1
+     },
+     {
+      "id": "REQ-DATA-CONTINUITY",
+      "version": 1
+     },
+     {
+      "id": "REQ-BATTERY-LONGEVITY",
+      "version": 1
+     }
+    ],
+    "icp": "中国大陆 25 至 40 岁、记录周期或正在备孕的女性，已在用手机周期应用、手环或手表；首选澄序睡眠应用里的女性付费会员",
+    "jtbd": "每天早上不用操作就知道自己处在周期哪个阶段、昨晚睡得怎样，换设备时记录不中断",
+    "value_proposition": "不换设备就能用体温和睡眠数据看周期",
+    "form": "澄序应用接入用户已有设备的体温和睡眠数据，不做硬件",
+    "core_features": [
+     "接入已有设备的体温与睡眠数据",
+     "体温辅助的周期预测",
+     "倒班模式"
+    ],
+    "excluded_features": [
+     "任何新硬件",
+     "会员换新"
+    ],
+    "alternatives": [
+     "手机周期应用手动记录",
+     "手环或手表",
+     "Oura 等海外戒指（国内不销售）",
+     "不收订阅费的低价戒指"
+    ],
+    "differentiation": "只能测周期分析有没有人用，测不到换新；国内设备能否导出体温未核实",
+    "hypothesis_refs": [
+     {
+      "id": "HYP-D-CN-PAIN",
+      "version": 1
+     },
+     {
+      "id": "HYP-D-CYCLE-MEMBERS",
+      "version": 1
+     },
+     {
+      "id": "HYP-F-CYCLE-ALGO",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-AS-QRING",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO-CYCLE",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CON-ODM-MEMBER",
+    "version": 1,
+    "name": "概念二：公版戒指加会员换新",
+    "opportunity_refs": [
+     {
+      "id": "OPP-CYCLE-TEMP",
+      "version": 1
+     },
+     {
+      "id": "OPP-DURABLE-MEMBER",
+      "version": 1
+     }
+    ],
+    "requirement_refs": [
+     {
+      "id": "REQ-CYCLE-TEMP",
+      "version": 1
+     },
+     {
+      "id": "REQ-DATA-CONTINUITY",
+      "version": 1
+     },
+     {
+      "id": "REQ-BATTERY-LONGEVITY",
+      "version": 1
+     }
+    ],
+    "icp": "中国大陆 25 至 40 岁、记录周期或正在备孕的女性，已在用手机周期应用、手环或手表；首选澄序睡眠应用里的女性付费会员",
+    "jtbd": "每天早上不用操作就知道自己处在周期哪个阶段、昨晚睡得怎样，换设备时记录不中断",
+    "value_proposition": "一枚真正用体温看周期和睡眠的戒指；会员期内电池衰减就换新，数据不断档",
+    "form": "代工厂现成的戒指方案；澄序做算法、应用和会员",
+    "core_features": [
+     "体温、心率、心率变异和睡眠分期连续记录",
+     "体温辅助的周期预测，支持不规律周期与怀孕标记",
+     "倒班模式",
+     "会员期内电池衰减或非人为损坏以旧换新",
+     "换新与更新时数据完整迁移，新戒指激活后旧戒指才停用",
+     "数据可导出",
+     "试戴尺码套装"
+    ],
+    "excluded_features": [
+     "避孕、辅助生育、疾病诊断等需要医疗器械注册的宣称",
+     "血压、呼吸暂停、血氧异常提示",
+     "力量训练和运动模式",
+     "美国市场",
+     "买断不收会员费的版本"
+    ],
+    "alternatives": [
+     "手机周期应用手动记录",
+     "手环或手表",
+     "Oura 等海外戒指（国内不销售）",
+     "不收订阅费的低价戒指"
+    ],
+    "differentiation": "差异在“国内可买可修 + 澄序已有的会员关系”，属于位置优势，不是技术壁垒；会员换新容易被模仿",
+    "hypothesis_refs": [
+     {
+      "id": "HYP-D-CN-PAIN",
+      "version": 1
+     },
+     {
+      "id": "HYP-V-REPLACE-COST",
+      "version": 1
+     },
+     {
+      "id": "HYP-D-CYCLE-MEMBERS",
+      "version": 1
+     },
+     {
+      "id": "HYP-F-ODM",
+      "version": 1
+     },
+     {
+      "id": "HYP-F-CYCLE-ALGO",
+      "version": 1
+     },
+     {
+      "id": "HYP-F-NONMEDICAL",
+      "version": 1
+     },
+     {
+      "id": "HYP-U-SIZING",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-AS-QRING",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO-CYCLE",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CON-RENTAL",
+    "version": 1,
+    "name": "概念三：戒指只租不卖",
+    "opportunity_refs": [
+     {
+      "id": "OPP-DURABLE-MEMBER",
+      "version": 1
+     }
+    ],
+    "requirement_refs": [
+     {
+      "id": "REQ-CYCLE-TEMP",
+      "version": 1
+     },
+     {
+      "id": "REQ-DATA-CONTINUITY",
+      "version": 1
+     },
+     {
+      "id": "REQ-BATTERY-LONGEVITY",
+      "version": 1
+     }
+    ],
+    "icp": "中国大陆 25 至 40 岁、记录周期或正在备孕的女性，已在用手机周期应用、手环或手表；首选澄序睡眠应用里的女性付费会员",
+    "jtbd": "每天早上不用操作就知道自己处在周期哪个阶段、昨晚睡得怎样，换设备时记录不中断",
+    "value_proposition": "入门门槛最低，只付会员费",
+    "form": "戒指归澄序所有，退订时归还",
+    "core_features": [
+     "会员即含戒指",
+     "退订回收与翻新"
+    ],
+    "excluded_features": [
+     "避孕、辅助生育、疾病诊断等需要医疗器械注册的宣称",
+     "血压、呼吸暂停、血氧异常提示",
+     "力量训练和运动模式",
+     "美国市场",
+     "买断不收会员费的版本"
+    ],
+    "alternatives": [
+     "手机周期应用手动记录",
+     "手环或手表",
+     "Oura 等海外戒指（国内不销售）",
+     "不收订阅费的低价戒指"
+    ],
+    "differentiation": "前期占用大量现金，回收和翻新体系要从零建，可能超出 1200 万元约束",
+    "hypothesis_refs": [
+     {
+      "id": "HYP-D-CN-PAIN",
+      "version": 1
+     },
+     {
+      "id": "HYP-V-REPLACE-COST",
+      "version": 1
+     },
+     {
+      "id": "HYP-F-ODM",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-AS-QRING",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO-CYCLE",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "hypotheses": [
+   {
+    "id": "HYP-D-CN-PAIN",
+    "version": 1,
+    "statement": "国内戒指用户的主要痛点与英文渠道相同：电池衰减、换新和数据断档",
+    "category": "desirability",
+    "importance": 5,
+    "uncertainty": 5,
+    "concept_refs": [
+     {
+      "id": "CON-APP-ONLY",
+      "version": 1
+     },
+     {
+      "id": "CON-ODM-MEMBER",
+      "version": 1
+     },
+     {
+      "id": "CON-RENTAL",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-AS-OURA-CN",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO",
+      "version": 1
+     }
+    ],
+    "success_criteria": "京东、小红书、什么值得买上至少 200 条有效评价中，电池、换新、断档相关的抱怨排在前三类",
+    "failure_criteria": "排在前五类之外",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-V-REPLACE-COST",
+    "version": 1,
+    "statement": "会员期内的换新成本能被会员收入覆盖",
+    "category": "viability",
+    "importance": 5,
+    "uncertainty": 5,
+    "concept_refs": [
+     {
+      "id": "CON-ODM-MEMBER",
+      "version": 1
+     },
+     {
+      "id": "CON-RENTAL",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-TI-BOM",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFIXIT-RING5",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-SC",
+      "version": 1
+     }
+    ],
+    "success_criteria": "按两家代工报价和 12 至 18 个月衰减假设，会员期内预期换新成本不超过会员收入的 40%",
+    "failure_criteria": "超过 70%",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-D-CYCLE-MEMBERS",
+    "version": 1,
+    "statement": "澄序的女性付费会员愿意为体温周期功能买戒指",
+    "category": "desirability",
+    "importance": 5,
+    "uncertainty": 4,
+    "concept_refs": [
+     {
+      "id": "CON-APP-ONLY",
+      "version": 1
+     },
+     {
+      "id": "CON-ODM-MEMBER",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-AS-QRING",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO-CYCLE",
+      "version": 1
+     }
+    ],
+    "success_criteria": "访谈 10 位中至少 6 位能说出对现有周期工具的具体不满，且愿意试用",
+    "failure_criteria": "不超过 3 位",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-F-ODM",
+    "version": 1,
+    "statement": "公版戒指方案能在 12 个月、1200 万元内上市",
+    "category": "feasibility",
+    "importance": 4,
+    "uncertainty": 4,
+    "concept_refs": [
+     {
+      "id": "CON-ODM-MEMBER",
+      "version": 1
+     },
+     {
+      "id": "CON-RENTAL",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ],
+    "success_criteria": "两家代工厂排期不超过 9 个月，研发加模具报价不超过 900 万元",
+    "failure_criteria": "排期超过 12 个月或报价超过 1200 万元",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-F-CYCLE-ALGO",
+    "version": 1,
+    "statement": "体温辅助的周期预测对 30 天以上的不规律周期有效",
+    "category": "feasibility",
+    "importance": 4,
+    "uncertainty": 4,
+    "concept_refs": [
+     {
+      "id": "CON-APP-ONLY",
+      "version": 1
+     },
+     {
+      "id": "CON-ODM-MEMBER",
+      "version": 1
+     },
+     {
+      "id": "CON-RENTAL",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-AS-QRING",
+      "version": 1
+     }
+    ],
+    "success_criteria": "20 位周期 30 天以上的志愿者戴样机 3 个周期，预测下次经期误差的中位数不超过 3 天",
+    "failure_criteria": "超过 5 天",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-F-NONMEDICAL",
+    "version": 1,
+    "statement": "周期功能的表述可以不按医疗器械管理",
+    "category": "feasibility",
+    "importance": 4,
+    "uncertainty": 3,
+    "concept_refs": [
+     {
+      "id": "CON-APP-ONLY",
+      "version": 1
+     },
+     {
+      "id": "CON-ODM-MEMBER",
+      "version": 1
+     },
+     {
+      "id": "CON-RENTAL",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-FDA-WELLNESS",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ],
+    "success_criteria": "法务对照国内医疗器械分类规则审查宣传和应用文案后确认不需注册",
+    "failure_criteria": "法务认为需要注册",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-U-SIZING",
+    "version": 1,
+    "statement": "试戴套装能让大多数人一次选对尺码",
+    "category": "usability",
+    "importance": 3,
+    "uncertainty": 3,
+    "concept_refs": [
+     {
+      "id": "CON-ODM-MEMBER",
+      "version": 1
+     },
+     {
+      "id": "CON-RENTAL",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ],
+    "success_criteria": "小批量试戴中至少 85% 一次选对",
+    "failure_criteria": "低于 70%",
+    "experiment_refs": [],
+    "status": "pending"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S07-CONCEPT",
+    "version": 1,
+    "statement": "[推导] 建议以“公版戒指加会员换新”为目标概念，面向记录周期和备孕的女性；先读中文渠道、核算换新成本，两项都通过再找代工。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-TPO",
+      "version": 1,
+      "grade": "E2",
+      "reason": "电池衰减和更换纠纷是提及最多的痛点。"
+     },
+     {
+      "evidence_id": "EVD-UR-AS-QRING",
+      "version": 1,
+      "grade": "E2",
+      "reason": "低价戒指的周期按日历推算。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "澄序的强项和约束来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "澄序（假设）的进入决策",
+    "limitations": "目标人群的痛点来自英文渠道为主的评论；头部会员是否含换新未核对条款；没有原型和用户测试。",
+    "falsifier": "中文渠道显示国内痛点不同，或换新成本超过会员收入的 70%。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S07-NOMOAT",
+    "version": 1,
+    "statement": "[推导] 概念二的差异化是位置优势（国内可买可修、已有会员关系），不是技术壁垒；头部进入中国或国内品牌推出会员换新，差异就会缩小。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-AS-OURA-CN",
+      "version": 1,
+      "grade": "E2",
+      "reason": "头部不在中国大陆销售和售后。"
+     },
+     {
+      "evidence_id": "EVD-OURA-MEMBER",
+      "version": 1,
+      "grade": "E2",
+      "reason": "Oura 的女性用户基础。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆的女性周期细分",
+    "limitations": "国内品牌的周期和售后情况未知。",
+    "falsifier": "国内已有品牌提供会员换新和体温周期预测。",
+    "status": "supported"
+   }
+  ]
+ }
+}

@@ -1,0 +1,824 @@
+{
+ "task_id": "S02-INDUSTRY",
+ "expected_revision": 5,
+ "tables": {
+  "entities": [
+   {
+    "id": "CO-OURA",
+    "version": 1,
+    "type": "company",
+    "name": "Oura",
+    "attributes": {
+     "role": "品牌"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-OURA-S1-TC",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CO-ULTRAHUMAN",
+    "version": 1,
+    "type": "company",
+    "name": "Ultrahuman",
+    "attributes": {
+     "role": "品牌"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-UH-FY25",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CO-RINGCONN",
+    "version": 1,
+    "type": "company",
+    "name": "RingConn（玖治科技）",
+    "attributes": {
+     "role": "品牌"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-RC-800K",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CO-SAMSUNG",
+    "version": 1,
+    "type": "company",
+    "name": "三星电子（Galaxy Ring）",
+    "attributes": {
+     "role": "品牌"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-OURA-LICENSE",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CO-MOVANO",
+    "version": 1,
+    "type": "company",
+    "name": "Movano Health（Evie）",
+    "attributes": {
+     "role": "品牌，已退出"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-MOVANO-FY25",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-OURA-S1-TNW",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Oura IPO filing coverage",
+    "publisher": "The Next Web",
+    "url": "https://thenextweb.com/news/oura-ipo-filing-924m-loss-preferred-share-buyback",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2026 财年前九个月收入 12.145 亿美元（同比 +74%）：硬件 9.74 亿，会员费 2.405 亿；最近一季经营亏损 500 万美元；每枚戒指平均收入 311、326、332 美元",
+    "published_at": "2026-09-06",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "oura-s1"
+   },
+   {
+    "id": "EVD-OURA-S1-5K",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Oura IPO S-1 revenue",
+    "publisher": "the5krunner",
+    "url": "https://the5krunner.com/2026/09/04/oura-ipo-s1-revenue/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025 财年收入 9.079 亿美元，2024 财年 4.068 亿；毛利率 55%，会员费毛利率 89%；专利及申请超过 1140 项",
+    "published_at": "2026-09-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "oura-s1"
+   },
+   {
+    "id": "EVD-OURA-S1-MTD",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "5 takeaways from Oura's IPO filing",
+    "publisher": "MedTech Dive",
+    "url": "https://www.medtechdive.com/news/5-takeaways-from-ouras-ipo-filing/829858/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "付费会员 500 万；约 94% 激活转付费；12 个月留存约 85%；约 72% 会员为女性；无自有工厂；销售集中于少数零售商；现有功能均按一般健康产品处理",
+    "published_at": "2026-09-08",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "oura-s1"
+   },
+   {
+    "id": "EVD-OURA-S1-TC",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Oura files to go public",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/09/03/oura-files-to-go-public/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "过去十二个月售出 360 万枚戒指",
+    "published_at": "2026-09-03",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "oura-s1"
+   },
+   {
+    "id": "EVD-OURA-IPO-POSTPONE",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Oura shelves its IPO",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/09/29/oura-shelves-its-2-2b-ipo-citing-uncertainty-in-the-market/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "以市场不确定为由推迟上市",
+    "published_at": "2026-09-29",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-oura-ipo-postpone"
+   },
+   {
+    "id": "EVD-OURA-55M",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "Oura surpasses 5.5 million rings sold",
+    "publisher": "Business Wire",
+    "url": "https://www.businesswire.com/news/home/20250922351288/en/URA-Surpasses-5.5-Million-Rings-Sold-and-Doubles-Revenue-for-the-Second-Year-in-a-Row-Empowering-Millions-to-Live-Better-Longer",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "累计售出超过 550 万枚；2024 年收入超过 5 亿美元",
+    "published_at": "2025-09-22",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "oura-pr"
+   },
+   {
+    "id": "EVD-UH-FY25",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "Ultrahuman FY25 results",
+    "publisher": "Fitt Insider（新闻稿）",
+    "url": "https://insider.fitt.co/press-release/ultrahuman-posts-breakout-fy25-results-with-profits-powered-by-a-growing-subscription-engine/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "截至 2025 年 3 月的财年收入 6400 万美元，其中戒指 5840 万，订阅 320 万；净利润 820 万",
+    "published_at": "2025-09-23",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ultrahuman-statements"
+   },
+   {
+    "id": "EVD-UH-TC-MAR",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Ultrahuman ramps up U.S. push with Ring Pro",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/03/24/ultrahuman-ramps-up-u-s-push-with-ring-pro-as-oura-tightens-grip/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "负责人称美国进口限制造成最多 5000 万美元销售损失；改设计的新款通过海关认定；Oura 称该认定不是最终结论",
+    "published_at": "2026-03-24",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ultrahuman-statements"
+   },
+   {
+    "id": "EVD-UH-TC-SEP",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Qualcomm backs Ultrahuman in $70M round",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/09/03/qualcomm-backs-ultrahuman-in-70m-round-on-bet-to-turn-smart-rings-into-computers/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "年化收入约 1.4 亿美元，同比约 +45%；融资 7000 万美元",
+    "published_at": "2026-09-03",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ultrahuman-statements"
+   },
+   {
+    "id": "EVD-UH-SUIT2",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Oura sues rival Ultrahuman again",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/10/22/oura-sues-rival-ultrahuman-again-threatening-its-u-s-smart-ring-comeback/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Oura 以两天前授权的新专利和一项外观专利再次起诉，并把美国代工厂列为被告",
+    "published_at": "2026-10-22",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-uh-suit2"
+   },
+   {
+    "id": "EVD-RC-800K",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "RingConn Gen 3 发布会报道",
+    "publisher": "Saiga NAK",
+    "url": "https://saiganak.com/en/event/ringconn-gen-3-presentation/amp/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "公司称累计销量超过 80 万枚，同比约 +300%",
+    "published_at": "2026-06-16",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ringconn-statements"
+   },
+   {
+    "id": "EVD-RC-150K",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "RingConn at CES 2025",
+    "publisher": "PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/ringconn-takes-center-stage-at-ces-2025-with-innovative-wearables-gen-2-and-gen-2-air-302347780.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "公司称 2024 年底有超过 15 万用户",
+    "published_at": "2025-01-07",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "ringconn-statements"
+   },
+   {
+    "id": "EVD-MOVANO-FY25",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Movano Q4 2025 summary",
+    "publisher": "Quartr",
+    "url": "https://quartr.com/events/movano-inc-move-q4-2025_FenPPdWk",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025 年收入 40 万美元，上年 100 万；其后通过反向并购退出",
+    "published_at": "2026-03-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "movano"
+   },
+   {
+    "id": "EVD-ITC-1398",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "Inv. No. 337-TA-1398 notice of final determination",
+    "publisher": "USITC",
+    "url": "https://www.usitc.gov/system/files/secretary/fed_reg_notices/337/337_1398_notice08212025sgl.pdf",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "认定 Ultrahuman 与 RingConn 违反 337 条款，发布有限排除令和停止令",
+    "published_at": "2025-08-21",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "itc-1398"
+   },
+   {
+    "id": "EVD-OURA-LICENSE",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "ITC action and patent licensing",
+    "publisher": "Oura",
+    "url": "https://ouraring.com/blog/itc-action-patent-infringement",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Circular、RingConn、Omate 为付费被许可方；Noise 以同意令退出美国",
+    "published_at": "2026-01-08",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "oura-blog"
+   },
+   {
+    "id": "EVD-FDA-WELLNESS",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "New FDA guidance",
+    "publisher": "Oura",
+    "url": "https://ouraring.com/blog/new-fda-guidance/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2026-01-06 的一般健康产品政策：血压等估计值在限于健康宣称、不提疾病和诊断阈值时可不按医疗器械管理",
+    "published_at": "2026-01-06",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "oura-blog"
+   },
+   {
+    "id": "EVD-HAPPY-BP",
+    "version": 1,
+    "source_type": "news",
+    "title": "Happy Health cuffless BP clearance",
+    "publisher": "MedCity News",
+    "url": "https://medcitynews.com/2026/10/happy-healths-cuffless-bp-device-wins-fda-clearance/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "戒指形态的无袖带血压测量取得美国医疗器械许可",
+    "published_at": "2026-10-13",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-happy-bp"
+   },
+   {
+    "id": "EVD-IFIXIT-RING5",
+    "version": 1,
+    "source_type": "teardown",
+    "title": "Oura Ring 5 teardown",
+    "publisher": "Notebookcheck（转述 iFixit）",
+    "url": "https://www.notebookcheck.net/Oura-Ring-5-teardown-reveals-ARM-chip-384-KB-RAM-and-impossible-repairs.1326712.0.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Ambiq Apollo 3 Blue 主控，10.2 毫安时电池，钛壳树脂灌封，无法维修",
+    "published_at": "2026-06-22",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-ifixit-ring5"
+   },
+   {
+    "id": "EVD-TI-BOM",
+    "version": 1,
+    "source_type": "teardown",
+    "title": "Oura Ring 4 cost summary",
+    "publisher": "TechInsights（公开摘要）",
+    "url": "https://www.techinsights.com/ja/node/59803",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "拆机成本估算：物料成本低于 349 美元售价的 39%",
+    "published_at": "2025-01-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "techinsights"
+   },
+   {
+    "id": "EVD-ZEPP-CUT",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Amazfit slashes Helio Ring price",
+    "publisher": "Notebookcheck",
+    "url": "https://www.notebookcheck.net/Amazfit-slashes-Helio-Ring-s-price-by-up-to-43-in-Europe-and-the-US-makes-premium-services-free-for-existing-owners.895261.0.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "降价最多 43%，高级服务对已有用户免费",
+    "published_at": "2024-10-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-zepp-cut"
+   },
+   {
+    "id": "EVD-WHOOP-G",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "WHOOP raises $575 million",
+    "publisher": "Business Wire",
+    "url": "https://www.businesswire.com/news/home/20260331399622/en/WHOOP-Raises-$575-Million-at-$10.1-Billion-Valuation-to-Advance-Global-Health-Platform",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "会员超过 250 万；2025 年订单额增长 103%",
+    "published_at": "2026-03-31",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-whoop-g"
+   },
+   {
+    "id": "EVD-OURA-RING5",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Oura unveils its Ring 5",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/05/28/oura-unveils-its-ring-5-with-a-thinner-lighter-design-starting-at-399/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "399 美元起；会员费每月 5.99 美元或每年 69.99 美元；血压趋势和夜间呼吸为健康功能",
+    "published_at": "2026-05-28",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-oura-ring5"
+   }
+  ],
+  "facts": [
+   {
+    "id": "FACT-OURA-UNITS-TTM",
+    "version": 1,
+    "entity_id": "CO-OURA",
+    "field_id": "base.units_sold",
+    "value": 3600000,
+    "unit": "枚",
+    "currency": null,
+    "region": "全球",
+    "period": "2025-07/2026-06",
+    "product_version": "招股书口径，经新闻转述",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OURA-S1-TC",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-OURA-REV-FY25",
+    "version": 1,
+    "entity_id": "CO-OURA",
+    "field_id": "base.revenue",
+    "value": 907900000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "2024-10/2025-09",
+    "product_version": "2025 财年",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OURA-S1-5K",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-OURA-REV-9M26",
+    "version": 1,
+    "entity_id": "CO-OURA",
+    "field_id": "base.revenue",
+    "value": 1214500000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "2025-10/2026-06",
+    "product_version": "2026 财年前九个月，含会员费 2.405 亿",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OURA-S1-TNW",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-UH-REV-FY25",
+    "version": 1,
+    "entity_id": "CO-ULTRAHUMAN",
+    "field_id": "base.revenue",
+    "value": 64000000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "2024-04/2025-03",
+    "product_version": "其中戒指 5840 万",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-UH-FY25",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-UH-RUNRATE",
+    "version": 1,
+    "entity_id": "CO-ULTRAHUMAN",
+    "field_id": "base.revenue",
+    "value": 140000000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "2026-09 年化",
+    "product_version": "负责人陈述的年化值；另一次陈述约 1.5 亿",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-UH-TC-SEP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "公司负责人口头陈述的年化收入，不是经审计的年度收入。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-RC-UNITS-CUM",
+    "version": 1,
+    "entity_id": "CO-RINGCONN",
+    "field_id": "base.units_sold",
+    "value": 800000,
+    "unit": "枚",
+    "currency": null,
+    "region": "全球",
+    "period": "累计至 2026-06",
+    "product_version": "公司宣称“超过”；另一处表述为用户数",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-RC-800K",
+      "version": 1
+     },
+     {
+      "id": "EVD-RC-150K",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "公司发布会宣称，未经审计；单位在销量和用户数之间不一致。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-MOVANO-REV25",
+    "version": 1,
+    "entity_id": "CO-MOVANO",
+    "field_id": "base.revenue",
+    "value": 400000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "2025",
+    "product_version": "财报摘要转述，未核对原始文件",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MOVANO-FY25",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-SAMSUNG-UNITS",
+    "version": 1,
+    "entity_id": "CO-SAMSUNG",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": "全球",
+    "period": "2024-07/2026-12",
+    "product_version": "Galaxy Ring",
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-IND-UNITS",
+    "version": 1,
+    "entity_id": "IND-SMARTRING",
+    "field_id": "base.units_sold",
+    "value": 5750000,
+    "unit": "枚",
+    "currency": null,
+    "region": "全球",
+    "period": "约 2025-07/2026-06",
+    "product_version": "消费级健康智能戒指，本研究口径",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-OURA-S1-TC",
+      "version": 1
+     },
+     {
+      "id": "EVD-UH-TC-SEP",
+      "version": 1
+     },
+     {
+      "id": "EVD-RC-800K",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "自下而上：Oura 360 万枚（披露）；Ultrahuman 按年化收入 1.4 亿美元和每枚约 300 美元的假设折算约 40 万至 50 万枚；RingConn 按宣称数字折算约 40 万枚；三星及其余品牌未披露，假设合计 50 万至 200 万枚。区间 500 万至 650 万枚，取中值。各公司的十二个月不是同一时段。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-IND-VALUE",
+    "version": 1,
+    "entity_id": "IND-SMARTRING",
+    "field_id": "base.market_size",
+    "value": 1560000000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "约 2025-07/2026-06",
+    "product_version": "仅 Oura 与 Ultrahuman 两家收入之和，是下限",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-OURA-S1-TNW",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-S1-5K",
+      "version": 1
+     },
+     {
+      "id": "EVD-UH-TC-SEP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "Oura 过去十二个月收入约 14.2 亿美元（前九个月 12.145 亿加上财年第四季度 2.103 亿）加 Ultrahuman 年化 1.4 亿。不含三星、RingConn 及其余品牌，是有披露支持的下限，不是市场总额。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-IND-CN",
+    "version": 1,
+    "entity_id": "IND-SMARTRING",
+    "field_id": "base.market_size",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2025",
+    "product_version": "没有公司披露可以相加",
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S02-SIZE",
+    "version": 1,
+    "statement": "[推导] 全球一年约 500 万到 650 万枚，其中有披露支持的约 445 万枚，Oura 约占这部分的八成。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-IND-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-UNITS-TTM",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-OURA-S1-TC",
+      "version": 1,
+      "grade": "E4",
+      "reason": "招股书口径的销量，经新闻转述，未核对原文。"
+     },
+     {
+      "evidence_id": "EVD-UH-TC-SEP",
+      "version": 1,
+      "grade": "E2",
+      "reason": "负责人口头陈述的年化收入。"
+     },
+     {
+      "evidence_id": "EVD-RC-800K",
+      "version": 1,
+      "grade": "E2",
+      "reason": "公司宣传口径，未经审计。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球，约 2025-07 至 2026-06",
+    "limitations": "三星与其余品牌没有披露，区间里这部分是没有依据的假设；各公司时段不一致。",
+    "falsifier": "三星或其他品牌披露年销量超过 200 万枚。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-PATENT",
+    "version": 1,
+    "statement": "[推导] 专利是新品牌在美国销售的持续性门槛：已知的出路只有付专利费、反复改设计、退出美国三种，费率保密。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-ITC-1398",
+      "version": 1,
+      "grade": "E5",
+      "reason": "监管机构的终裁公告。"
+     },
+     {
+      "evidence_id": "EVD-OURA-LICENSE",
+      "version": 1,
+      "grade": "E2",
+      "reason": "Oura 自己列出的被许可方。"
+     },
+     {
+      "evidence_id": "EVD-UH-SUIT2",
+      "version": 1,
+      "grade": "E3",
+      "reason": "改设计后再次被诉，新闻报道法院文件。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国",
+    "limitations": "不是法律意见；与三星的纠纷尚无结果；上诉未决。",
+    "falsifier": "联邦巡回上诉法院推翻核心专利，或 Oura 公开一个小品牌负担得起的费率。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-SUBSCRIPTION",
+    "version": 1,
+    "statement": "[推导] 价值链里利润最厚的是订阅，但目前只有 Oura 收得上来：会员费占收入 20%、毛利率 89%，其余品牌多数不收订阅费。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-OURA-S1-TNW",
+      "version": 1,
+      "grade": "E4",
+      "reason": "招股书口径，经新闻转述。"
+     },
+     {
+      "evidence_id": "EVD-UH-FY25",
+      "version": 1,
+      "grade": "E3",
+      "reason": "Ultrahuman 订阅只占收入约 5%。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球",
+    "limitations": "其余品牌的订阅收入多数没有披露。",
+    "falsifier": "另一家品牌披露订阅收入占比超过 15%。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-STAGE",
+    "version": 1,
+    "statement": "[推导] 品类处在成长期，但头部已出现利润压力，小品牌有退出先例。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-OURA-S1-TNW",
+      "version": 1,
+      "grade": "E4",
+      "reason": "增长 74%，同时最近一季经营亏损，单枚收入连降。"
+     },
+     {
+      "evidence_id": "EVD-MOVANO-FY25",
+      "version": 1,
+      "grade": "E3",
+      "reason": "Movano 收入萎缩后退出。"
+     },
+     {
+      "evidence_id": "EVD-OURA-IPO-POSTPONE",
+      "version": 1,
+      "grade": "E4",
+      "reason": "上市推迟。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球，2023 至 2026",
+    "limitations": "只有少数公司有披露；一个季度的亏损不足以判断趋势。",
+    "falsifier": "Oura 后续季度恢复盈利且单枚收入回升。",
+    "status": "supported"
+   }
+  ]
+ }
+}

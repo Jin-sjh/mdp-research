@@ -1,0 +1,851 @@
+{
+ "task_id": "S02-INDUSTRY",
+ "expected_revision": 5,
+ "tables": {
+  "entities": [
+   {
+    "id": "CO-ELMETA",
+    "version": 1,
+    "type": "company",
+    "name": "Meta 与依视路陆逊梯卡（Ray-Ban Meta / Oakley Meta）",
+    "attributes": {
+     "role": "品牌与渠道"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-EL-7M",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CO-ROKID",
+    "version": 1,
+    "type": "company",
+    "name": "Rokid（灵伴科技）",
+    "attributes": {
+     "role": "品牌"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID-300K",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-EL-7M",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Meta & EssilorLuxottica Sold 7 Million Smart Glasses in 2025",
+    "publisher": "UploadVR",
+    "url": "https://uploadvr.com/meta-essilorluxottica-sold-7-million-smart-glasses-in-2025/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025 年售出超过 700 万副 Ray-Ban 与 Oakley 智能眼镜，是 2024 年的三倍多；2023-10 至 2025-02 累计 200 万副",
+    "published_at": "2026-02-11",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "essilorluxottica-fy2025"
+   },
+   {
+    "id": "EVD-EL-7M-NZ",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Optical giant records double-digit growth",
+    "publisher": "NZ Optics",
+    "url": "https://nzoptics.co.nz/live-articles/optical-giant-records-double-digit-growth/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "表述为 700 万副 Ray-Ban Meta；集团 2025 年收入 285 亿欧元",
+    "published_at": "2026-03-27",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "essilorluxottica-fy2025"
+   },
+   {
+    "id": "EVD-EL-Q2",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "AI Smart Glasses and Myopia Management Portfolio Drive Q2 and First Half Revenue Growth for EssilorLuxottica",
+    "publisher": "Vision Monday",
+    "url": "https://www.visionmonday.com/latest-news/article/ai-smart-glasses-and-myopia-management-portfolio-drive-q2-and-first-half-revenue-growth-for-essilorluxottica-1/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "二季度穿戴业务销售接近翻倍；下半年在意大利开始生产穿戴产品",
+    "published_at": "2026-07-28",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "essilorluxottica-2026"
+   },
+   {
+    "id": "EVD-EL-Q3",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "EssilorLuxottica Third Quarter Revenue Rises With Strong Growth in Myopia Management and Wearables",
+    "publisher": "Vision Monday",
+    "url": "https://www.visionmonday.com/eyecare/article/essilorluxottica-third-quarter-revenue-rises-with-strong-growth-in-myopia-management-and-wearables/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "三季度穿戴收入增长 20%；前九个月穿戴收入 12.61 亿欧元，含 AI 眼镜与 Nuance Audio",
+    "published_at": "2026-10-21",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "essilorluxottica-2026"
+   },
+   {
+    "id": "EVD-META-Q2",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "Meta Q2 2026 Prepared Remarks",
+    "publisher": "Meta",
+    "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2026/q2/META-Q2-2026-Prepared-Remarks.pdf",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Reality Labs 收入 4.31 亿美元，增长来自 AI 眼镜，被 Quest 下滑部分抵消",
+    "published_at": "2026-07-29",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "meta-ir"
+   },
+   {
+    "id": "EVD-META-Q3",
+    "version": 1,
+    "source_type": "company_filing",
+    "title": "Meta Reports Third Quarter 2026 Results",
+    "publisher": "Meta",
+    "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Reality Labs 收入 4.43 亿美元，经营亏损 41.29 亿美元；2026 年亏损预期 180 亿至 190 亿美元",
+    "published_at": "2026-10-21",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "meta-ir"
+   },
+   {
+    "id": "EVD-ROKID-CEO",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "Rokid 负责人访谈",
+    "publisher": "上海证券报",
+    "url": "https://paper.cnstock.com/html/2026-03/19/content_2190025.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2026 年目标 50 万至 100 万台；企业与个人客户约 3 比 1；眼镜 40 到 50 克，电池限制一切",
+    "published_at": "2026-03-19",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "rokid-statements"
+   },
+   {
+    "id": "EVD-ROKID-300K",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "Rokid 负责人谈 2025 年销量与 2026 年目标",
+    "publisher": "钛媒体",
+    "url": "https://www.tmtpost.com/8051717.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025 年全球销量超过 30 万台；2026 年目标 100 万台",
+    "published_at": "2026-07-03",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "rokid-statements"
+   },
+   {
+    "id": "EVD-EVEN-TC",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Smart glasses maker Even Realities hits $1B valuation with $150M funding",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/07/06/smart-glasses-maker-even-realities-hits-1b-valuation-with-150m-funding-led-by-meituan-tencent/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "融资 1.5 亿美元，估值 10 亿美元；售出超过 1 万副；负责人称已盈利",
+    "published_at": "2026-07-06",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-even-tc"
+   },
+   {
+    "id": "EVD-RAYNEO-D11",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "雷鸟创新双 11 战报",
+    "publisher": "快科技",
+    "url": "https://news.mydrivers.com/1/1165/1165547.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "三平台销售额超 1 亿元；累计出货超 100 万台；覆盖 40 多个国家",
+    "published_at": "2026-11-13",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "rayneo-statements"
+   },
+   {
+    "id": "EVD-CN-SUBSIDY",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "商办流通函〔2025〕469号",
+    "publisher": "中国政府网",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202512/content_7053369.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "智能眼镜纳入购新补贴：单价不超过 6000 元，按 15% 补贴，每件不超过 500 元",
+    "published_at": "2025-12-31",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-cn-subsidy"
+   },
+   {
+    "id": "EVD-CN-PIPL",
+    "version": 1,
+    "source_type": "law",
+    "title": "中华人民共和国个人信息保护法",
+    "publisher": "国家网信办",
+    "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+    "local_path": null,
+    "locator": "第 26、28、29 条",
+    "excerpt": "生物识别属敏感个人信息，需单独同意；公共场所图像采集限于公共安全目的",
+    "published_at": "2021-08-20",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "cn-pipl"
+   },
+   {
+    "id": "EVD-CN-NORULE",
+    "version": 1,
+    "source_type": "news",
+    "title": "穿戴设备偷拍治理报道",
+    "publisher": "科技日报（新华网转载）",
+    "url": "https://www.news.cn/20260626/32a8525fe6a04dff8b376a71bdcea3ef/c.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "目前没有针对穿戴设备拍摄指示灯的统一强制规定（专家观点）",
+    "published_at": "2026-06-26",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-cn-norule"
+   },
+   {
+    "id": "EVD-US-TARIFF",
+    "version": 1,
+    "source_type": "law_firm_note",
+    "title": "IEEPA Tariffs Terminated; Replacement Section 122 Tariffs Take Effect",
+    "publisher": "Covington",
+    "url": "https://www.cov.com/en/news-and-insights/insights/2026/02/ieepa-tariffs-terminated-replacement-section-122-tariffs-take-effect",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "最高法院 2026-02-20 裁定 IEEPA 不授权关税；10% 的 122 条款关税自 2026-02-24 至 2026-07-24",
+    "published_at": "2026-02-27",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-us-tariff"
+   },
+   {
+    "id": "EVD-EL-PRICE",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "EssilorLuxottica adjusts strategy amid US tariffs",
+    "publisher": "Investing.com",
+    "url": "https://ng.investing.com/news/stock-market-news/essilorluxottica-adjusts-strategy-amid-us-tariffs-boosts-meta-smartglass-outlook-93CH-2029198",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "因关税把美国售价上调中个位数",
+    "published_at": "2025-07-28",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "essilorluxottica-2025"
+   },
+   {
+    "id": "EVD-US-STATES",
+    "version": 1,
+    "source_type": "news",
+    "title": "Privacy Concerns About Smart Glasses Catch Legislators' Eyes",
+    "publisher": "LexisNexis State Net",
+    "url": "https://www.lexisnexis.com/community/insights/legal/capitol-journal/b/state-net/posts/privacy-concerns-about-smart-glasses-catch-legislators-eyes",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2026 年至少 10 个州审议智能眼镜法案；犹他州学校相关法案已通过",
+    "published_at": "2026-04-22",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-us-states"
+   },
+   {
+    "id": "EVD-US-CAVETO",
+    "version": 1,
+    "source_type": "news",
+    "title": "Newsom vetoes smart glasses privacy bill",
+    "publisher": "Fortune",
+    "url": "https://fortune.com/2026/10/27/gavin-newsom-smart-glasses-privacy-bill-veto/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "加州 SB 1130 于 2026 年 9 月被否决；路易斯安那州通过拍摄告知法",
+    "published_at": "2026-10-27",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-us-caveto"
+   },
+   {
+    "id": "EVD-NY-COURTS",
+    "version": 1,
+    "source_type": "news",
+    "title": "New York courthouse ban on recording eyewear",
+    "publisher": "The Next Web",
+    "url": "https://thenextweb.com/news/smart-glasses-privacy-new-york-courthouse-ban-meta-recording-light",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "纽约州 1240 家法院自 2026-07-20 起禁止可拍摄眼镜；Meta 让指示灯被遮挡时相机停用",
+    "published_at": "2026-07-08",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-ny-courts"
+   },
+   {
+    "id": "EVD-UK-COURTS",
+    "version": 1,
+    "source_type": "news",
+    "title": "England and Wales ban Meta glasses from courtrooms",
+    "publisher": "Engadget",
+    "url": "https://engadget.com/2234606/england-and-wales-ban-meta-glasses-from-courtrooms",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "英格兰和威尔士法院建筑内禁止使用 Meta 眼镜",
+    "published_at": "2026-08-11",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-uk-courts"
+   },
+   {
+    "id": "EVD-GOERTEK-H1",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "歌尔股份 2026 年半年报",
+    "publisher": "界面新闻",
+    "url": "https://m.jiemian.com/article/14960903.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "上半年收入 400.5 亿元；智能硬件 198.9 亿元，毛利率 13.61%；AI 眼镜未单列",
+    "published_at": "2026-08-20",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-goertek-h1"
+   },
+   {
+    "id": "EVD-BES-H1",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "恒玄科技 2026 年半年报要点",
+    "publisher": "格隆汇",
+    "url": "https://m.gelonghui.com/news/5319475",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "上半年收入 13.51 亿元，同比降 30.29%，净利润 1.71 亿元；新增雷鸟、Rokid 客户",
+    "published_at": "2026-09-29",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-bes-h1"
+   },
+   {
+    "id": "EVD-DOCTOR-IR",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "博士眼镜投资者关系记录",
+    "publisher": "同花顺",
+    "url": "https://news.10jqka.com.cn/20260901/c679466225.shtml",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "合作方含阿里、雷鸟、Xreal、小米；2 家智能眼镜门店、160 多个专柜；配镜收入规模和占比极小",
+    "published_at": "2026-09-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-doctor-ir"
+   },
+   {
+    "id": "EVD-HUMANE",
+    "version": 1,
+    "source_type": "news",
+    "title": "Humane's AI Pin is dead",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "资产以 1.16 亿美元售予惠普；2025-02-28 停止服务",
+    "published_at": "2025-02-18",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-humane"
+   },
+   {
+    "id": "EVD-ENVISION",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Envision glasses shut down",
+    "publisher": "The National",
+    "url": "https://www.thenationalnews.com/future/technology/2026/10/06/envision-glasses-shut-down/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "若找不到合作方，年底停止开发，原因是来自苹果和 Meta 的竞争",
+    "published_at": "2026-10-05",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-envision"
+   },
+   {
+    "id": "EVD-APPLE-RPT",
+    "version": 1,
+    "source_type": "news",
+    "title": "Apple smart glasses hinge on Siri",
+    "publisher": "MacRumors（转述 Bloomberg）",
+    "url": "https://www.macrumors.com/2026/11/15/apple-smart-glasses-hinge-on-siri",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "据报道 2027 年 6 月发布、年底出货，无显示，仅支持 iPhone；非官方信息",
+    "published_at": "2026-11-15",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-apple-rpt"
+   },
+   {
+    "id": "EVD-AXR-PRE",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Google and Samsung's smart glasses are here",
+    "publisher": "Android Central",
+    "url": "https://www.androidcentral.com/wearables/google-and-samsungs-smart-glasses-are-here-and-theyre-cheaper-than-metas",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2026-11-12 开始预订，12-10 开售；Warby Parker 版 395 美元起",
+    "published_at": "2026-11-12",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-axr-pre"
+   },
+   {
+    "id": "EVD-CONNECT26",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Everything announced at Meta Connect 2026",
+    "publisher": "Engadget",
+    "url": "https://engadget.com/2267230/everything-announced-at-meta-connect-2026",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Meta 自有品牌 249 美元起；Ray-Ban Meta 第三代 449 美元起；无摄像头音频款 349 美元起；显示款 799 美元",
+    "published_at": "2026-09-23",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-connect26"
+   }
+  ],
+  "facts": [
+   {
+    "id": "FACT-EL-UNITS25",
+    "version": 1,
+    "entity_id": "CO-ELMETA",
+    "field_id": "base.units_sold",
+    "value": 7000000,
+    "unit": "副",
+    "currency": null,
+    "region": "全球",
+    "period": "2025",
+    "product_version": "Ray-Ban 与 Oakley 智能眼镜合计（另一报道写作仅 Ray-Ban Meta）；披露为“超过”",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EL-7M",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-7M-NZ",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-ROKID-UNITS25",
+    "version": 1,
+    "entity_id": "CO-ROKID",
+    "field_id": "base.units_sold",
+    "value": 300000,
+    "unit": "台",
+    "currency": null,
+    "region": "全球",
+    "period": "2025",
+    "product_version": "Rokid 全部产品，企业与个人客户约 3 比 1；公司宣称为“超过”",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID-300K",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-EL-WEAR-9M26",
+    "version": 1,
+    "entity_id": "CO-ELMETA",
+    "field_id": "base.revenue",
+    "value": 1261000000,
+    "unit": "currency",
+    "currency": "EUR",
+    "region": "全球",
+    "period": "2026-01/2026-09",
+    "product_version": "依视路陆逊梯卡穿戴业务，含 Nuance Audio",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EL-Q3",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-IND-UNITS25",
+    "version": 1,
+    "entity_id": "IND-AIGLASSES",
+    "field_id": "base.units_sold",
+    "value": 8000000,
+    "unit": "副",
+    "currency": null,
+    "region": "全球",
+    "period": "2025",
+    "product_version": "消费级 AI 智能眼镜，本研究口径",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-EL-7M",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID-300K",
+      "version": 1
+     },
+     {
+      "id": "EVD-EVEN-TC",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "自下而上：公司披露下限约 730 万副（700 万 + 30 万 + 零头）；未披露品牌假设合计 20 万至 120 万副，得区间 750 万至 850 万副，取中值。上限没有证据支持。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-IND-VALUE25",
+    "version": 1,
+    "entity_id": "IND-AIGLASSES",
+    "field_id": "base.market_size",
+    "value": 2450000000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "2025",
+    "product_version": "仅 Meta 系零售额，不是全市场",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-EL-7M",
+      "version": 1
+     },
+     {
+      "id": "EVD-CONNECT26",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "700 万副乘以每副 300 至 400 美元的假设零售价，得 21 亿至 28 亿美元，取中值。价格假设来自美国标价，未计实际成交价和各国差异。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-IND-CN-SIZE",
+    "version": 1,
+    "entity_id": "IND-AIGLASSES",
+    "field_id": "base.market_size",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2025",
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-IND-GROWTH-Q3",
+    "version": 1,
+    "entity_id": "IND-AIGLASSES",
+    "field_id": "base.growth_rate",
+    "value": 20,
+    "unit": "%",
+    "currency": null,
+    "region": "全球",
+    "period": "2026-Q3",
+    "product_version": "代理指标：依视路陆逊梯卡穿戴业务收入同比，不是全市场销量增速",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EL-Q3",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S02-CONCENTRATION",
+    "version": 1,
+    "statement": "[推导] 有公司披露支持的 2025 年销量中，Meta 系约占 95%；这个品类的规模目前主要由一家平台公司加一个眼镜集团撑起来。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-EL-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-UNITS25",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-EL-7M",
+      "version": 1,
+      "grade": "E2",
+      "reason": "新闻报道的公司披露，一手文件未能打开。"
+     },
+     {
+      "evidence_id": "EVD-ROKID-300K",
+      "version": 1,
+      "grade": "E2",
+      "reason": "公司负责人陈述，未经审计。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-RAYNEO-D11",
+      "version": 1,
+      "grade": "E2",
+      "reason": "雷鸟自述累计出货超 100 万台，但含范围外的观影眼镜。"
+     }
+    ],
+    "scope": "全球，2025 年",
+    "limitations": "未披露销量的品牌没有计入分母；700 万的口径在两篇报道中不一致。",
+    "falsifier": "小米、阿里或华为披露年销量达到百万级。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-SIZE",
+    "version": 1,
+    "statement": "[推导] 2025 年全球范围内产品销量约 750 万至 850 万副，下限 730 万有披露支持，上限是假设；中国大陆规模未知。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-IND-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-VALUE25",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-CN-SIZE",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-EL-7M",
+      "version": 1,
+      "grade": "E2",
+      "reason": "新闻报道的公司披露。"
+     },
+     {
+      "evidence_id": "EVD-ROKID-300K",
+      "version": 1,
+      "grade": "E2",
+      "reason": "公司宣称。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球，2025 年，销量",
+    "limitations": "没有任何公司或监管机构披露全市场规模；未使用研究机构估算。",
+    "falsifier": "出现有方法说明的统计显示 2025 年销量显著低于 700 万或高于 900 万。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-STAGE",
+    "version": 1,
+    "statement": "[推导] 行业处在成长期早段，2026 年三季度头部收入增速从接近翻倍降到 20%，是第一次减速信号，尚不足以判断拐点。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-IND-GROWTH-Q3",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-EL-Q2",
+      "version": 1,
+      "grade": "E2",
+      "reason": "新闻报道的公司业绩。"
+     },
+     {
+      "evidence_id": "EVD-EL-Q3",
+      "version": 1,
+      "grade": "E2",
+      "reason": "新闻报道的公司业绩。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-META-Q2",
+      "version": 1,
+      "grade": "E2",
+      "reason": "Meta 称二季度 AI 眼镜收入增长强劲。"
+     }
+    ],
+    "scope": "全球，2025 至 2026 年三季度",
+    "limitations": "只有一个季度的减速数据，且是收入不是销量，含 Nuance Audio。",
+    "falsifier": "依视路陆逊梯卡四季度穿戴收入恢复 50% 以上增长。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-NOPROFIT",
+    "version": 1,
+    "statement": "[推导] 公开证据里看不到谁在这个品类上稳定赚钱：最大的品牌方整个部门巨亏，代工环节毛利率十几个点，配镜渠道称收入极小。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-META-Q3",
+      "version": 1,
+      "grade": "E5",
+      "reason": "公司财报。但 Reality Labs 含 VR 业务，不能单独归因于眼镜。"
+     },
+     {
+      "evidence_id": "EVD-GOERTEK-H1",
+      "version": 1,
+      "grade": "E2",
+      "reason": "新闻报道的半年报，AI 眼镜未单列。"
+     },
+     {
+      "evidence_id": "EVD-DOCTOR-IR",
+      "version": 1,
+      "grade": "E2",
+      "reason": "公司投资者关系记录。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-EVEN-TC",
+      "version": 1,
+      "grade": "E2",
+      "reason": "Even Realities 负责人称公司已盈利，未经审计。"
+     }
+    ],
+    "scope": "全球与中国，2026 年",
+    "limitations": "没有任何公司披露单品利润；Even Realities 自称盈利。",
+    "falsifier": "任何品牌披露 AI 眼镜硬件毛利率为正且在 30% 以上。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-BARRIER",
+    "version": 1,
+    "statement": "[推导] 进入门槛不在器件而在品牌、镜架设计和配镜渠道；做出能用的拍摄型眼镜门槛低，做出人愿意天天戴的门槛高。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-CONNECT26",
+      "version": 1,
+      "grade": "E2",
+      "reason": "头部以价格阶梯和款式数量扩张。"
+     },
+     {
+      "evidence_id": "EVD-DOCTOR-IR",
+      "version": 1,
+      "grade": "E2",
+      "reason": "国内品牌普遍依赖同一家眼镜连锁合作配镜。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球",
+    "limitations": "渠道重要性来自对头部做法的归纳，没有对照实验。",
+    "falsifier": "出现没有线下配镜渠道、仅靠线上的品牌披露年销量超过 50 万副。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-REGRISK",
+    "version": 1,
+    "statement": "[来源] 拍摄功能正在被立法和场所规则限制：2026 年美国至少 10 个州审议相关法案，纽约州和英格兰威尔士的法院已禁用。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-US-STATES",
+      "version": 1,
+      "grade": "E2",
+      "reason": "法律信息服务商的报道。"
+     },
+     {
+      "evidence_id": "EVD-NY-COURTS",
+      "version": 1,
+      "grade": "E2",
+      "reason": "新闻报道。"
+     },
+     {
+      "evidence_id": "EVD-UK-COURTS",
+      "version": 1,
+      "grade": "E2",
+      "reason": "新闻报道。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-US-CAVETO",
+      "version": 1,
+      "grade": "E2",
+      "reason": "加州法案被否决。"
+     }
+    ],
+    "scope": "美国、英国，2026 年",
+    "limitations": "未打开法规原文；加州的强制指示灯法案被否决，说明走向并不单一。",
+    "falsifier": "主要市场明确立法保障在公共场所使用可拍摄眼镜。",
+    "status": "supported"
+   }
+  ]
+ }
+}

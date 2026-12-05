@@ -1,0 +1,5808 @@
+{
+ "task_id": "S04-PRODUCTS",
+ "expected_revision": 14,
+ "tables": {
+  "entities": [
+   {
+    "id": "PROD-RAY-BAN-META-GEN-3",
+    "version": 1,
+    "type": "product",
+    "name": "Ray-Ban Meta (Gen 3)",
+    "attributes": {
+     "extensions": [
+      "hardware",
+      "software",
+      "ai",
+      "wearable",
+      "subscription"
+     ]
+    },
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "version": 1,
+    "type": "product",
+    "name": "Oakley Meta (HSTN / Vanguard)",
+    "attributes": {
+     "extensions": [
+      "hardware",
+      "software",
+      "ai",
+      "wearable",
+      "subscription"
+     ]
+    },
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-META-RAY-BAN-DISPLAY",
+    "version": 1,
+    "type": "product",
+    "name": "Meta Ray-Ban Display",
+    "attributes": {
+     "extensions": [
+      "hardware",
+      "software",
+      "ai",
+      "wearable",
+      "subscription"
+     ]
+    },
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-EVEN-G2",
+    "version": 1,
+    "type": "product",
+    "name": "Even G2",
+    "attributes": {
+     "extensions": [
+      "hardware",
+      "software",
+      "ai",
+      "wearable",
+      "subscription"
+     ]
+    },
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-XIAOMI-AI-GLASSES",
+    "version": 1,
+    "type": "product",
+    "name": "小米 AI 眼镜",
+    "attributes": {
+     "extensions": [
+      "hardware",
+      "software",
+      "ai",
+      "wearable",
+      "subscription"
+     ]
+    },
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-ROKID-GLASSES-2",
+    "version": 1,
+    "type": "product",
+    "name": "Rokid Glasses 2",
+    "attributes": {
+     "extensions": [
+      "hardware",
+      "software",
+      "ai",
+      "wearable",
+      "subscription"
+     ]
+    },
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-QIANWEN-N1",
+    "version": 1,
+    "type": "product",
+    "name": "千问 AI 眼镜 N1",
+    "attributes": {
+     "extensions": [
+      "hardware",
+      "software",
+      "ai",
+      "wearable",
+      "subscription"
+     ]
+    },
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-RAYNEO-V4",
+    "version": 1,
+    "type": "product",
+    "name": "雷鸟 V4",
+    "attributes": {
+     "extensions": [
+      "hardware",
+      "software",
+      "ai",
+      "wearable",
+      "subscription"
+     ]
+    },
+    "evidence_refs": []
+   }
+  ],
+  "facts": [
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "ai.capabilities",
+    "value": "已实现：视觉问答、实时翻译（厂商宣称，评测确认可用）；智能体功能仍在测试且仅限美国；依赖云端",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-G3-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-VM-CONNECT",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.company",
+    "value": "Meta 与依视路陆逊梯卡合作（美国 / 法国与意大利）",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     },
+     {
+      "id": "EVD-VM-CONNECT",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.core_features",
+    "value": "1200 万像素、3K30 视频；开放式音频；Meta AI 视觉问答与实时翻译；可自定义按键；32GB",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     },
+     {
+      "id": "EVD-DT-G3",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.feedback",
+    "value": "[第三方实测] 优点：续航略增、款式多、新增按键；缺点：升级小而贵、非经典款加价 80 美元、不能自行调节贴合",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ENG-G3-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.form",
+    "value": "拍摄型：有摄像头，无显示，双开放式扬声器加六麦克风",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.interaction",
+    "value": "语音、镜腿触控、实体按键；配合手机应用",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.launch_date",
+    "value": "2026-09-23（第三代）；第二代仍在售",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 不掏手机就能拍、听、问；未见厂商之外的验证",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-PRICING-HARDWARE",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.pricing.hardware_price",
+    "value": 449,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-09",
+    "product_version": "第三代起售价；部分款式 529 美元；第二代现价 349 美元",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-G3-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-PRICING-SERVICE-",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.pricing.service_price",
+    "value": 19.99,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-09，每月",
+    "product_version": "可选的 Meta One Premium 月费；基本功能不需订阅",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-TC-SUB",
+      "version": 1
+     },
+     {
+      "id": "EVD-UVR-SUB",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.revenue_model",
+    "value": "硬件销售为主；可选订阅和一次性付费功能（听力增强 149 美元）；配镜另收费",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-TC-SUB",
+      "version": 1
+     },
+     {
+      "id": "EVD-CONNECT26",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.scenarios",
+    "value": "日常出行拍摄、听音乐与通话、向助手提问、实时翻译",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-G3-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.target_users",
+    "value": "[厂商宣称] 大众消费者；厂商自称全球最畅销的 AI 眼镜",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "base.value",
+    "value": "看起来像普通 Ray-Ban 的眼镜，加上拍摄、听音和语音助手",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ENG-G3-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-WEARABLE-BATTERY-LIFE",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "wearable.battery_life",
+    "value": 9,
+    "unit": "小时",
+    "currency": null,
+    "region": "美国",
+    "period": "2026-09",
+    "product_version": "厂商宣称最长值；独立评测连续音频约 6 小时",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-WEARABLE-DIMENSIONS",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "wearable.dimensions",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-WEARABLE-WEARING-COMF",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "wearable.wearing_comfort",
+    "value": "[第三方实测] 与普通 Ray-Ban 接近；不能自行调节贴合度",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第三代，2026-09 上市",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ENG-G3-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAY-BAN-META-GEN-3-WEARABLE-WEIGHT",
+    "version": 1,
+    "entity_id": "PROD-RAY-BAN-META-GEN-3",
+    "field_id": "wearable.weight",
+    "value": 51.5,
+    "unit": "克",
+    "currency": null,
+    "region": "美国",
+    "period": "2026-09",
+    "product_version": "第三代经典款，媒体报道为约数",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-DT-G3",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-AI-CAPABILITIE",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "ai.capabilities",
+    "value": "与 Ray-Ban Meta 相同的 Meta AI；评测称比早期更有用；依赖云端",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-HSTN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-ACTIVE-US",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.company",
+    "value": "Meta 与依视路陆逊梯卡合作，Oakley 品牌",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-AC-OAKLEY",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-CORE-FEAT",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.core_features",
+    "value": "1200 万像素超广角、3K30；五麦克风与开放式扬声器；32GB；Vanguard 支持 Garmin 与 Strava",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-AC-OAKLEY",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-CROWDFUND",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.feedback",
+    "value": "[第三方实测] HSTN：3K 视频和续航好，镜框厚、盒子大、比 Ray-Ban Meta 贵至少 100 美元。Vanguard：续航、音量、耐用好；延时摄影抖动、第三方对接少、不能配镜",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-HSTN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.form",
+    "value": "拍摄型运动款：HSTN 为日常运动镜框，Vanguard 为一体式运动护目镜",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-AC-OAKLEY",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-INTERACTI",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.interaction",
+    "value": "语音、镜腿触控、按键；Vanguard 可由运动手表触发拍摄",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-LAUNCH-DA",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.launch_date",
+    "value": "HSTN 2025 年 7 月；Vanguard 2025-10-21",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-AC-OAKLEY",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.pain",
+    "value": "[推导自评测] 运动中双手被占用时的拍摄与听音；不是厂商原话",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PAYING-US",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PRICING-H",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.pricing.hardware_price",
+    "value": 399,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2025-07 至 2025-10",
+    "product_version": "HSTN 起售价；Vanguard 499 美元；零售商曾见 299 美元，现行官方价未确认",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-HSTN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PRICING-S",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.pricing.service_price",
+    "value": 19.99,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-09，每月",
+    "product_version": "可选的 Meta One Premium 月费；基本功能不需订阅",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-TC-SUB",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-REGISTERE",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-REVENUE-M",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.revenue_model",
+    "value": "硬件销售为主；Vanguard 另售替换镜片（85 美元）；可选订阅",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-TC-SUB",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.scenarios",
+    "value": "骑行、跑步等运动中的第一视角拍摄和听音；Vanguard 可与 Garmin 联动自动拍摄并叠加 Strava 数据",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-TARGET-US",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.target_users",
+    "value": "运动与户外人群；厂商定位用语未在打开的页面中确认",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-HSTN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-UNITS-SOL",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "base.value",
+    "value": "在 Ray-Ban Meta 的功能上加运动镜框、更高防护（Vanguard IP67）和更大音量",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-AC-OAKLEY",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-WEARABLE-BATTE",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "wearable.battery_life",
+    "value": 8,
+    "unit": "小时",
+    "currency": null,
+    "region": "美国",
+    "period": "2025-07",
+    "product_version": "HSTN 厂商宣称；实测连续音乐略超 5 小时。Vanguard 宣称 9 小时，实测略超 6 小时",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-HSTN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-WEARABLE-DIMEN",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "wearable.dimensions",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-WEARABLE-WEARI",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "wearable.wearing_comfort",
+    "value": "[第三方实测] HSTN 镜框偏厚；Vanguard 运动中稳固但日常佩戴过于运动化",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "HSTN（2025-07）与 Vanguard（2025-10）",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-HSTN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OAKLEY-META-HSTN-VANGUARD-WEARABLE-WEIGH",
+    "version": 1,
+    "entity_id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+    "field_id": "wearable.weight",
+    "value": 53,
+    "unit": "克",
+    "currency": null,
+    "region": "美国",
+    "period": "2025-09",
+    "product_version": "HSTN；Vanguard 为 66 克",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-AC-OAKLEY",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "ai.capabilities",
+    "value": "已实现：实时字幕与翻译（2025-11 时为英法西意四种语言）、视觉问答；导航 2025-11 时覆盖 28 城",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-UVR-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.company",
+    "value": "Meta 与依视路陆逊梯卡合作",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ENG-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.core_features",
+    "value": "600×600 单目显示、20 度视场、峰值 5000 尼特；腕带手势与手写；26 个第三方应用",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-UVR-DISP",
+      "version": 1
+     },
+     {
+      "id": "EVD-AC-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.feedback",
+    "value": "[第三方实测] 优点：显示清晰明亮、腕带手势准、可取景变焦；缺点：厚重、续航受限、可做的事不够多",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-AC-DISP",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.form",
+    "value": "显示型：单目全彩显示加摄像头，配肌电腕带",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-UVR-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.interaction",
+    "value": "肌电腕带手势、语音、触控",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-UVR-DISP",
+      "version": 1
+     },
+     {
+      "id": "EVD-AC-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.launch_date",
+    "value": "2025 年秋季在美国上市（具体日期未在打开的页面确认）；2026-10 进入德、法、意",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-CONNECT26",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.pain",
+    "value": "[推导自评测] 不看手机就能读消息、看导航和字幕；不是厂商原话",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ENG-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PRICING-HARDWA",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.pricing.hardware_price",
+    "value": 799,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-09",
+    "product_version": "含腕带；配镜加 200 美元，度数限 -4 到 +4",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-CONNECT26",
+      "version": 1
+     },
+     {
+      "id": "EVD-UVR-RX",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PRICING-SERVIC",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.pricing.service_price",
+    "value": 19.99,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-09，每月",
+    "product_version": "可选的 Meta One Premium 月费",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-TC-SUB",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-REGISTERED-USE",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.revenue_model",
+    "value": "硬件销售；拆机作者推测亏本销售，没有数字，属于观点",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFIXIT-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.scenarios",
+    "value": "消息收发、步行导航、实时字幕与翻译、拍摄取景",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ENG-DISP",
+      "version": 1
+     },
+     {
+      "id": "EVD-UVR-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.target_users",
+    "value": "愿意为显示付高价的早期用户；厂商定位用语未在打开的页面确认",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-AC-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "base.value",
+    "value": "镜片内显示加手腕手势输入，减少掏手机",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-AC-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-WEARABLE-BATTERY-LI",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "wearable.battery_life",
+    "value": 6,
+    "unit": "小时",
+    "currency": null,
+    "region": "美国",
+    "period": "2025-11",
+    "product_version": "厂商宣称混合使用；评测称续航是限制",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-UVR-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-WEARABLE-DIMENSIONS",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "wearable.dimensions",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-WEARABLE-WEARING-CO",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "wearable.wearing_comfort",
+    "value": "[第三方实测] 镜框厚重；一年长测仍认为又厚又重",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "第一代，含 Neural Band 腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ENG-DISP",
+      "version": 1
+     },
+     {
+      "id": "EVD-AC-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-META-RAY-BAN-DISPLAY-WEARABLE-WEIGHT",
+    "version": 1,
+    "entity_id": "PROD-META-RAY-BAN-DISPLAY",
+    "field_id": "wearable.weight",
+    "value": 69,
+    "unit": "克",
+    "currency": null,
+    "region": "美国",
+    "period": "2025-10",
+    "product_version": "眼镜本体，不含腕带",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ENG-DISP",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "ai.capabilities",
+    "value": "已实现：转写摘要、翻译、提词；未实现：视觉问答（无摄像头）；评测称语音识别有误",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-PAGE",
+      "version": 1
+     },
+     {
+      "id": "EVD-MS-G2",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.company",
+    "value": "Even Realities；2026-07 报道融资 1.5 亿美元、估值 10 亿美元",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-TC",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.core_features",
+    "value": "640×350 双目显示、27.5 度视场；会话转写与摘要；35 种语言翻译；提词器；支持第三方应用",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-PAGE",
+      "version": 1
+     },
+     {
+      "id": "EVD-TC-EVEN",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.feedback",
+    "value": "[第三方实测] 优点：像普通眼镜且轻、无摄像头不引人注意、翻译与提词有用；缺点：配对和通知不稳、语音识别和导航有错、指环贵且难用",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MS-G2",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-G2",
+      "version": 1
+     },
+     {
+      "id": "EVD-TC-EVEN",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.form",
+    "value": "显示型：双目绿色单色显示，无摄像头、无扬声器，四麦克风",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-PAGE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.interaction",
+    "value": "镜腿触控、语音；可选 R1 指环",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-PAGE",
+      "version": 1
+     },
+     {
+      "id": "EVD-MS-G2",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.launch_date",
+    "value": "2025-11-12",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ENG-G2",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 带摄像头的眼镜让旁人不安；以“无摄像头”为设计出发点",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-PAGE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-PRICING-HARDWARE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.pricing.hardware_price",
+    "value": 599,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-07 至 2026-10",
+    "product_version": "G2 本体；R1 指环 249 美元另售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-TC-EVEN",
+      "version": 1
+     },
+     {
+      "id": "EVD-MS-G2",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-PRICING-SERVICE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.pricing.service_price",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.revenue_model",
+    "value": "直销硬件加配镜和配件；未见订阅",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-PAGE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.scenarios",
+    "value": "演讲提词、会议转写与要点、翻译、导航、通知",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-PAGE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.target_users",
+    "value": "[厂商宣称] 想要不显眼的效率工具、不想要摄像头的人",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-PAGE",
+      "version": 1
+     },
+     {
+      "id": "EVD-TC-EVEN",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.units_sold",
+    "value": 10000,
+    "unit": "副",
+    "currency": null,
+    "region": "全球",
+    "period": "截至 2026-07",
+    "product_version": "公司宣称累计售出超过 1 万副，指 G1 还是 G2 各报道不一",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-TC",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "base.value",
+    "value": "外观和重量接近普通眼镜的抬头提示",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ENG-G2",
+      "version": 1
+     },
+     {
+      "id": "EVD-MS-G2",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-WEARABLE-BATTERY-LIFE",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "wearable.battery_life",
+    "value": 48,
+    "unit": "小时",
+    "currency": null,
+    "region": "美国",
+    "period": "2026-12",
+    "product_version": "厂商宣称“最长 2 天”，折合 48 小时；未见独立实测",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-PAGE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-WEARABLE-DIMENSIONS",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "wearable.dimensions",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-WEARABLE-WEARING-COMFORT",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "wearable.wearing_comfort",
+    "value": "[第三方实测] 可作为日常眼镜长期佩戴",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "G2，2025-11 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MS-G2",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-EVEN-G2-WEARABLE-WEIGHT",
+    "version": 1,
+    "entity_id": "PROD-EVEN-G2",
+    "field_id": "wearable.weight",
+    "value": 36,
+    "unit": "克",
+    "currency": null,
+    "region": "美国",
+    "period": "2026-12",
+    "product_version": "官方页面与一篇评测为 36 克；另一篇报道写 35 克",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-EVEN-PAGE",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-G2",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "ai.capabilities",
+    "value": "已实现：视觉问答、传译、会议纪要（厂商宣称）；独立评测未系统验证准确度",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.company",
+    "value": "小米（中国）",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.core_features",
+    "value": "1200 万像素、2K30；超级小爱视觉问答；支付宝扫码支付；10 种语言传译；可选电致变色镜片",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.feedback",
+    "value": "[第三方实测] 优点：贴合且轻、续航好于 Ray-Ban Meta、生态联动；缺点：防抖弱于 Ray-Ban Meta、镜腿厚、充电盒不能充电",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-GEEKPARK",
+      "version": 1
+     },
+     {
+      "id": "EVD-MI-LEITECH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.form",
+    "value": "拍摄型：有摄像头，无显示，双扬声器加五麦克风",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.interaction",
+    "value": "语音、镜腿触控；部分功能需澎湃系统手机",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-LEITECH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.launch_date",
+    "value": "2025-06-26",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 随手拍、随口问、扫码支付；未见厂商之外的验证",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-PRICING-HARDWARE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.pricing.hardware_price",
+    "value": 1999,
+    "unit": "currency",
+    "currency": "CNY",
+    "region": "中国大陆",
+    "period": "2025-06 发布价",
+    "product_version": "标准版媒体报道价；电致变色版 2699 / 2999 元；现行价与补贴后价未查到",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-PRICING-SERVICE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.pricing.service_price",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.revenue_model",
+    "value": "硬件销售；配镜经合作门店",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.scenarios",
+    "value": "第一视角拍摄与直播、扫码支付、智能家居与车控、同声传译、会议纪要",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     },
+     {
+      "id": "EVD-MI-GEEKPARK",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.target_users",
+    "value": "小米手机与智能家居用户；厂商定位用语未逐字确认",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     },
+     {
+      "id": "EVD-MI-LEITECH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "base.value",
+    "value": "价格低于海外同类，并与小米手机、家居、汽车打通",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     },
+     {
+      "id": "EVD-MI-LEITECH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-WEARABLE-BATTERY-LIFE",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "wearable.battery_life",
+    "value": 8.6,
+    "unit": "小时",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2025-06",
+    "product_version": "厂商宣称典型使用；评测重度使用约 3 小时剩 40%",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-WEARABLE-DIMENSIONS",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "wearable.dimensions",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-WEARABLE-WEARING-COMFORT",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "wearable.wearing_comfort",
+    "value": "[第三方实测] 贴合、轻；镜腿偏厚",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第一代，2025-06 发布，仍为现款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-GEEKPARK",
+      "version": 1
+     },
+     {
+      "id": "EVD-MI-LEITECH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-XIAOMI-AI-GLASSES-WEARABLE-WEIGHT",
+    "version": 1,
+    "entity_id": "PROD-XIAOMI-AI-GLASSES",
+    "field_id": "wearable.weight",
+    "value": 40,
+    "unit": "克",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2025-06",
+    "product_version": "厂商规格",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "ai.capabilities",
+    "value": "厂商宣称：结合音频与第一视角视频的会议纪要、全天回忆；多项功能待后续升级，实测未验证",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-TMT",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID2-IFANR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.company",
+    "value": "Rokid（灵伴科技，中国）",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-TMT",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.core_features",
+    "value": "25 度视场单色显示、最高 1500 尼特；1200 万像素、4K30；89 种语言通话翻译；磁吸近视镜框",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-VR",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID2-TMT",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID2-PAGE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.feedback",
+    "value": "[第三方实测] 优点：佩戴更舒适、逆光拍摄改善、镜片更清晰；缺点：4K 仅竖拍、多项功能待升级、鼻梁光学仍厚",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-IFANR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.form",
+    "value": "显示型：单绿色显示加摄像头",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-VR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.interaction",
+    "value": "语音、触控；可选 Rokid 指环",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-TMT",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.launch_date",
+    "value": "2026-10-27",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-TMT",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 会议记录、跨语言通话、提词和导航不必看手机",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-TMT",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-PRICING-HARDWARE-PR",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.pricing.hardware_price",
+    "value": 3699,
+    "unit": "currency",
+    "currency": "CNY",
+    "region": "中国大陆",
+    "period": "2026-10 发布价",
+    "product_version": "黑色款发布价；补贴后 3199 元；充电仓 599 元另售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-TMT",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-PRICING-SERVICE-PRI",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.pricing.service_price",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.revenue_model",
+    "value": "硬件销售加配件；企业客户占多数",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID-CEO",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID2-IFANR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.scenarios",
+    "value": "会议纪要、通话翻译、提词、导航、支付、拍摄",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-TMT",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.target_users",
+    "value": "办公与出行场景的早期用户；公司称企业与个人客户约 3 比 1",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID-CEO",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "base.value",
+    "value": "在一副眼镜上同时提供显示和拍摄",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-VR",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID2-IFANR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-WEARABLE-BATTERY-LIFE",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "wearable.battery_life",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-WEARABLE-DIMENSIONS",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "wearable.dimensions",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-WEARABLE-WEARING-COMFORT",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "wearable.wearing_comfort",
+    "value": "[第三方实测] 鼻托更软、镜腿可开合更大，比上一代舒适",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "第二代，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ROKID2-IFANR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-ROKID-GLASSES-2-WEARABLE-WEIGHT",
+    "version": 1,
+    "entity_id": "PROD-ROKID-GLASSES-2",
+    "field_id": "wearable.weight",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "ai.capabilities",
+    "value": "厂商宣称个人智能体；评测认为跨服务任务处理尚未被证明",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-YICAI",
+      "version": 1
+     },
+     {
+      "id": "EVD-QW-HUXIU",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.company",
+    "value": "阿里巴巴（中国），原夸克 AI 眼镜，2026 年更名千问",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-N1",
+      "version": 1
+     },
+     {
+      "id": "EVD-QW-HUXIU",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.core_features",
+    "value": "5000 万像素、4K 视频；可换镜腿电池；Pro 支持虹膜验证支付和眼控；技能市场",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-ZDX",
+      "version": 1
+     },
+     {
+      "id": "EVD-QW-HUXIU",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.feedback",
+    "value": "[第三方实测] 优点：虹膜支付与眼控、前后配重均衡、可热换电池；缺点：实况照片时机不准、仍像手机的延伸、跨服务任务能力未被验证",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-ZDX",
+      "version": 1
+     },
+     {
+      "id": "EVD-QW-HUXIU",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.form",
+    "value": "拍摄型：有摄像头，无显示；Pro 加眼动追踪和健康传感",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-ZDX",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.interaction",
+    "value": "语音、触控；Pro 支持眼控",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-ZDX",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.launch_date",
+    "value": "2026-10-13",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-N1",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 让助手替人完成购物、支付、出行等事务",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-YICAI",
+      "version": 1
+     },
+     {
+      "id": "EVD-QW-HUXIU",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-PRICING-HARDWARE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.pricing.hardware_price",
+    "value": 2899,
+    "unit": "currency",
+    "currency": "CNY",
+    "region": "中国大陆",
+    "period": "2026-10 发布价",
+    "product_version": "N1 标准版标价；活动价 2218 元；N1 Pro 3399 元",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-N1",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-PRICING-SERVICE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.pricing.service_price",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.revenue_model",
+    "value": "硬件销售；服务侧的交易收入归阿里生态，未披露",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-HUXIU",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.scenarios",
+    "value": "会议纪要、翻译、出行提醒、看一眼支付、外卖与电商下单",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-HUXIU",
+      "version": 1
+     },
+     {
+      "id": "EVD-QW-ZDX",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.target_users",
+    "value": "[厂商宣称] 想要个人智能体的大众用户",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-YICAI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "base.value",
+    "value": "与支付宝、淘宝等阿里服务打通",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-HUXIU",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-WEARABLE-BATTERY-LIFE",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "wearable.battery_life",
+    "value": 9,
+    "unit": "小时",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2026-10",
+    "product_version": "N1 厂商宣称综合使用；N1 Pro 为 8 小时；未见实测",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-ZDX",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-WEARABLE-DIMENSIONS",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "wearable.dimensions",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-WEARABLE-WEARING-COMFORT",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "wearable.wearing_comfort",
+    "value": "[第三方实测] 前后配重接近 1 比 1",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "N1 / N1 Pro，2026-10 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-ZDX",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-QIANWEN-N1-WEARABLE-WEIGHT",
+    "version": 1,
+    "entity_id": "PROD-QIANWEN-N1",
+    "field_id": "wearable.weight",
+    "value": 40,
+    "unit": "克",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2026-10",
+    "product_version": "媒体报道约数；另有 45 克的说法仅见于搜索摘要，未采用",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-QW-HUXIU",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "ai.capabilities",
+    "value": "已实现：语音问答、声纹支付（约 12 秒）；评测称回答浅、偶有错误",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.company",
+    "value": "雷鸟创新（中国）",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-36KR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.core_features",
+    "value": "方形传感器、2.5K 视频（单段最长 3 分钟）；IP67；通义千问模型；支付宝声纹支付",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.feedback",
+    "value": "[第三方实测] 优点：轻且防水、唤醒快、画面稳；缺点：续航不及宣称、电量低于 10% 锁定相机、AI 回答浅且偶有错、音量偏小",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     },
+     {
+      "id": "EVD-RN-V4-HUXIU",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.form",
+    "value": "拍摄型：有摄像头，无显示",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.interaction",
+    "value": "语音、触控；实测唤醒 0.21 秒",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.launch_date",
+    "value": "2026-05-27",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-36KR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.pain",
+    "value": "[推导自评测] 轻、防水、快速抓拍；不是厂商原话",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-PRICING-HARDWARE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.pricing.hardware_price",
+    "value": 2199,
+    "unit": "currency",
+    "currency": "CNY",
+    "region": "中国大陆",
+    "period": "2026-05 发布价",
+    "product_version": "发布起售价；补贴后 1869.15 元；充电盒 199 元另售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-36KR",
+      "version": 1
+     },
+     {
+      "id": "EVD-RN-V4-HUXIU",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-PRICING-SERVICE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.pricing.service_price",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.revenue_model",
+    "value": "硬件销售加配件",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-HUXIU",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.scenarios",
+    "value": "日常抓拍、听音乐、语音问答、声纹支付",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.target_users",
+    "value": "看重轻和价格的大众用户；厂商定位用语未逐字确认",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "base.value",
+    "value": "38 克和 IP67 防护，价格低于多数同类",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     },
+     {
+      "id": "EVD-RN-V4-36KR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-WEARABLE-BATTERY-LIFE",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "wearable.battery_life",
+    "value": 11.5,
+    "unit": "小时",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2026-05",
+    "product_version": "厂商宣称听歌；实测混合使用 8 小时从 100% 到 20%",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-WEARABLE-DIMENSIONS",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "wearable.dimensions",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-WEARABLE-WEARING-COMFORT",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "wearable.wearing_comfort",
+    "value": "[第三方实测] 轻；未见长时间佩戴评价",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "V4，2026-05 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-RAYNEO-V4-WEARABLE-WEIGHT",
+    "version": 1,
+    "entity_id": "PROD-RAYNEO-V4",
+    "field_id": "wearable.weight",
+    "value": 38,
+    "unit": "克",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2026-05",
+    "product_version": "厂商规格",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-META-NEWS-G3",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "Introducing Ray-Ban Meta Audio Glasses, New Styles, Plus Muse",
+    "publisher": "Meta Newsroom",
+    "url": "https://about.fb.com/news/2026/09/introducing-ray-ban-meta-audio-glasses-new-styles-plus-muse/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "第三代 449 美元起；1200 万像素、3K 视频；续航最长 9 小时；视觉问答、实时翻译、可自定义按键",
+    "published_at": "2026-09-23",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "meta-newsroom"
+   },
+   {
+    "id": "EVD-ENG-G3-REV",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Ray-Ban Meta Gen 3 review",
+    "publisher": "Engadget",
+    "url": "https://engadget.com/2322827/ray-ban-meta-gen-3-review",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "评分 7.3；实测连续音频约 6 小时；升级幅度小而价格高；非经典款贵 80 美元；第二代现价 349 美元",
+    "published_at": "2026-11-20",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-eng-g3-rev"
+   },
+   {
+    "id": "EVD-DT-G3",
+    "version": 1,
+    "source_type": "news",
+    "title": "Ray-Ban Meta Gen 3 vs Gen 2",
+    "publisher": "Digital Trends",
+    "url": "https://www.digitaltrends.com/cool-tech/ray-ban-meta-gen-3-vs-gen-2-its-better-but-i-wouldnt-rush-to-upgrade/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "第三代约 51.5 克、32GB；第二代用骁龙 AR1 Gen 1，宣称 8 小时而实际 4 到 5 小时；第二代发售价 379 美元",
+    "published_at": "2026-09-25",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-dt-g3"
+   },
+   {
+    "id": "EVD-VM-CONNECT",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "EssilorLuxottica, Meta Expand Ray-Ban Smart Eyewear Portfolio",
+    "publisher": "Vision Monday",
+    "url": "https://www.visionmonday.com/business/article/essilorluxottica-meta-expand-ray-ban-smart-eyewear-portfolio-unveil-audio-only-ai-glasses-at-meta-connect-2/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "渠道含 Ray-Ban 门店与官网、Meta 官网、依视路陆逊梯卡零售与批发；配镜度数范围不受限",
+    "published_at": "2026-09-24",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "essilorluxottica-2026"
+   },
+   {
+    "id": "EVD-UVR-SUB",
+    "version": 1,
+    "source_type": "news",
+    "title": "Meta One Premium subscription now required for longer access to glasses features",
+    "publisher": "UploadVR",
+    "url": "https://uploadvr.com/meta-one-premium-subscription-now-required-for-longer-access-to-glasses-features",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "对话聚焦功能免费 3 小时，订阅后 15 小时",
+    "published_at": "2026-07-06",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-uvr-sub"
+   },
+   {
+    "id": "EVD-TC-SUB",
+    "version": 1,
+    "source_type": "news",
+    "title": "Meta expands subscription push with new AI-focused plans",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/09/15/meta-expands-subscription-push-with-new-ai-focused-plans/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Meta One Premium 每月 19.99 美元，Core 每月 7.99 美元",
+    "published_at": "2026-09-15",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-tc-sub"
+   },
+   {
+    "id": "EVD-META-BATT",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "How Meta built ultra-narrow batteries for AI glasses",
+    "publisher": "Meta Engineering",
+    "url": "https://engineering.fb.com/2026/06/23/production-engineering/how-meta-built-ultra-narrow-batteries-for-ai-glasses-meta-tech-podcast",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "电芯容量：第一代 160 毫安时，第二代 210，显示款 248；钢壳电芯最窄 7 毫米",
+    "published_at": "2026-06-23",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "meta-engineering"
+   },
+   {
+    "id": "EVD-AC-OAKLEY",
+    "version": 1,
+    "source_type": "news",
+    "title": "Oakley Meta Vanguard vs Oakley Meta HSTN",
+    "publisher": "Android Central",
+    "url": "https://www.androidcentral.com/wearables/oakley-meta-vanguard-vs-oakley-meta-hstn",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "HSTN 53 克、IPX4；Vanguard 66 克、IP67；均为 1200 万像素超广角、3K30；HSTN 2025 年 7 月上市，Vanguard 2025-10-21",
+    "published_at": "2025-09-30",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-ac-oakley"
+   },
+   {
+    "id": "EVD-IFIXIT-HSTN",
+    "version": 1,
+    "source_type": "teardown",
+    "title": "Oakley x Meta HSTN Smartglasses Teardown",
+    "publisher": "iFixit",
+    "url": "https://www.ifixit.com/News/112649/oakley-x-meta-hstn-smartglasses-teardown-cool-shades-tough-fix",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "高通 AR1 Gen 1、32GB 闪存、852 毫瓦时金属壳电池、焊死的扬声器；无可更换零件；未给成本",
+    "published_at": "2025-08-21",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-ifixit-hstn"
+   },
+   {
+    "id": "EVD-IFIXIT-DISP",
+    "version": 1,
+    "source_type": "teardown",
+    "title": "Meta Ray-Ban Display teardown",
+    "publisher": "iFixit",
+    "url": "https://www.ifixit.com/News/113543/theres-groundbreaking-waveguide-tech-inside-metas-800-ar-glasses-but-dont-count-on-fixing-them",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "LCoS 微显示加几何反射光波导；960 毫瓦时；2GB 加 32GB；拆机作者推测亏本销售，未给数字",
+    "published_at": "2025-10-08",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-ifixit-disp"
+   },
+   {
+    "id": "EVD-ENG-DISP",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Meta Ray-Ban Display review",
+    "publisher": "Engadget",
+    "url": "https://www.engadget.com/wearables/meta-ray-ban-display-review-chunky-frames-with-impressive-abilities-193127070.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "69 克；消息、步行导航、实时字幕与翻译、取景器；轻度使用约 7 小时；镜框厚重",
+    "published_at": "2025-10-17",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-eng-disp"
+   },
+   {
+    "id": "EVD-UVR-DISP",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Meta Ray-Ban Display review",
+    "publisher": "UploadVR",
+    "url": "https://uploadvr.com/meta-ray-ban-display-review",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "单目全彩 600×600、20 度视场、峰值 5000 尼特；宣称混合使用 6 小时；导航覆盖 28 城",
+    "published_at": "2025-11-10",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-uvr-disp"
+   },
+   {
+    "id": "EVD-AC-DISP",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Meta Ray-Ban Display one-year review",
+    "publisher": "Android Central",
+    "url": "https://www.androidcentral.com/wearables/meta-ray-ban-display-review",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "显示清晰、腕带手势准确；厚重、续航受限、可做的事不够多；26 个第三方应用",
+    "published_at": "2026-09-16",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-ac-disp"
+   },
+   {
+    "id": "EVD-UVR-RX",
+    "version": 1,
+    "source_type": "news",
+    "title": "Meta Ray-Ban Display prescription support",
+    "publisher": "UploadVR",
+    "url": "https://uploadvr.com/meta-ray-ban-display-glasses-prescription-support",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "配镜加 200 美元，度数 -4 到 +4，单光，购买时贴合，交付 5 到 8 周",
+    "published_at": "2025-10-03",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-uvr-rx"
+   },
+   {
+    "id": "EVD-EVEN-PAGE",
+    "version": 1,
+    "source_type": "official_page",
+    "title": "Even G2 product page",
+    "publisher": "Even Realities",
+    "url": "https://www.evenrealities.com/smart-glasses",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "36 克；绿色微型 LED 双目光波导，640×350，27.5 度；四麦克风、无扬声器、无摄像头；宣称续航 2 天；IP65；翻译 35 种语言",
+    "published_at": "2026-12-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "even-realities-site"
+   },
+   {
+    "id": "EVD-TC-EVEN",
+    "version": 1,
+    "source_type": "news",
+    "title": "Smart glasses without a camera",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/07/11/smart-glasses-without-a-camera-even-realities-bets-productivity-beats-recording-everyone/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "G2 599 美元，R1 指环 249 美元；35 克；支持第三方应用",
+    "published_at": "2026-07-11",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-tc-even"
+   },
+   {
+    "id": "EVD-ENG-G2",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Even Realities G2 first look",
+    "publisher": "Engadget",
+    "url": "https://www.engadget.com/mobile/even-realities-g2-first-look-this-years-best-looking-new-smart-glasses-still-need-work-151500132.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025-11-12 发布；外观接近普通眼镜；软件仍需打磨；写作 IP67",
+    "published_at": "2025-11-12",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-eng-g2"
+   },
+   {
+    "id": "EVD-MS-G2",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Even Realities G2s are my new daily smartglasses",
+    "publisher": "MobileSyrup",
+    "url": "https://mobilesyrup.com/2026/10/19/even-realities-g2s-are-my-new-daily-smartglasses-the-r1-ring-is-clutch/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "日常佩戴可行；配对与通知不稳定；语音识别和导航地址有错",
+    "published_at": "2026-10-19",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-ms-g2"
+   },
+   {
+    "id": "EVD-MI-DONEWS",
+    "version": 1,
+    "source_type": "news",
+    "title": "小米 AI 眼镜规格与价格",
+    "publisher": "DoNews",
+    "url": "https://www.donews.com/news/detail/4/6453015.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "1999 / 2699 / 2999 元；40 克；1200 万像素、2K30；AR1 加恒玄 2700；263 毫安时；宣称典型续航 8.6 小时；约 400 家门店可配镜",
+    "published_at": "2026-03-05",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "xiaomi-launch"
+   },
+   {
+    "id": "EVD-MI-GEEKPARK",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "小米 AI 眼镜体验",
+    "publisher": "极客公园（凤凰网转载）",
+    "url": "https://tech.ifeng.com/c/8kWaoxbHhtQ",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "IMX681 传感器；无线直播约 30 到 40 分钟；防抖弱于 Ray-Ban Meta；镜片合作方明月",
+    "published_at": "2025-06-27",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-mi-geekpark"
+   },
+   {
+    "id": "EVD-MI-LEITECH",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "小米 AI 眼镜评测",
+    "publisher": "雷科技（澎湃转载）",
+    "url": "https://m.thepaper.cn/newsDetail_forward_31057295",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "重度使用约 3 小时剩 40%；镜腿偏厚；充电盒不能给眼镜充电；电致变色版不能配镜",
+    "published_at": "2025-06-28",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-mi-leitech"
+   },
+   {
+    "id": "EVD-MI-TEARDOWN",
+    "version": 1,
+    "source_type": "teardown",
+    "title": "小米 AI 眼镜拆解（节选）",
+    "publisher": "AR圈（OFweek 转载）",
+    "url": "https://mp.ofweek.com/wearable/a656714301677",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "AR1 Gen1、恒玄 BES2700H、江波龙 ePOP 4GB+32GB、歌尔五麦克风阵列；钛合金铰链",
+    "published_at": "2026-03-23",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-mi-teardown"
+   },
+   {
+    "id": "EVD-MI-36KR",
+    "version": 1,
+    "source_type": "news",
+    "title": "小米 AI 眼镜销量与退货的媒体报道",
+    "publisher": "36氪（转载）",
+    "url": "https://www.36kr.com/p/3453538496239746",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "媒体称京东 5 天过万、15 天约 8 万；40% 退货率的说法无方法说明，未经核实",
+    "published_at": "2025-09-05",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-mi-36kr"
+   },
+   {
+    "id": "EVD-ROKID2-TMT",
+    "version": 1,
+    "source_type": "news",
+    "title": "Rokid Glasses 2 发布",
+    "publisher": "钛媒体",
+    "url": "https://www.tmtpost.com/8183616.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "3699 / 3849 元，补贴后 3199 / 3349 元；263 毫安时；会议纪要、89 种语言通话翻译、提词、导航、支付",
+    "published_at": "2026-10-27",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "rokid-launch"
+   },
+   {
+    "id": "EVD-ROKID2-IFANR",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Rokid Glasses 2 上手",
+    "publisher": "爱范儿",
+    "url": "https://www.ifanr.com/1686154",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "佩戴更舒适；逆光拍摄改善；4K 仅竖拍 30 帧；多项功能待后续升级；鼻梁处光学仍偏厚；左侧有拍摄状态灯",
+    "published_at": "2026-10-27",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-rokid2-ifanr"
+   },
+   {
+    "id": "EVD-ROKID2-VR",
+    "version": 1,
+    "source_type": "news",
+    "title": "Rokid Glasses 2 规格",
+    "publisher": "VR陀螺（搜狐转载）",
+    "url": "https://m.sohu.com/a/1093852339_549351",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "单绿色微型 LED 光波导，25 度视场，最高 1500 尼特；1200 万像素，4K30",
+    "published_at": "2026-10-28",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "rokid-launch"
+   },
+   {
+    "id": "EVD-ROKID2-PAGE",
+    "version": 1,
+    "source_type": "official_page",
+    "title": "Rokid Glasses 2 产品页",
+    "publisher": "Rokid",
+    "url": "https://www.rokid.com/products/glasses-2",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "IPX4；磁吸近视镜框；四麦克风加骨传导麦克风",
+    "published_at": "2026-12-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "rokid-site"
+   },
+   {
+    "id": "EVD-QW-N1",
+    "version": 1,
+    "source_type": "news",
+    "title": "千问 AI 眼镜 N1 / N1 Pro 发布",
+    "publisher": "IT之家（凤凰网转载）",
+    "url": "https://tech.ifeng.com/c/8xBsVWEHpBm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "N1 标准版 2899 元，活动价 2218 元；N1 Pro 3399 元",
+    "published_at": "2026-10-13",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "qianwen-launch"
+   },
+   {
+    "id": "EVD-QW-ZDX",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "千问 N1 Pro 体验",
+    "publisher": "智东西（凤凰网转载）",
+    "url": "https://tech.ifeng.com/c/8xC8SNR1tXp",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "5000 万像素、4K 视频；AR1 加 BES2800 加 HX6538；可换镜腿电池；虹膜支付与眼控；实况照片抓拍时机不准",
+    "published_at": "2026-10-13",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-qw-zdx"
+   },
+   {
+    "id": "EVD-QW-HUXIU",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "千问眼镜评论",
+    "publisher": "虎嗅（凤凰网转载）",
+    "url": "https://tech.ifeng.com/c/8xFVzqyTVOs",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "约 40 克；仍像手机的延伸；跨服务任务能力未被验证；2026 年 4 月经升级接入淘宝闪购与支付宝",
+    "published_at": "2026-10-15",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-qw-huxiu"
+   },
+   {
+    "id": "EVD-QW-YICAI",
+    "version": 1,
+    "source_type": "news",
+    "title": "千问眼镜定位",
+    "publisher": "第一财经",
+    "url": "https://www.yicai.com/news/103391908.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "负责人称目标是成为每个人的个人智能体",
+    "published_at": "2026-10-13",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "qianwen-launch"
+   },
+   {
+    "id": "EVD-QW-STORES",
+    "version": 1,
+    "source_type": "news",
+    "title": "夸克 AI 眼镜发布",
+    "publisher": "凤凰科技",
+    "url": "https://tech.ifeng.com/c/8ochfFpfxXI",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "82 个城市 604 家线下门店可验配",
+    "published_at": "2025-11-27",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "qianwen-launch"
+   },
+   {
+    "id": "EVD-RN-V4-36KR",
+    "version": 1,
+    "source_type": "news",
+    "title": "雷鸟 V4 发布",
+    "publisher": "36氪",
+    "url": "https://www.36kr.com/p/3828851140350592",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2026-05-27 发布；2199 元起，补贴后 1869.15 元",
+    "published_at": "2026-05-28",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "rayneo-launch"
+   },
+   {
+    "id": "EVD-RN-V4-VR",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "雷鸟 V4 评测",
+    "publisher": "VR陀螺（网易转载）",
+    "url": "https://c.m.163.com/news/a/KV2RSHQ80526LS4I.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "38 克、IP67；2.5K 视频单段最长 3 分钟；宣称听歌 11.5 小时；实测混合使用 8 小时从 100% 到 20%；唤醒 0.21 秒；AI 回答浅且偶有错误",
+    "published_at": "2026-06-10",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-rn-v4-vr"
+   },
+   {
+    "id": "EVD-RN-V4-HUXIU",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "雷鸟 V4 体验",
+    "publisher": "爱范儿（虎嗅转载）",
+    "url": "https://www.huxiu.com/article/4863808.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "充电盒另售 199 元；音量约为 AirPods 4 的七成",
+    "published_at": "2026-06-02",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-rn-v4-huxiu"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S04-SAMEPARTS",
+    "version": 1,
+    "statement": "[来源] 拍摄型眼镜的核心器件高度同质：拆机和厂商规格显示 Meta、小米、千问、雷鸟都用高通 AR1 系列，国内品牌多再加一颗恒玄芯片。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-IFIXIT-HSTN",
+      "version": 1,
+      "grade": "E4",
+      "reason": "实物拆机识别。"
+     },
+     {
+      "evidence_id": "EVD-MI-TEARDOWN",
+      "version": 1,
+      "grade": "E3",
+      "reason": "拆解报告的公开节选。"
+     },
+     {
+      "evidence_id": "EVD-QW-ZDX",
+      "version": 1,
+      "grade": "E2",
+      "reason": "媒体报道的规格。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国与中国大陆，2025 至 2026 年",
+    "limitations": "Ray-Ban Meta 第三代的芯片型号未公布；未找到第二、三代的实物拆机。",
+    "falsifier": "出现用自研或其他平台芯片且销量可观的拍摄型眼镜。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S04-BATTERYGAP",
+    "version": 1,
+    "statement": "[实测] 各家宣称续航与独立实测之间普遍有三到四成的差距：Ray-Ban Meta 第三代宣称 9 小时、实测连续音频约 6 小时；Oakley Meta HSTN 宣称 8 小时、实测略超 5 小时。",
+    "kind": "measured",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-ENG-G3-REV",
+      "version": 1,
+      "grade": "E3",
+      "reason": "独立评测，给出了测试方式（连续音频）。"
+     },
+     {
+      "evidence_id": "EVD-OAKLEY-HSTN-REV",
+      "version": 1,
+      "grade": "E3",
+      "reason": "独立评测。"
+     },
+     {
+      "evidence_id": "EVD-RN-V4-VR",
+      "version": 1,
+      "grade": "E3",
+      "reason": "独立评测，混合使用。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国与中国大陆，2025 至 2026 年",
+    "limitations": "各评测的使用方式不同，不能直接横向比较；Even G2 与千问 N1 没有独立实测。",
+    "falsifier": "多家独立评测在相同条件下测得续航达到或超过宣称值。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S04-SPORTGAP",
+    "version": 1,
+    "statement": "[推导] 运动款的拍摄仍有可改进之处：独立评测指出 Oakley Meta Vanguard 延时摄影抖动、第三方运动平台对接少且不能配镜；小米的防抖被评为弱于 Ray-Ban Meta。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-OAKLEY-VAN-REV",
+      "version": 1,
+      "grade": "E3",
+      "reason": "独立评测，单一来源。"
+     },
+     {
+      "evidence_id": "EVD-MI-GEEKPARK",
+      "version": 1,
+      "grade": "E3",
+      "reason": "独立评测。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-OAKLEY-VAN-REV",
+      "version": 1,
+      "grade": "E3",
+      "reason": "同一篇评测把重新设计的相机列为优点。"
+     }
+    ],
+    "scope": "美国与中国大陆",
+    "limitations": "只有个别评测，没有可重复的画质对比测试；评测也称 Vanguard 重新设计的相机是优点。",
+    "falsifier": "可重复的对比测试显示 Oakley Meta 的防抖与主流运动相机相当。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S04-PRICELADDER",
+    "version": 1,
+    "statement": "[来源] 价格带已被两头夹住：美国由 Meta 用 249 至 799 美元的阶梯覆盖；中国大陆拍摄型发布价在 1999 至 2899 元，上一代已降到 1199 元起，还有 15% 的补贴。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-CONNECT26",
+      "version": 1,
+      "grade": "E2",
+      "reason": "新闻报道的发布会信息。"
+     },
+     {
+      "evidence_id": "EVD-MI-DONEWS",
+      "version": 1,
+      "grade": "E2",
+      "reason": "媒体报道的发布价。"
+     },
+     {
+      "evidence_id": "EVD-RN-V4-36KR",
+      "version": 1,
+      "grade": "E2",
+      "reason": "媒体报道的发布价。"
+     },
+     {
+      "evidence_id": "EVD-CN-SUBSIDY",
+      "version": 1,
+      "grade": "E5",
+      "reason": "政策原文。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国与中国大陆，2026 年",
+    "limitations": "中国品牌的价格均为媒体报道的发布价，官方店铺页面无法读取，现行成交价未知。",
+    "falsifier": "主流拍摄型眼镜的成交价普遍回升。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S04-MONETIZE",
+    "version": 1,
+    "statement": "[推导] 硬件之外的收费还没有被证明：Meta 推出了订阅和一次性付费功能，其余七款未见订阅；没有任何一家披露付费用户数。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-TC-SUB",
+      "version": 1,
+      "grade": "E2",
+      "reason": "新闻报道。"
+     },
+     {
+      "evidence_id": "EVD-UVR-SUB",
+      "version": 1,
+      "grade": "E2",
+      "reason": "新闻报道。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国与中国大陆，2026 年",
+    "limitations": "未见订阅不等于没有；Meta 的订阅据另一篇报道已暂停测试，未核实。",
+    "falsifier": "任何品牌披露眼镜相关订阅的付费用户数或收入。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S04-CN-ECOSYSTEM",
+    "version": 1,
+    "statement": "[推导] 中国大陆的竞争重心在生态而不在拍摄：小米绑定手机与家居，千问绑定支付与电商，评测对它们拍摄能力的评价并不突出。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-MI-LEITECH",
+      "version": 1,
+      "grade": "E3",
+      "reason": "独立评测。"
+     },
+     {
+      "evidence_id": "EVD-QW-HUXIU",
+      "version": 1,
+      "grade": "E3",
+      "reason": "独立评论。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆，2025 至 2026 年",
+    "limitations": "样本是四款产品的媒体评测；华为未纳入。",
+    "falsifier": "中国大陆出现不依赖平台生态、以拍摄为主卖点且披露销量的品牌。",
+    "status": "supported"
+   }
+  ]
+ }
+}

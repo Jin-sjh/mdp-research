@@ -1,0 +1,580 @@
+{
+ "task_id": "S03-SEGMENT",
+ "expected_revision": 9,
+ "tables": {
+  "entities": [
+   {
+    "id": "SEG-GENERAL",
+    "version": 1,
+    "type": "segment",
+    "name": "所有开会的中小团队（通用）",
+    "attributes": {
+     "basis": "客群",
+     "parent": "IND-AIMEETINGNOTES",
+     "status": "排除"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-TXMEETING-AI",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-SALES",
+    "version": 1,
+    "type": "segment",
+    "name": "中小企业的销售和客户成功团队：客户拜访、电话和线上会",
+    "attributes": {
+     "basis": "客群",
+     "parent": "IND-AIMEETINGNOTES",
+     "status": "首选假设"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-GONG-300M",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-RESEARCH",
+    "version": 1,
+    "type": "segment",
+    "name": "咨询、调研和用户研究团队：访谈转写和整理",
+    "attributes": {
+     "basis": "客群",
+     "parent": "IND-AIMEETINGNOTES",
+     "status": "备选"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-ECON-CENSUS-4",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-HR",
+    "version": 1,
+    "type": "segment",
+    "name": "招聘和人力团队：面试纪要",
+    "attributes": {
+     "basis": "客群",
+     "parent": "IND-AIMEETINGNOTES",
+     "status": "备选"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-HR-2025",
+      "version": 1
+     },
+     {
+      "id": "EVD-MOKA-EVA",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-CROSSBORDER",
+    "version": 1,
+    "type": "segment",
+    "name": "出海和跨境团队：中英混说、跨时区",
+    "attributes": {
+     "basis": "客群",
+     "parent": "IND-AIMEETINGNOTES",
+     "status": "备选"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-CROSSBORDER",
+      "version": 1
+     },
+     {
+      "id": "EVD-ODI-2024",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-EDU",
+    "version": 1,
+    "type": "segment",
+    "name": "教育培训：课堂和内训",
+    "attributes": {
+     "basis": "客群",
+     "parent": "IND-AIMEETINGNOTES",
+     "status": "排除"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-ECON-CENSUS-2",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-GOV-PRIVATE",
+    "version": 1,
+    "type": "segment",
+    "name": "政企和大客户私有部署",
+    "attributes": {
+     "basis": "客群",
+     "parent": "IND-AIMEETINGNOTES",
+     "status": "排除"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-100M",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-NBS-2025",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "2025 年国民经济和社会发展统计公报",
+    "publisher": "国家统计局",
+    "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202602/t20260228_1962662.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "年末就业人员 72504 万人，城镇就业 47535 万人（初步数）",
+    "published_at": "2026-02-28",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "nbs"
+   },
+   {
+    "id": "EVD-CENSUS-OCC",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "中国人口普查年鉴-2020 表 2-2（长表抽样）",
+    "publisher": "国家统计局",
+    "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/B0202.jpg",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "长表抽样就业人口按职业大类：负责人 2.20%、专业技术人员 10.42%、办事人员 6.94%、社会生产服务和生活服务人员 33.87%（份额为本研究按表计算）",
+    "published_at": "2022-01-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "nbs-census"
+   },
+   {
+    "id": "EVD-ECON-CENSUS-2",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "第五次全国经济普查公报（第二号）",
+    "publisher": "国家统计局",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202412/t20241226_1957897.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2023 年末企业法人单位 2980.5 万个；教育法人单位 81.8 万个、从业 2677.0 万人",
+    "published_at": "2024-12-26",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "nbs-census"
+   },
+   {
+    "id": "EVD-ECON-CENSUS-4",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "第五次全国经济普查公报（第四号）",
+    "publisher": "国家统计局",
+    "url": "https://www.stats.gov.cn/sj/tjgb/jjpcgb/qgjpgb/202605/t20260508_1963637.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2023 年末商务服务业企业法人 406.2 万个、从业 3562.7 万人",
+    "published_at": "2026-05-08",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "nbs-census"
+   },
+   {
+    "id": "EVD-HR-2025",
+    "version": 1,
+    "source_type": "news",
+    "title": "人力资源服务业发展情况",
+    "publisher": "光明网转人民日报",
+    "url": "https://m.gmw.cn/2026-08/12/content_1304546881.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025 年末人力资源服务机构 8.1 万家、从业人员 111.5 万人（人社部负责人）",
+    "published_at": "2026-08-12",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "mohrss"
+   },
+   {
+    "id": "EVD-CROSSBORDER",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "商务部：跨境电商主体已超 12 万家",
+    "publisher": "中国政府网",
+    "url": "https://www.gov.cn/lianbo/bumen/202406/content_6955410.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "跨境电商主体超过 12 万家（初步统计，搜索摘要）",
+    "published_at": "2024-06-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "mofcom"
+   },
+   {
+    "id": "EVD-ODI-2024",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "2024 年度中国对外直接投资统计公报",
+    "publisher": "中国政府网",
+    "url": "https://www.gov.cn/lianbo/bumen/202509/content_7039614.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "境内投资者 3.4 万家设立境外企业 5.2 万家，境外企业员工 502.1 万人",
+    "published_at": "2025-09-08",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "mofcom"
+   },
+   {
+    "id": "EVD-CNNIC-57",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "第 57 次中国互联网络发展状况统计报告",
+    "publisher": "CNNIC",
+    "url": "https://www.cnnic.cn/NMediaFile/2026/0304/MAIN1772588317069TUXN3827X8.pdf",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "网民 11.25 亿；生成式人工智能用户 6.02 亿；报告提到钉钉 AI 听记，没有数字",
+    "published_at": "2026-03-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "cnnic"
+   },
+   {
+    "id": "EVD-FEISHU-SEAT",
+    "version": 1,
+    "source_type": "news",
+    "title": "飞书换帅、钉钉 50 元一人收费",
+    "publisher": "quasa（第三方媒体）",
+    "url": "https://quasa.io/zh/media/fei-shu-huan-shi-ding-ding-50cnyan-ren-shou-fei-dui-shang-9800cnyan-nian-qi",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "飞书商业标准版每人每月 50 元（年付）；官方价目页未能读取，未核实",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "feishu-seat"
+   },
+   {
+    "id": "EVD-TX-IFANR",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "腾讯会议这波 AI 功能，让我彻底戒掉了整理焦虑",
+    "publisher": "爱范儿",
+    "url": "https://www.ifanr.com/1660770",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "测试智能录制模板，包括客户拜访的 MEDDICC/BANT 模板；单人评测",
+    "published_at": "2026-04-02",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "tencent-meeting"
+   }
+  ],
+  "facts": [
+   {
+    "id": "FACT-SAM-SALES",
+    "version": 1,
+    "entity_id": "SEG-SALES",
+    "field_id": "base.market_size",
+    "value": 700000000,
+    "unit": "currency",
+    "currency": "CNY",
+    "region": "中国大陆",
+    "period": "每年，2026 年价格",
+    "product_version": "为协作软件付费的中小企业里的销售和客户席位",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-DT-USERS",
+      "version": 1
+     },
+     {
+      "id": "EVD-FEISHU-SEAT",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-PRICE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "为协作软件付费的企业 30 万至 60 万家（钉钉 2023 年底 12 万家付费企业，飞书和企业微信未披露，按 2.5 至 5 倍假设）乘有销售或客户团队的比例 30% 至 50%，乘每家 5 至 10 个席位，得约 45 万至 300 万席位；乘每席每月 30 至 50 元，约 1.6 亿至 18 亿元，取几何中值约 7 亿元。除钉钉的付费企业数外全部是假设。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-SOM-ZHANQIAO",
+    "version": 1,
+    "entity_id": "SEG-SALES",
+    "field_id": "base.revenue",
+    "value": 1500000,
+    "unit": "currency",
+    "currency": "CNY",
+    "region": "中国大陆",
+    "period": "单独收费后第一年",
+    "product_version": "栈桥从现有客户里可得的收入",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "栈桥 8000 个付费团队乘有销售团队的比例 30% 至 50%，乘首年转化 10% 至 20%，约 240 至 800 个团队；乘每团队 6 个席位、每席每月 40 元，约 70 万至 230 万元，取中值约 150 万元。全部是假设，不含新客户。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-HR-AGENCIES",
+    "version": 1,
+    "entity_id": "SEG-HR",
+    "field_id": "base.registered_users",
+    "value": 81000,
+    "unit": "家",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2025 年末",
+    "product_version": "人力资源服务机构数，不含企业内部的人力部门",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-HR-2025",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-BIZSERV",
+    "version": 1,
+    "entity_id": "SEG-RESEARCH",
+    "field_id": "base.registered_users",
+    "value": 4062000,
+    "unit": "家",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2023 年末",
+    "product_version": "商务服务业企业法人，远宽于咨询和调研",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-ECON-CENSUS-4",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-CROSSBORDER",
+    "version": 1,
+    "entity_id": "SEG-CROSSBORDER",
+    "field_id": "base.registered_users",
+    "value": 120000,
+    "unit": "家",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2024-06",
+    "product_version": "跨境电商主体，初步统计",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-CROSSBORDER",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-SAM-RESEARCH",
+    "version": 1,
+    "entity_id": "SEG-RESEARCH",
+    "field_id": "base.market_size",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2026",
+    "product_version": "咨询和调研的企业数、从业人数没有单列",
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S03-RECOMMEND",
+    "version": 1,
+    "statement": "[推导] 首选假设是中小企业的销售和客户成功团队：客户会议的记录直接关系到成交，纪要之后要写跟进、变任务，正好是栈桥的长处；海外 Gong 证明这一行愿意付钱。但腾讯会议已经有客户拜访模板，国内也有销售会话智能公司。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-GONG-300M",
+      "version": 1,
+      "grade": "E4",
+      "reason": "海外销售工具的规模。"
+     },
+     {
+      "evidence_id": "EVD-TX-IFANR",
+      "version": 1,
+      "grade": "E3",
+      "reason": "腾讯会议的客户拜访模板。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "栈桥的长处来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆中小企业",
+    "limitations": "细分在用户研究之前划定，是假设；销售人员总数没有官方数字。",
+    "falsifier": "用户研究显示销售团队的抱怨不在纪要，或平台的客户拜访模板已经够用。",
+    "status": "inconclusive"
+   },
+   {
+    "id": "CLM-S03-SAM",
+    "version": 1,
+    "statement": "[推导] 首选细分一年约 1.6 亿至 18 亿元，取中值约 7 亿元；上下限相差十倍以上，只能判断数量级。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-SAM-SALES",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-DT-USERS",
+      "version": 1,
+      "grade": "E3",
+      "reason": "唯一有披露的付费企业数。"
+     },
+     {
+      "evidence_id": "EVD-FEISHU-SEAT",
+      "version": 1,
+      "grade": "E2",
+      "reason": "席位价格，第三方，未核实。"
+     },
+     {
+      "evidence_id": "EVD-OTTER-PRICE",
+      "version": 1,
+      "grade": "E4",
+      "reason": "海外价格参照。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆，每年",
+    "limitations": "除钉钉付费企业数外全部是假设；飞书和企业微信的付费企业数未披露。",
+    "falsifier": "任一平台披露付费企业数，或找到销售人员的官方总数。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S03-SOM",
+    "version": 1,
+    "statement": "[推导] 只靠现有客户，栈桥第一年在首选细分里约可得 70 万至 230 万元，低于 500 万元的投入；要靠新客户才算得过来。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-SOM-ZHANQIAO",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "8000 个付费团队和预算来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "栈桥（假设），单独收费后第一年",
+    "limitations": "比例和价格全部是假设，不含新客户。",
+    "falsifier": "现有客户的转化率远高于 20%，或每席价格能定到 80 元以上。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S03-NOGENERAL",
+    "version": 1,
+    "statement": "[推导] “所有开会的人”应当排除：飞书、钉钉、腾讯会议都在送纪要，任务书也约束不在这里正面竞争。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-TXMEETING-AI",
+      "version": 1,
+      "grade": "E3",
+      "reason": "腾讯会议 AI 功能普及。"
+     },
+     {
+      "evidence_id": "EVD-DT-AI1",
+      "version": 1,
+      "grade": "E3",
+      "reason": "钉钉 AI 听记。"
+     },
+     {
+      "evidence_id": "EVD-FEISHU-MIAOJI",
+      "version": 1,
+      "grade": "E4",
+      "reason": "飞书妙记。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆",
+    "limitations": "平台的免费额度未知。",
+    "falsifier": "平台大幅压缩免费额度。",
+    "status": "supported"
+   }
+  ]
+ }
+}

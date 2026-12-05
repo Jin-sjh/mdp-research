@@ -1,0 +1,26 @@
+{
+  "snapshot_hash": "12ecb6a2f5a4ec2cff31e87c1cddfe230f8d75aaf5c1ca6192d40bc89b92f9de",
+  "paths": [
+    "deliverables/stage-04/products/PROD-RAY-BAN-META-GEN-3.md",
+    "deliverables/stage-04/products/PROD-OAKLEY-META-HSTN-VANGUARD.md",
+    "deliverables/stage-04/products/PROD-META-RAY-BAN-DISPLAY.md",
+    "deliverables/stage-04/products/PROD-EVEN-G2.md",
+    "deliverables/stage-04/products/PROD-XIAOMI-AI-GLASSES.md",
+    "deliverables/stage-04/products/PROD-ROKID-GLASSES-2.md",
+    "deliverables/stage-04/products/PROD-QIANWEN-N1.md",
+    "deliverables/stage-04/products/PROD-RAYNEO-V4.md",
+    "deliverables/stage-04/synthesis.md"
+  ],
+  "generated_at": "2026-12-05T00:19:48.070361+00:00",
+  "artifact_hashes": {
+    "deliverables/stage-04/products/PROD-RAY-BAN-META-GEN-3.md": "1ee01cf2761f2f802b9b90a83c6f28bb366110475201d0c0cf8c2271f244b20a",
+    "deliverables/stage-04/products/PROD-OAKLEY-META-HSTN-VANGUARD.md": "64ffac45a6b4b232ffca7c29b9b6bfaf5f2943fc98e93a0831cd6b7f81ee3dca",
+    "deliverables/stage-04/products/PROD-META-RAY-BAN-DISPLAY.md": "7e91ea01fe67feb6aa9b7d2333b53b23fa19e5695995d31f39f496bee7c33f6f",
+    "deliverables/stage-04/products/PROD-EVEN-G2.md": "2744ce87acae8427763db566b270dac8b6d7a02072441d16c5f3043d470ec5f9",
+    "deliverables/stage-04/products/PROD-XIAOMI-AI-GLASSES.md": "c9b168e248a55ddcd9aba00b0d11883a8cf227cd1d49a887ecab72355a7d297e",
+    "deliverables/stage-04/products/PROD-ROKID-GLASSES-2.md": "6fff395a139649fe83ca5b9d293b469528313821d7043446e902d9c794a2ed81",
+    "deliverables/stage-04/products/PROD-QIANWEN-N1.md": "6d55e439663323c85d4d3a72025743c25fa13582a243d7cbb452b35c7cf5338d",
+    "deliverables/stage-04/products/PROD-RAYNEO-V4.md": "6f94543c291f245cc337a5d9855a00570866d472063edde95ea9828a6ee4a837",
+    "deliverables/stage-04/synthesis.md": "1e5af27fd4703af31115b59f17b8665e99c321523dea8d294862149e449e7028"
+  }
+}

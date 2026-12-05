@@ -1,0 +1,10 @@
+{
+  "snapshot_hash": "da597d8124fc77bbf6bab751dd8cf728c09a1c828e3a5e4be22b4d7b9271dd0c",
+  "paths": [
+    "deliverables/stage-01/report.md"
+  ],
+  "generated_at": "2026-12-04T08:38:46.185698+00:00",
+  "artifact_hashes": {
+    "deliverables/stage-01/report.md": "296241ae244b23ea8f5e80cfe5abc849c42a170754d884f67052633cfdba2612"
+  }
+}

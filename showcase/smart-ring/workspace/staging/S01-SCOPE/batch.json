@@ -1,0 +1,123 @@
+{
+ "task_id": "S01-SCOPE",
+ "expected_revision": 1,
+ "tables": {
+  "entities": [
+   {
+    "id": "IND-SMARTRING",
+    "version": 1,
+    "type": "industry",
+    "name": "消费级健康智能戒指",
+    "attributes": {
+     "definition": "戴在手指上、内置光学心率等传感器、通过手机应用给出睡眠、恢复、活动或生理周期等健康指标的消费电子产品",
+     "excluded": [
+      "只做支付或门禁的戒指",
+      "纯手势控制器、录音或 AI 笔记戒指",
+      "需要处方或只在医疗机构使用的指环式监测设备",
+      "手表、手环、无屏腕带（作为替代品）"
+     ],
+     "geography": "全球，重点美国、中国大陆与印度",
+     "as_of": "2026-12-04",
+     "horizon": "2023-2028"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-SUBSCRIPTION",
+    "version": 1,
+    "type": "segment",
+    "name": "收订阅费的健康戒指",
+    "attributes": {
+     "basis": "收费方式",
+     "parent": "IND-SMARTRING"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-NOSUB",
+    "version": 1,
+    "type": "segment",
+    "name": "不收订阅费的健康戒指",
+    "attributes": {
+     "basis": "收费方式",
+     "parent": "IND-SMARTRING"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-BRIEF",
+    "version": 1,
+    "source_type": "internal_brief",
+    "title": "任务书：智能戒指，龙头之外还有哪个人群值得切（虚构公司画像与约束）",
+    "publisher": "showcase 任务书",
+    "url": null,
+    "local_path": "evidence/originals/brief.md",
+    "locator": "全文",
+    "excerpt": "我方画像与团队约束，均为假设",
+    "published_at": "2026-12-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "showcase-brief"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S01-SCOPE",
+    "version": 1,
+    "statement": "[推导] 把研究对象定为消费级健康智能戒指，手表、手环和无屏腕带作为替代品看，最适合回答澄序第一款戒指做给谁的问题。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "任务书是提问人的设定，不是市场证据。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球，重点美国、中国大陆与印度，2026-12-04",
+    "limitations": "口径是设定的，未引用外部分类；我方画像为假设。",
+    "falsifier": "用户研究发现戒指用户的主要用途不是健康追踪：口径应重新划定。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S01-PATENT-FIRST",
+    "version": 1,
+    "statement": "[推测] 最可能一票否决的问题是专利：新品牌能不能在美国销售需要先查清。",
+    "kind": "speculative",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "来自模型的既有印象，本阶段没有查证。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国市场",
+    "limitations": "未经查证，由行业研究阶段核实。",
+    "falsifier": "行业研究显示新品牌可以通过许可或规避设计在美国正常销售。",
+    "status": "inconclusive"
+   }
+  ]
+ }
+}

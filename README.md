@@ -175,6 +175,42 @@ not an app screenshot or real market evidence.
 | Opportunities | Requirement coverage, score bounds, independent evidence/risks and four export views | [Method card with a worked scoring example](skills/opportunity-discovery/references/methods.md) |
 | Validation | Concepts, feasibility, pre-registered experiments and Gate briefs | [Experiment template](skills/mvp-validation/assets/templates/experiment.md) |
 
+## Use cases
+
+Cases run on real markets. Each shows the prompt, the conclusion and every file produced. The entrant company is fictional and its profile and constraints are assumptions.
+
+<table>
+<tr>
+<td width="56%" valign="top"><a href="showcase/ai-smart-glasses/deliverables/decision-summary.md"><img src="showcase/ai-smart-glasses/deliverables/dashboard.png" alt="Results dashboard of the AI smart glasses case: eight of nine stages complete, five ranked opportunities with score ranges, first review pending" /></a></td>
+<td valign="top">
+<sub>Hardware · full flow · flagship</sub><br />
+<b>AI smart glasses: enter or not</b><br /><br />
+<b>Prompt</b><br />
+<i>“We make portable imaging devices and have no eyewear channel. Should we enter AI smart glasses in 2027? In what form, for whom, and in which market first?”</i><br /><br />
+<b>Result</b><br />
+Do not enter with hardware now; run four low-cost tests over about four months, then review hardware. Confidence: medium.<br /><br />
+<sub>8 research stages · 94 public sources · about 185 user reviews · data as of 2026-12-04</sub><br /><br />
+<a href="showcase/ai-smart-glasses/deliverables/summary.en.md">English summary</a> · <a href="showcase/ai-smart-glasses/deliverables/decision-summary.md">Decision summary</a> · <a href="showcase/ai-smart-glasses/deliverables/full-report.md">Full report</a> · <a href="showcase/ai-smart-glasses/deliverables/gate1-materials.md">Review brief</a> · <a href="showcase/ai-smart-glasses/deliverables/competitors.xlsx">Competitor workbook</a> · <a href="showcase/ai-smart-glasses/benchmark.md">Benchmark</a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><sub>Hardware · through product concept</sub><br /><b>Smart ring</b><br /><br /><i>“Beyond the market leader, which user group is worth targeting?”</i><br /><br /><b>Result:</b> women tracking cycles, with an ODM ring whose membership includes replacement when the battery degrades. The shift-worker segment ranked first at the start, until reviews showed a competitor already serves it.<br /><br /><sub>7 stages · 266 public user statements · data cut-off 2026-12-04</sub><br /><a href="showcase/smart-ring/deliverables/summary.en.md">Summary</a> · <a href="showcase/smart-ring/deliverables/full-report.md">Full report (Chinese)</a></td>
+<td width="33%" valign="top"><sub>Hardware plus subscription · competitors and feasibility</sub><br /><b>AI recorder and note hardware</b><br /><br /><i>“Does hardware plus subscription add up?”</i><br /><br /><b>Result:</b> only just. Base case needs about 30,000 units against 10,000–40,000 obtainable; the subscription adds only about USD 3 per device. Test price and acquisition cost before tooling; skip mainland China.<br /><br /><sub>8 stages · 322 public user statements · data cut-off 2026-12-04</sub><br /><a href="showcase/ai-recorder/deliverables/summary.en.md">Summary</a> · <a href="showcase/ai-recorder/deliverables/full-report.md">Full report (Chinese)</a> · <a href="showcase/ai-recorder/deliverables/gate1-materials.md">Review brief (Chinese)</a></td>
+<td width="33%" valign="top"><sub>Software · segmentation to opportunity ranking</sub><br /><b>AI meeting-notes software</b><br /><br /><i>“Which customer segment should we go after next?”</i><br /><br /><b>Result:</b> not a standalone notes app. Turn notes from Tencent Meeting, DingTalk or uploads into tracked tasks; small-business sales follow-up ranks second. The brief's preferred sales segment found no Chinese user evidence, so interviews come before development.<br /><br /><sub>6 stages · 307 public user statements · data cut-off 2026-12-04</sub><br /><a href="showcase/ai-meeting-notes/deliverables/summary.en.md">Summary</a> · <a href="showcase/ai-meeting-notes/deliverables/full-report.md">Full report (Chinese)</a> · <a href="showcase/ai-meeting-notes/deliverables/opportunities.xlsx">Opportunity workbook</a></td>
+</tr>
+</table>
+
+Single-skill cases, run in the skills' default quick mode (one sourced report, no workspace):
+
+- **Evidence check** · [“Meta AI glasses sold 7 million in 2025”](showcase/glasses-market-size-check/deliverables/summary.en.md): the company figure holds, but Chinese re-quotes changed brand, period and metric, and the “tripled” claim uses a cumulative base.
+- **Review clustering** · [Smart-ring reviews without keyword steering](showcase/ring-review-clustering/deliverables/summary.en.md): 420 statements put durability, after-sales and app updates first; segment needs (shift work, cycles, apnea) almost vanish.
+- **Market sizing** · [Bottom-up TAM/SAM/SOM for Chinese AI meeting notes](showcase/meeting-notes-tam/deliverables/summary.en.md): SAM about CNY 240M a year (16M–1.97B); paid conversion is the least reliable step.
+
+Method demonstrations, not investment or purchasing advice. Sources are free and public, no interviews or experiments were run, and review approvals are left blank for a human. Rules and all cases: [`showcase/`](showcase/README.md).
+
 ## Nine stages, with scoped entry points
 
 <img src="docs/assets/workflow.svg" width="1200" alt="Nine-stage workflow, independent supply/demand tracks and two human Gates" />

@@ -1,0 +1,279 @@
+{
+ "task_id": "S08-FEAS",
+ "expected_revision": 32,
+ "tables": {
+  "evidence": [
+   {
+    "id": "EVD-AMAZON-FEES",
+    "version": 1,
+    "source_type": "list_price",
+    "title": "Amazon selling fees",
+    "publisher": "Amazon",
+    "url": "https://sell.amazon.com/pricing",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "销售佣金按品类：消费电子 8%；录音卡片的具体归类未说明（2026-12-04 所见）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "amazon-fees"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S08-BREAKEVEN",
+    "version": 1,
+    "statement": "[推导] 基准情景每台贡献约 37 美元，收回 800 万元需要约 3.0 万台，高于首年可得量的中值 2.5 万台；悲观情景每台约 3 美元、需要约 37 万台；乐观情景约 1.45 万台。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-PLAUD-PLANS",
+      "version": 1,
+      "grade": "E4",
+      "reason": "订阅价和免费额度参照。"
+     },
+     {
+      "evidence_id": "EVD-DEEPGRAM",
+      "version": 1,
+      "grade": "E4",
+      "reason": "转写接口标价。"
+     },
+     {
+      "evidence_id": "EVD-AMAZON-FEES",
+      "version": 1,
+      "grade": "E5",
+      "reason": "平台公开费率。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "投入上限、周期和毛利约束来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "概念一，美国亚马逊，首代产品",
+    "limitations": "物料、组装、关税、退货、获客、付费比例和用量全部是情景假设，没有任何报价；是测算，不是经营数据。",
+    "falsifier": "拿到两家报价，且假门测试的获客成本低于 20 美元，基准回本量降到 2 万台以下。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S08-SUBTHIN",
+    "version": 1,
+    "statement": "[推导] 订阅在基准情景下每台只多赚约 3 美元：付费用户贡献约 10.6 美元，免费用户的云端成本约 7.2 美元。买断版卖 169 美元时每台约 57 美元、回本约 1.9 万台，前提是手机端转写可行、169 美元卖得动。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-DEEPGRAM",
+      "version": 1,
+      "grade": "E4",
+      "reason": "转写接口标价。"
+     },
+     {
+      "evidence_id": "EVD-ASSEMBLY",
+      "version": 1,
+      "grade": "E4",
+      "reason": "转写接口标价。"
+     },
+     {
+      "evidence_id": "EVD-CLAUDE-PRICE",
+      "version": 1,
+      "grade": "E4",
+      "reason": "大模型总结的标价，对每分钟成本影响很小。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "投入上限、周期和毛利约束来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "概念一与概念二，美国亚马逊",
+    "limitations": "付费比例 20%、每位付费用户 14 个月、月均 600 分钟都是假设；买断版没有计入手机端转写多出的应用开发成本。",
+    "falsifier": "假门测试中订阅版的订金率明显高于买断版，或测试用户的付费比例远高于 20%。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S08-PRICE",
+    "version": 1,
+    "statement": "[推导] 最敏感的是售价和获客成本：售价 99 美元时硬件毛利约 28%，跌破 30% 的约束、回本约 19 万台；售价 119 美元且获客 30 美元时回本约 9.7 万台。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BEE-2026",
+      "version": 1,
+      "grade": "E4",
+      "reason": "Bee Eclipse 99.99 美元。"
+     },
+     {
+      "evidence_id": "EVD-PCW-NOTEPRO",
+      "version": 1,
+      "grade": "E3",
+      "reason": "Plaud Note Pro 189 美元。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "投入上限、周期和毛利约束来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "概念一，美国亚马逊",
+    "limitations": "单因素和双因素测算，各项假设之间的相关性没有建模。",
+    "falsifier": "售价稳定在 139 美元以上且获客成本不超过 20 美元。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S08-CONSTRAINTS",
+    "version": 1,
+    "statement": "[推导] 对照任务书约束：硬件毛利三档情景都在 30% 以上（约 37% 至 59%），售价降到 99 美元则不满足；付费用户的云端成本基准占订阅净收入约 44%、悲观约 85%，勉强覆盖；800 万元和 9 个月没有报价，无法判断。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-DEEPGRAM",
+      "version": 1,
+      "grade": "E4",
+      "reason": "转写接口标价。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "投入上限、周期和毛利约束来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "概念一",
+    "limitations": "全部是测算；投入和周期没有任何外部报价。",
+    "falsifier": "两家报价显示研发加模具超过 800 万元或排期超过 12 个月。",
+    "status": "inconclusive"
+   },
+   {
+    "id": "CLM-S08-GATE",
+    "version": 1,
+    "statement": "[推导] 建议有条件投入一轮约 70 万至 100 万元、3 个月的验证，不开模：读亚马逊中差评、做价格和收费结构的假门测试、拿两家报价、请美国律师审阅录通话的同意设计；产品是否开发，等结果出来后另行评审。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-AS-OMI",
+      "version": 1,
+      "grade": "E2",
+      "reason": "可靠性需求只有公开评论。"
+     },
+     {
+      "evidence_id": "EVD-UR-TP-PLAUD",
+      "version": 1,
+      "grade": "E2",
+      "reason": "订阅反感只有公开评论。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "投入上限、周期和毛利约束来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "听岸（假设）的进入决策",
+    "limitations": "这是建议，不是授权；验证预算按人力和投放的假设估算。",
+    "falsifier": "四项验证全部通过，或其中任何一项不通过。",
+    "status": "supported"
+   }
+  ],
+  "opportunities": [
+   {
+    "id": "OPP-NO-SUB",
+    "version": 2,
+    "name": "不收订阅费：转写在手机端完成或用用户自己的接口，硬件买断",
+    "requirement_refs": [
+     {
+      "id": "REQ-PREDICTABLE-COST",
+      "version": 1
+     },
+     {
+      "id": "REQ-OWN-SUMMARY",
+      "version": 1
+     },
+     {
+      "id": "REQ-DATA-PORTABILITY",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-PLAUD-NOTE-PRO",
+      "version": 1
+     },
+     {
+      "id": "PROD-BEE-ECLIPSE",
+      "version": 1
+     },
+     {
+      "id": "PROD-OMI",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "订阅被反感（40 条），有人把转写贴进 ChatGPT、自带转写服务；Omi 手机端转写免费无限，但设备不可靠。听岸没有做过订阅，任务书又要求云端成本由订阅覆盖：不碰云端，这条约束自然满足。",
+    "scores": {
+     "user_value": 3,
+     "demand_intensity": 3,
+     "differentiation": 3,
+     "technical_feasibility": 3,
+     "business_value": 3,
+     "market_space": null
+    },
+    "score_basis": {
+     "user_value": "省掉每月的钱，数据留在自己手里。",
+     "demand_intensity": "订阅 40 条（17 条行为）；“没有月费才买”只是未购者的看法。",
+     "differentiation": "主流品牌都收订阅；Omi 有手机端免费转写但口碑差。",
+     "technical_feasibility": "手机端转写的准确率和耗电要验证，多语言和说话人区分会弱于云端；听岸没有像样的应用。",
+     "business_value": "可行性分析后上调：基准情景下订阅每台只多赚约 3 美元，而买断版卖 169 美元时每台约 57 美元、回本约 1.9 万台；前提是手机端转写可行、169 美元卖得动，应用开发成本没有计入。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-TP-PLAUD",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-OMI",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-SMZDM-A1",
+      "version": 1
+     },
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [
+     {
+      "id": "EVD-UR-AS-PLAUD",
+      "version": 1
+     }
+    ],
+    "hard_gates": {
+     "demand": "Conditional",
+     "engineering": "Conditional",
+     "business": "Conditional",
+     "privacy_safety": "Pass",
+     "strategy_resources": "Pass",
+     "ip": "Unknown"
+    },
+    "falsifier": "手机端转写准确率明显低于云端，用户不接受；或用户愿意为可靠硬件支付订阅。",
+    "next_validation": "在三款主流手机上跑开源转写模型，测一小时会议的准确率、耗时和耗电；和机会一做价格对比的假门测试。",
+    "status": "Shortlisted"
+   }
+  ]
+ }
+}

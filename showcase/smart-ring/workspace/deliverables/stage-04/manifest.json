@@ -1,0 +1,22 @@
+{
+  "snapshot_hash": "c2ef8022296834b29eae371bc7d21f37097fe6c7a1655ac84b72a98140b319ee",
+  "paths": [
+    "deliverables/stage-04/products/PROD-OURA-RING-5.md",
+    "deliverables/stage-04/products/PROD-GALAXY-RING.md",
+    "deliverables/stage-04/products/PROD-ULTRAHUMAN-RING-PRO.md",
+    "deliverables/stage-04/products/PROD-RINGCONN-GEN-3.md",
+    "deliverables/stage-04/products/PROD-AMAZFIT-HELIO-RING.md",
+    "deliverables/stage-04/products/PROD-ISHO-RING.md",
+    "deliverables/stage-04/synthesis.md"
+  ],
+  "generated_at": "2026-12-04T08:09:57.726731+00:00",
+  "artifact_hashes": {
+    "deliverables/stage-04/products/PROD-OURA-RING-5.md": "65daf441775096de6f9823d2702231922d159368008da490ab508443ede26108",
+    "deliverables/stage-04/products/PROD-GALAXY-RING.md": "20bc919cbb14b7ace4543d9ad26576cbe1b97505f25059682406f51c23d30dcd",
+    "deliverables/stage-04/products/PROD-ULTRAHUMAN-RING-PRO.md": "232dad7c5cb1a915bb83250e3c8f5f2dec4080ead21195d8c5ffdc0187c198d5",
+    "deliverables/stage-04/products/PROD-RINGCONN-GEN-3.md": "6c66535faef382f43f8b00232c941039d69e90a8a1592b6bccced6fc9df95d6b",
+    "deliverables/stage-04/products/PROD-AMAZFIT-HELIO-RING.md": "cab4a4ba81942bf863afd3766100ebcc80afd7948011a04514d840a37a66df28",
+    "deliverables/stage-04/products/PROD-ISHO-RING.md": "f362b03875152dd2b2f5b15f2865ccaa68153d1ad919c8a5cac4868d1118e96e",
+    "deliverables/stage-04/synthesis.md": "75dc2012f37172a06cd8916563062d65525b9c6ec88da8cbbdecb3145965046c"
+  }
+}

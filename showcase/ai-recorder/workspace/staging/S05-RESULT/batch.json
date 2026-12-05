@@ -1,0 +1,1120 @@
+{
+ "task_id": "S05-RESULT",
+ "expected_revision": 21,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-05",
+    "version": 1,
+    "stage": "stage-05",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-AIRECORDER",
+      "version": 1
+     },
+     {
+      "id": "SEG-CARD",
+      "version": 1
+     },
+     {
+      "id": "SEG-PIN",
+      "version": 1
+     },
+     {
+      "id": "SEG-PEN",
+      "version": 1
+     },
+     {
+      "id": "CO-PLAUD",
+      "version": 1
+     },
+     {
+      "id": "CO-DINGTALK",
+      "version": 1
+     },
+     {
+      "id": "CO-IFLYTEK",
+      "version": 1
+     },
+     {
+      "id": "CO-LIMITLESS",
+      "version": 1
+     },
+     {
+      "id": "CO-BEE",
+      "version": 1
+     },
+     {
+      "id": "SEG-OVERSEAS-PRO",
+      "version": 1
+     },
+     {
+      "id": "SEG-CN-OFFICE",
+      "version": 1
+     },
+     {
+      "id": "SEG-MEETING-ROOM",
+      "version": 1
+     },
+     {
+      "id": "SEG-LIFELOG",
+      "version": 1
+     },
+     {
+      "id": "SEG-STUDENT",
+      "version": 1
+     },
+     {
+      "id": "PROD-PLAUD-NOTE-PRO",
+      "version": 1
+     },
+     {
+      "id": "PROD-PLAUD-NOTEPIN-S",
+      "version": 1
+     },
+     {
+      "id": "PROD-DINGTALK-A1",
+      "version": 1
+     },
+     {
+      "id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+      "version": 1
+     },
+     {
+      "id": "PROD-SOUNDCORE-WORK",
+      "version": 1
+     },
+     {
+      "id": "PROD-BEE-ECLIPSE",
+      "version": 1
+     },
+     {
+      "id": "PROD-OMI",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-36KR-1M",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-36KR-VAL",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-618",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-EXEC",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFLY-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFLY-OVERSEAS",
+      "version": 1
+     },
+     {
+      "id": "EVD-LIMITLESS-META",
+      "version": 1
+     },
+     {
+      "id": "EVD-LIMITLESS-REGION",
+      "version": 1
+     },
+     {
+      "id": "EVD-BEE-AMZN",
+      "version": 1
+     },
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     },
+     {
+      "id": "EVD-HUMANE-HP",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-PLANS",
+      "version": 1
+     },
+     {
+      "id": "EVD-DT-PLANS",
+      "version": 1
+     },
+     {
+      "id": "EVD-DEEPGRAM",
+      "version": 1
+     },
+     {
+      "id": "EVD-ASSEMBLY",
+      "version": 1
+     },
+     {
+      "id": "EVD-TINGWU",
+      "version": 1
+     },
+     {
+      "id": "EVD-VOLC-ASR",
+      "version": 1
+     },
+     {
+      "id": "EVD-CLAUDE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-QWEN-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-CONSENT",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-SUIT",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-EVIDENCE",
+      "version": 1
+     },
+     {
+      "id": "EVD-PCW-NOTEPRO",
+      "version": 1
+     },
+     {
+      "id": "EVD-NBC-NOTEPRO",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-CA",
+      "version": 1
+     },
+     {
+      "id": "EVD-KR-PLAUDCN",
+      "version": 1
+     },
+     {
+      "id": "EVD-NOTEPIN-S",
+      "version": 1
+     },
+     {
+      "id": "EVD-MEETGEEK-PIN",
+      "version": 1
+     },
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-PRO",
+      "version": 1
+     },
+     {
+      "id": "EVD-QWEN-A2",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFLY-CARD",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFLY-CARD-SALE",
+      "version": 1
+     },
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     },
+     {
+      "id": "EVD-ANKER-CN",
+      "version": 1
+     },
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-PLAUD",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-PLAUD-CN",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-BEE",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-OMI",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-VIAIM",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TP-PLAUD",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TP-PLAUD-SPK",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TP-OMI-LIM-BEE",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-LIM",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-SMZDM-TEST",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-SMZDM-A1",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-UNITS-CUM",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-ARR",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-REV-2025",
+      "version": 1
+     },
+     {
+      "id": "FACT-A1-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLY-HW-2025",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-CN",
+      "version": 1
+     },
+     {
+      "id": "FACT-SAM-OVERSEAS",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOM-TINGAN",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-PRICING-HARDWARE-PRI",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-PRICING-SERVICE-PRIC",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTE-PRO-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-PRICING-HARDWARE-PR",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-PRICING-SERVICE-PRI",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-NOTEPIN-S-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-PRICING-HARDWARE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-PRICING-SERVICE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-DINGTALK-A1-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-AI-CAPABILITIE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-ACTIVE-US",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-CORE-FEAT",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-CROWDFUND",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-INTERACTI",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-LAUNCH-DA",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PAYING-US",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PRICING-H",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PRICING-S",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-REGISTERE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-REVENUE-M",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-TARGET-US",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-UNITS-SOL",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-PRICING-HARDWARE-PRI",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-PRICING-SERVICE-PRIC",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOUNDCORE-WORK-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-PRICING-HARDWARE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-PRICING-SERVICE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-BEE-ECLIPSE-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-PRICING-HARDWARE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-PRICING-SERVICE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-OMI-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "REQ-RELIABLE-CAPTURE",
+      "version": 1
+     },
+     {
+      "id": "REQ-SPEAKER-LABELS",
+      "version": 1
+     },
+     {
+      "id": "REQ-PREDICTABLE-COST",
+      "version": 1
+     },
+     {
+      "id": "REQ-CALL-RECORDING",
+      "version": 1
+     },
+     {
+      "id": "REQ-DATA-PORTABILITY",
+      "version": 1
+     },
+     {
+      "id": "REQ-OWN-SUMMARY",
+      "version": 1
+     },
+     {
+      "id": "REQ-ACCURACY-LANG",
+      "version": 1
+     },
+     {
+      "id": "REQ-PRIVACY-CONSENT",
+      "version": 1
+     },
+     {
+      "id": "REQ-MOUNT",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SUBSTITUTE-FIRST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SIZE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SUBPAYS",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-PLATFORM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-EXIT",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-ASRCOST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-LEGAL",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-RECOMMEND",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-CNPLATFORM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-SOM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-FORM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-NOHWMOAT",
+      "version": 2
+     },
+     {
+      "id": "CLM-S04-FREEQUOTA",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-PRIVACY",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-WEAKNESS",
+      "version": 2
+     },
+     {
+      "id": "CLM-S05-JOB",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-TOPPAIN",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-PLAUDGAP",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-CAPTURE-NOT-SUMMARY",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-NOCHINA",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "采样与偏差",
+     "原始表达",
+     "JTBD与场景",
+     "现有方案与成本",
+     "需求状态",
+     "反例及假设"
+    ],
+    "artifacts": [
+     "deliverables/stage-05/report.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "没有访谈；322 条公开陈述，条数不是比例，采样有关键词引导，Plaud 占 189 条；国内平台硬件的已购用户几乎没有覆盖；应用商店每区只读到最新约 50 条，恰逢 Plaud 一次争议更新；亚马逊、Reddit、京东、天猫、小红书未读取。评审为模型自评，没有人工评审。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-04"
+   }
+  ]
+ }
+}

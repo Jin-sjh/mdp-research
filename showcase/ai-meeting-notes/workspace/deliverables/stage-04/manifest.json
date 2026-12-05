@@ -1,0 +1,26 @@
+{
+  "snapshot_hash": "4a54b1a7f8d342f1c2adbbf20385f52c7b0f81597c2df3df1b373e182cd09230",
+  "paths": [
+    "deliverables/stage-04/products/PROD-FEISHU-MIAOJI.md",
+    "deliverables/stage-04/products/PROD-TX-MEETING-AI.md",
+    "deliverables/stage-04/products/PROD-DT-TINGJI.md",
+    "deliverables/stage-04/products/PROD-IFLY-TINGJIAN.md",
+    "deliverables/stage-04/products/PROD-TINGWU.md",
+    "deliverables/stage-04/products/PROD-OTTER.md",
+    "deliverables/stage-04/products/PROD-GRANOLA.md",
+    "deliverables/stage-04/products/PROD-FATHOM.md",
+    "deliverables/stage-04/synthesis.md"
+  ],
+  "generated_at": "2026-12-04T09:48:07.638611+00:00",
+  "artifact_hashes": {
+    "deliverables/stage-04/products/PROD-FEISHU-MIAOJI.md": "5d8c546797365f929ffe93a127ffd9a147563b9b46808b1ec6a7f97c833afa46",
+    "deliverables/stage-04/products/PROD-TX-MEETING-AI.md": "be6827559b453b42208207642597c82a3a389e18de66acf7f60a409ac8b478e2",
+    "deliverables/stage-04/products/PROD-DT-TINGJI.md": "4c866cea63823269e72a5e5f1d9ba6966baf2dd33028d220b3cdfe5410bf7987",
+    "deliverables/stage-04/products/PROD-IFLY-TINGJIAN.md": "cdf292d9a42d3e968fe5237059a49e89bed83c7a846951b1e76d6fc511a3d721",
+    "deliverables/stage-04/products/PROD-TINGWU.md": "069886a128a8a7309c82d9ee2c287f525eea04955f506724f179d93524f86971",
+    "deliverables/stage-04/products/PROD-OTTER.md": "57aa44585cc2dd76335c6840c4ab515290db4124b99ee601712ea9587370a973",
+    "deliverables/stage-04/products/PROD-GRANOLA.md": "3b0203fc1aaefa8908ddd43e0b7e4b216f899be60388af71992c6991f0be3b3a",
+    "deliverables/stage-04/products/PROD-FATHOM.md": "6c389b8b9bb5f60092297d37995feeba2a346baba426b0942a035a18c322741c",
+    "deliverables/stage-04/synthesis.md": "37c68cc94fd6560a1ff1a9e8776184c147498d713bab1fe1afb7fac5227fafd6"
+  }
+}

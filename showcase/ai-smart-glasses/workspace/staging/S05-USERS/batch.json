@@ -1,0 +1,693 @@
+{
+ "task_id": "S05-USERS",
+ "expected_revision": 17,
+ "tables": {
+  "evidence": [
+   {
+    "id": "EVD-UR-TP",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Even Realities 用户评价",
+    "publisher": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/www.evenrealities.com",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "约 42 条，2026-08 至 2026-11：鼻梁约七个月断裂、保外维修报价 190 美元；顾问称 G2 工作中有用；字幕对助听器用户有延迟（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "trustpilot-even"
+   },
+   {
+    "id": "EVD-UR-BBD",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Meta Ray-Ban Display 用户评价",
+    "publisher": "Best Buy",
+    "url": "https://www.bestbuy.com/site/reviews/meta-ray-ban-display-neural-band--ai-glasses-with-in-lens-display-shiny-frame-large-band-size-1-sand/6649222",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "均带激励标记：有人几分钟内感到刺痛；有人盛赞腕带与屏幕；有人因蓝牙干扰无法用于演出录制（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "bestbuy"
+   },
+   {
+    "id": "EVD-UR-BBR",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Ray-Ban Meta 第二代用户评价",
+    "publisher": "Best Buy",
+    "url": "https://www.bestbuy.com/site/reviews/ray-ban-meta-wayfarer-gen-2-glasses-with-meta-ai-audio-photo-video-compatibility-transitions-grey-lenses-matte-black/6642600",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "均带激励标记：骑车和训犬时不用掏手机；为拍摄而买、后来最看重边听音乐边听到车流；拍摄灯引人侧目；Oakley Meta 因鼻梁受压退货（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "bestbuy"
+   },
+   {
+    "id": "EVD-UR-ASMI",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "小米眼镜应用评论",
+    "publisher": "App Store 中国区",
+    "url": "https://apps.apple.com/cn/app/id1620816862",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "51 条，2025-09 至 2026-11：间歇性连不上；铰链七八个月断裂；构图全凭运气、想要实时取景；没有大陆手机号不能用；同传跟不上（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "appstore-cn"
+   },
+   {
+    "id": "EVD-UR-ASMETA",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Meta AI 应用评论（与眼镜有关的 13 条）",
+    "publisher": "App Store 美区",
+    "url": "https://apps.apple.com/us/app/id1558240027",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "换手机后只能当蓝牙耳机；每次更新后麦克风变差；全盲用户用它识别环境并视频通话；想把按键改成别的助手（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "appstore-us"
+   },
+   {
+    "id": "EVD-UR-ASG1",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Even G1 应用评论",
+    "publisher": "App Store 美区",
+    "url": "https://apps.apple.com/us/app/id6499140518",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "40 条：提词器是独到之处；G2 换新应用后 G1 用户觉得被抛下；早期用户抱怨翻译要另外付费（转述）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "appstore-us"
+   },
+   {
+    "id": "EVD-UR-HN-45285263",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Hacker News 机主评论 45285263",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=45285263",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2023 年买的第一副约 18 个月后失灵，第二副溅水后坏掉，耐用性改善前不买第三副（转述）",
+    "published_at": "2025-09",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "hackernews"
+   },
+   {
+    "id": "EVD-UR-HN-49786248",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Hacker News 机主评论 49786248",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=49786248",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "滑翔机飞行员因飞机上不许装相机而用眼镜拍摄，用素材复盘；只在飞行时戴（转述）",
+    "published_at": "2026-09",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "hackernews"
+   },
+   {
+    "id": "EVD-UR-HN-49249966",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Hacker News 机主评论 49249966",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=49249966",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "扬声器才是离不开的功能，散步做饭时用；因为怕被人看而从不戴出门（转述）",
+    "published_at": "2026-08",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "hackernews"
+   },
+   {
+    "id": "EVD-UR-HN-45142454",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Hacker News 机主评论 45142454",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=45142454",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "硬件很好、软件没用，改从手机启动别的助手（转述）",
+    "published_at": "2025-09",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "hackernews"
+   },
+   {
+    "id": "EVD-UR-HN-50341953",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Hacker News 机主评论 50341953",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50341953",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "在公共场合出声说话别扭，很少用 AI（转述）",
+    "published_at": "2026-11",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "hackernews"
+   },
+   {
+    "id": "EVD-UR-HN-45978025",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Hacker News 机主评论 45978025",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=45978025",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Even G1 的麦克风让实时翻译在安静房间里也勉强（转述）",
+    "published_at": "2025-11",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "hackernews"
+   },
+   {
+    "id": "EVD-UR-HN-49827467",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Hacker News 机主评论 49827467",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=49827467",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Oakley Meta 支持 Spotify 和 Garmin，不支持另外几家音乐和运动平台（转述）",
+    "published_at": "2026-09",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "hackernews"
+   },
+   {
+    "id": "EVD-UR-HN-45285736",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Hacker News 机主评论 45285736",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=45285736",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "没有开放接口；因为平台封闭不会升级到显示款（转述）",
+    "published_at": "2025-09",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "hackernews"
+   },
+   {
+    "id": "EVD-UR-HN-44329881",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Hacker News 机主评论 44329881",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=44329881",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2023 年买的到 2025 年年中仍常戴；拍不了自己（转述）",
+    "published_at": "2025-06",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "hackernews"
+   },
+   {
+    "id": "EVD-UR-HN-44333821",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Hacker News 机主评论 44333821",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=44333821",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "很满意自带的 AI，用来问问题和记停车位置（转述）",
+    "published_at": "2025-06",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "hackernews"
+   },
+   {
+    "id": "EVD-UR-HN-45285110",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "Hacker News 机主评论 45285110",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=45285110",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "喜欢它正是因为没有显示（转述）",
+    "published_at": "2025-09",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "hackernews"
+   },
+   {
+    "id": "EVD-UR-BILI-A",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "小米 AI 眼镜半年使用评论",
+    "publisher": "哔哩哔哩",
+    "url": "https://www.bilibili.com/video/BV1Nx1YzeEeA",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "用了约六个月：主要价值是不戴耳机听音；发热、厚、挡余光；称其为玩具，第二代不买（转述）",
+    "published_at": "2026-12",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "bilibili"
+   },
+   {
+    "id": "EVD-UR-BILI-B",
+    "version": 1,
+    "source_type": "user_reviews",
+    "title": "小米 AI 眼镜 500 天使用评论",
+    "publisher": "哔哩哔哩",
+    "url": "https://www.bilibili.com/video/BV1zHyrzLEdW",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "用了 500 天、换过两副：最后成了智能家居的语音开关（转述）",
+    "published_at": "2026-11",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "bilibili"
+   }
+  ],
+  "requirements": [
+   {
+    "id": "REQ-HANDSFREE-CAPTURE",
+    "version": 1,
+    "user_segment": "骑行者、训犬的人、带孩子的人、旅行者、滑翔机飞行员",
+    "scenario_refs": [],
+    "raw_expression": "骑车和训犬时不用掏手机就能拍（转述）",
+    "jtbd": "腾不出手或不便用手机时，把眼前的事拍下来",
+    "pain": "没有取景预览；导入和存储出错；拍不了自己",
+    "frequency": "约 15 条提及",
+    "intensity": "未知：评论无法估计",
+    "current_solution": "手机、运动相机，或不拍",
+    "payment_behavior": "已购买眼镜；有人使用超过半年",
+    "sampling": "公开评论约 185 条（英文约 130、中文约 55），2024-08 至 2026-12；无访谈；缺 Reddit、知乎、京东等；Best Buy 评论均带激励标记",
+    "status": "partial",
+    "scope": "公开评论中的已购用户",
+    "limitations": "运动用户的直接证据只有几条；没有人提到画质或防抖",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-BBR",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-49786248",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-ASMI",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-44329881",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-FRAMING-PREVIEW",
+    "version": 1,
+    "user_segment": "拍摄型眼镜的用户",
+    "scenario_refs": [],
+    "raw_expression": "构图全凭运气，想在手机上看实时取景（转述）",
+    "jtbd": "拍之前知道画面里有什么",
+    "pain": "看不到取景，拍完才知道拍没拍到",
+    "frequency": "个别陈述",
+    "intensity": "未知",
+    "current_solution": "拍完再看；显示款用镜片内取景",
+    "payment_behavior": "无",
+    "sampling": "公开评论约 185 条（英文约 130、中文约 55），2024-08 至 2026-12；无访谈；缺 Reddit、知乎、京东等；Best Buy 评论均带激励标记",
+    "status": "pending",
+    "scope": "公开评论中的已购用户",
+    "limitations": "只有一两条陈述，态度证据",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-ASMI",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-44329881",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-OPEN-EAR-AUDIO",
+    "version": 1,
+    "user_segment": "散步、骑车、做饭的人",
+    "scenario_refs": [],
+    "raw_expression": "扬声器才是离不开的功能（转述）",
+    "jtbd": "听音乐、导航和通话的同时听到周围",
+    "pain": "续航；音量",
+    "frequency": "约 9 条提及",
+    "intensity": "未知",
+    "current_solution": "入耳式或骨传导耳机",
+    "payment_behavior": "为别的功能而买，最后留下来用这个",
+    "sampling": "公开评论约 185 条（英文约 130、中文约 55），2024-08 至 2026-12；无访谈；缺 Reddit、知乎、京东等；Best Buy 评论均带激励标记",
+    "status": "partial",
+    "scope": "公开评论中的已购用户",
+    "limitations": "条数少；一位日记作者后来换回了耳机",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-HN-49249966",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-BBR",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-BILI-A",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-RELIABLE-CONNECTION",
+    "version": 1,
+    "user_segment": "各品牌的已购用户",
+    "scenario_refs": [],
+    "raw_expression": "间歇性连不上；换手机后只能当蓝牙耳机用（转述）",
+    "jtbd": "买来的眼镜每次都能连上并正常工作",
+    "pain": "配对失败、断连、换手机后失效",
+    "frequency": "约 45 条提及，最多的一类",
+    "intensity": "高：发生时产品不可用",
+    "current_solution": "重置、返修、放弃",
+    "payment_behavior": "有人因此表示不买下一代",
+    "sampling": "公开评论约 185 条（英文约 130、中文约 55），2024-08 至 2026-12；无访谈；缺 Reddit、知乎、京东等；Best Buy 评论均带激励标记",
+    "status": "partial",
+    "scope": "公开评论中的已购用户，以小米和 Ray-Ban Meta 为主",
+    "limitations": "应用商店评论区本身偏向这类抱怨，条数不能当比例",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-ASMI",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-ASMETA",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-DURABILITY-SERVICE",
+    "version": 1,
+    "user_segment": "各品牌的已购用户",
+    "scenario_refs": [],
+    "raw_expression": "约 18 个月后失灵，第二副溅水后坏掉（转述）",
+    "jtbd": "眼镜能用上几年，坏了能修",
+    "pain": "铰链和鼻梁断裂、进水、保外维修贵",
+    "frequency": "约 35 条提及",
+    "intensity": "高：涉及重新购买",
+    "current_solution": "重买，或不再买",
+    "payment_behavior": "三例第一副坏后重买；保外检修报价 120 至 210 美元",
+    "sampling": "公开评论约 185 条（英文约 130、中文约 55），2024-08 至 2026-12；无访谈；缺 Reddit、知乎、京东等；Best Buy 评论均带激励标记",
+    "status": "partial",
+    "scope": "公开评论中的已购用户",
+    "limitations": "Trustpilot 偏向纠纷",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-HN-45285263",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-ASMI",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TP",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-OWN-ASSISTANT",
+    "version": 1,
+    "user_segment": "技术人群为主的已购用户",
+    "scenario_refs": [],
+    "raw_expression": "硬件很好、软件没用，改从手机启动别的助手（转述）",
+    "jtbd": "在眼镜上用自己选的助手和平台",
+    "pain": "自带 AI 用得少；平台封闭",
+    "frequency": "约 10 条提及",
+    "intensity": "未知",
+    "current_solution": "用手机上的助手",
+    "payment_behavior": "无",
+    "sampling": "公开评论约 185 条（英文约 130、中文约 55），2024-08 至 2026-12；无访谈；缺 Reddit、知乎、京东等；Best Buy 评论均带激励标记",
+    "status": "pending",
+    "scope": "公开评论中的已购用户",
+    "limitations": "主要来自技术社区，代表性有限；也有满意自带 AI 的反例",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-HN-45142454",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-45285736",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-ASMETA",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-GLANCE-AT-WORK",
+    "version": 1,
+    "user_segment": "演讲者、顾问、常开会的人",
+    "scenario_refs": [],
+    "raw_expression": "提词器是它的独到之处（转述）",
+    "jtbd": "演讲或会议中不引人注意地看稿和要点",
+    "pain": "应用断连；配镜贵且慢",
+    "frequency": "约 9 条提及，全部来自 Even 用户",
+    "intensity": "未知",
+    "current_solution": "电脑、手机、手表",
+    "payment_behavior": "已购买 599 美元的显示款",
+    "sampling": "公开评论约 185 条（英文约 130、中文约 55），2024-08 至 2026-12；无访谈；缺 Reddit、知乎、京东等；Best Buy 评论均带激励标记",
+    "status": "partial",
+    "scope": "Even 用户",
+    "limitations": "单一品牌",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-ASG1",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TP",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   },
+   {
+    "id": "REQ-ACCESSIBILITY",
+    "version": 1,
+    "user_segment": "盲人和低视力者",
+    "scenario_refs": [],
+    "raw_expression": "用它问面前有什么并免手持视频通话（转述）",
+    "jtbd": "看不见时识别环境",
+    "pain": "连接问题",
+    "frequency": "约 7 条提及",
+    "intensity": "高，但人群小",
+    "current_solution": "人工协助服务、手机应用",
+    "payment_behavior": "有人用它替换了原来的服务（第二手转述）",
+    "sampling": "公开评论约 185 条（英文约 130、中文约 55），2024-08 至 2026-12；无访谈；缺 Reddit、知乎、京东等；Best Buy 评论均带激励标记",
+    "status": "partial",
+    "scope": "公开评论中的视障用户",
+    "limitations": "条数很少，其中一条为第二手",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-ASMETA",
+      "version": 1
+     }
+    ],
+    "hypothesis_refs": []
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S05-TOPPAINS",
+    "version": 1,
+    "statement": "[来源] 在读到的约 185 条公开评论里，提到最多的两类问题是连接失败（约 45 条）和硬件故障加售后（约 35 条），都不是画质问题。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-ASMI",
+      "version": 1,
+      "grade": "E2",
+      "reason": "应用商店评论，偏向故障。"
+     },
+     {
+      "evidence_id": "EVD-UR-ASMETA",
+      "version": 1,
+      "grade": "E2",
+      "reason": "应用商店评论。"
+     },
+     {
+      "evidence_id": "EVD-UR-TP",
+      "version": 1,
+      "grade": "E2",
+      "reason": "偏向纠纷的评价平台。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "公开评论中的已购用户，2024-08 至 2026-12",
+    "limitations": "条数不能当比例；缺 Reddit 和中文电商；经自动化工具转述。",
+    "falsifier": "补齐缺失渠道后，画质或防抖成为提及最多的问题。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S05-NOTBEIAN",
+    "version": 1,
+    "statement": "[推导] 用户最不满的地方大部分不是北岸擅长解决的：主要痛点是软件稳定性、结构可靠性和售后，留存最强的功能是开放式听音。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-ASMI",
+      "version": 1,
+      "grade": "E2",
+      "reason": "连接与铰链问题。"
+     },
+     {
+      "evidence_id": "EVD-UR-HN-49249966",
+      "version": 1,
+      "grade": "E2",
+      "reason": "听音是留下来用的功能。"
+     },
+     {
+      "evidence_id": "EVD-UR-BBR",
+      "version": 1,
+      "grade": "E2",
+      "reason": "带激励的评论，同样指向听音。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-UR-HN-49786248",
+      "version": 1,
+      "grade": "E2",
+      "reason": "有运动和飞行用户确实为拍摄而用。"
+     }
+    ],
+    "scope": "公开评论中的已购用户",
+    "limitations": "北岸的能力是任务书里的假设；运动社区没有读到。",
+    "falsifier": "运动用户访谈显示画质、防抖或单段时长是他们放弃用眼镜拍摄的主要原因。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S05-RETENTION",
+    "version": 1,
+    "statement": "[推导] “买了以后是否长期使用”的证据相互冲突：有用了七个月到两年的例子，也有硬件损坏、改回耳机和不买下一代的例子；这份样本无法估计弃用比例。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-BBR",
+      "version": 1,
+      "grade": "E2",
+      "reason": "自述拥有 7 至 9 个月并几乎每天戴。"
+     },
+     {
+      "evidence_id": "EVD-UR-HN-44329881",
+      "version": 1,
+      "grade": "E2",
+      "reason": "两年后仍常戴。"
+     },
+     {
+      "evidence_id": "EVD-UR-BILI-A",
+      "version": 1,
+      "grade": "E2",
+      "reason": "六个月后称其为玩具。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-UR-HN-45285263",
+      "version": 1,
+      "grade": "E2",
+      "reason": "两副都坏了，暂不再买。"
+     }
+    ],
+    "scope": "公开评论中的已购用户",
+    "limitations": "没有任何厂商披露留存；评论作者自我选择。",
+    "falsifier": "厂商披露的活跃或留存数据。",
+    "status": "conflicting"
+   },
+   {
+    "id": "CLM-S05-CAPTUREJOB",
+    "version": 1,
+    "statement": "[推导] “腾不出手时把眼前的事拍下来”是真实存在的用途，眼镜赢在方便而不是画质；没有用户说运动相机拍得不好。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-BBR",
+      "version": 1,
+      "grade": "E2",
+      "reason": "骑车与训犬。"
+     },
+     {
+      "evidence_id": "EVD-UR-HN-49786248",
+      "version": 1,
+      "grade": "E2",
+      "reason": "滑翔机飞行。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "公开评论中的已购用户",
+    "limitations": "约 15 条；没有读到运动社区。",
+    "falsifier": "访谈发现运动用户把画质列为不用眼镜拍摄的首要原因。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S05-SUBSCRIPTION",
+    "version": 1,
+    "statement": "[来源] 读到的材料里没有人说自己为 Meta 或小米的订阅付过费，有人抱怨翻译要另外收费。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-ASG1",
+      "version": 1,
+      "grade": "E2",
+      "reason": "早期用户对付费翻译的抱怨。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "公开评论中的已购用户",
+    "limitations": "没读到不等于不存在。",
+    "falsifier": "厂商披露订阅付费用户数。",
+    "status": "supported"
+   }
+  ]
+ }
+}

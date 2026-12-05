@@ -1,0 +1,260 @@
+{
+ "task_id": "S02-RESULT",
+ "expected_revision": 6,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-02",
+    "version": 1,
+    "stage": "stage-02",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-AIMEETINGNOTES",
+      "version": 1
+     },
+     {
+      "id": "SEG-STANDALONE",
+      "version": 1
+     },
+     {
+      "id": "SEG-PLATFORM",
+      "version": 1
+     },
+     {
+      "id": "SEG-VERTICAL",
+      "version": 1
+     },
+     {
+      "id": "CO-OTTER",
+      "version": 1
+     },
+     {
+      "id": "CO-FIREFLIES",
+      "version": 1
+     },
+     {
+      "id": "CO-GRANOLA",
+      "version": 1
+     },
+     {
+      "id": "CO-GONG",
+      "version": 1
+     },
+     {
+      "id": "CO-TENCENT",
+      "version": 1
+     },
+     {
+      "id": "CO-DINGTALK",
+      "version": 1
+     },
+     {
+      "id": "CO-FEISHU",
+      "version": 1
+     },
+     {
+      "id": "CO-IFLYTEK",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-100M",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-2025",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-SUIT",
+      "version": 1
+     },
+     {
+      "id": "EVD-FIREFLIES-1B",
+      "version": 1
+     },
+     {
+      "id": "EVD-FIREFLIES-BIPA",
+      "version": 1
+     },
+     {
+      "id": "EVD-GRANOLA-C",
+      "version": 1
+     },
+     {
+      "id": "EVD-FATHOM-SH",
+      "version": 1
+     },
+     {
+      "id": "EVD-GONG-300M",
+      "version": 1
+     },
+     {
+      "id": "EVD-ZOOM-AIC",
+      "version": 1
+     },
+     {
+      "id": "EVD-GOOGLE-BUNDLE",
+      "version": 1
+     },
+     {
+      "id": "EVD-TEAMS-PREMIUM",
+      "version": 1
+     },
+     {
+      "id": "EVD-MS-BOTBLOCK",
+      "version": 1
+     },
+     {
+      "id": "EVD-STANFORD-BOTS",
+      "version": 1
+     },
+     {
+      "id": "EVD-TXMEETING-AI",
+      "version": 1
+     },
+     {
+      "id": "EVD-TXMEETING-PAID",
+      "version": 1
+     },
+     {
+      "id": "EVD-DT-USERS",
+      "version": 1
+     },
+     {
+      "id": "EVD-DT-AI1",
+      "version": 1
+     },
+     {
+      "id": "EVD-WEWORK-ORG",
+      "version": 1
+     },
+     {
+      "id": "EVD-FEISHU-ARR",
+      "version": 1
+     },
+     {
+      "id": "EVD-FEISHU-MIAOJI",
+      "version": 1
+     },
+     {
+      "id": "EVD-FEISHU-APPSTORE",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFLY-100M",
+      "version": 1
+     },
+     {
+      "id": "EVD-TINGWU-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-VOLC-ASR",
+      "version": 1
+     },
+     {
+      "id": "EVD-DEEPSEEK-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-MEGAVIEW",
+      "version": 1
+     },
+     {
+      "id": "EVD-RECURRENT",
+      "version": 1
+     },
+     {
+      "id": "EVD-MOKA-EVA",
+      "version": 1
+     },
+     {
+      "id": "FACT-OTTER-ARR",
+      "version": 1
+     },
+     {
+      "id": "FACT-OTTER-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-GONG-ARR",
+      "version": 1
+     },
+     {
+      "id": "FACT-TX-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-DT-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-DT-PAYING",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-CN",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-BUNDLE-FIRST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-OVERSEAS-PAYS",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-BUNDLE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-CNSCALE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-COST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-VERTICAL",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-BOTRISK",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "PEST",
+     "市场规模与口径",
+     "生命周期",
+     "产业链与价值链",
+     "竞争与壁垒",
+     "趋势与风险"
+    ],
+    "artifacts": [
+     "deliverables/stage-02/report.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "没有使用研究机构的估算；国内没有任何纪要功能的使用量或收入披露；国内平台当前的价格页没有取到；海外数字都是公司口径，没有审计；部分事实只见搜索摘要；国内对会议机器人和录音同意的规则没有查。评审为模型自评，没有人工评审。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-04"
+   }
+  ]
+ }
+}

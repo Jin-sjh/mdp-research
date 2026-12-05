@@ -1,0 +1,27 @@
+{"id": "IND-AIMEETINGNOTES", "version": 1, "type": "industry", "name": "AI 会议纪要软件", "attributes": {"definition": "把会议录音转成文字，并用大模型生成总结、待办和可检索记录的软件；含独立产品、会议平台内置和办公套件内置三种形态", "excluded": ["医疗病历、司法笔录等需要行业资质的场景", "AI 录音硬件、纯语音转文字工具、客服质检系统（作为相邻品类）"], "geography": "重点中国大陆，海外作为参照", "as_of": "2026-12-04", "horizon": "2023-2028"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-STANDALONE", "version": 1, "type": "segment", "name": "独立的会议纪要产品", "attributes": {"basis": "形态", "parent": "IND-AIMEETINGNOTES"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-PLATFORM", "version": 1, "type": "segment", "name": "会议平台和办公套件内置的纪要功能", "attributes": {"basis": "形态", "parent": "IND-AIMEETINGNOTES"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-VERTICAL", "version": 1, "type": "segment", "name": "面向某个行业的会话记录工具（销售、招聘、调研访谈等）", "attributes": {"basis": "形态", "parent": "IND-AIMEETINGNOTES"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "CO-OTTER", "version": 1, "type": "company", "name": "Otter.ai", "attributes": {"role": "独立产品"}, "evidence_refs": [{"id": "EVD-OTTER-100M", "version": 1}]}
+{"id": "CO-FIREFLIES", "version": 1, "type": "company", "name": "Fireflies.ai", "attributes": {"role": "独立产品"}, "evidence_refs": [{"id": "EVD-FIREFLIES-1B", "version": 1}]}
+{"id": "CO-GRANOLA", "version": 1, "type": "company", "name": "Granola", "attributes": {"role": "独立产品"}, "evidence_refs": [{"id": "EVD-GRANOLA-C", "version": 1}]}
+{"id": "CO-GONG", "version": 1, "type": "company", "name": "Gong", "attributes": {"role": "销售行业工具"}, "evidence_refs": [{"id": "EVD-GONG-300M", "version": 1}]}
+{"id": "CO-TENCENT", "version": 1, "type": "company", "name": "腾讯（腾讯会议）", "attributes": {"role": "会议平台"}, "evidence_refs": [{"id": "EVD-TXMEETING-AI", "version": 1}]}
+{"id": "CO-DINGTALK", "version": 1, "type": "company", "name": "钉钉（阿里巴巴）", "attributes": {"role": "办公套件"}, "evidence_refs": [{"id": "EVD-DT-USERS", "version": 1}]}
+{"id": "CO-FEISHU", "version": 1, "type": "company", "name": "飞书（字节跳动）", "attributes": {"role": "办公套件"}, "evidence_refs": [{"id": "EVD-FEISHU-ARR", "version": 1}]}
+{"id": "CO-IFLYTEK", "version": 1, "type": "company", "name": "科大讯飞（讯飞听见）", "attributes": {"role": "独立产品"}, "evidence_refs": [{"id": "EVD-IFLY-100M", "version": 1}]}
+{"id": "SEG-GENERAL", "version": 1, "type": "segment", "name": "所有开会的中小团队（通用）", "attributes": {"basis": "客群", "parent": "IND-AIMEETINGNOTES", "status": "排除"}, "evidence_refs": [{"id": "EVD-TXMEETING-AI", "version": 1}, {"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-SALES", "version": 1, "type": "segment", "name": "中小企业的销售和客户成功团队：客户拜访、电话和线上会", "attributes": {"basis": "客群", "parent": "IND-AIMEETINGNOTES", "status": "首选假设"}, "evidence_refs": [{"id": "EVD-GONG-300M", "version": 1}, {"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-RESEARCH", "version": 1, "type": "segment", "name": "咨询、调研和用户研究团队：访谈转写和整理", "attributes": {"basis": "客群", "parent": "IND-AIMEETINGNOTES", "status": "备选"}, "evidence_refs": [{"id": "EVD-ECON-CENSUS-4", "version": 1}, {"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-HR", "version": 1, "type": "segment", "name": "招聘和人力团队：面试纪要", "attributes": {"basis": "客群", "parent": "IND-AIMEETINGNOTES", "status": "备选"}, "evidence_refs": [{"id": "EVD-HR-2025", "version": 1}, {"id": "EVD-MOKA-EVA", "version": 1}]}
+{"id": "SEG-CROSSBORDER", "version": 1, "type": "segment", "name": "出海和跨境团队：中英混说、跨时区", "attributes": {"basis": "客群", "parent": "IND-AIMEETINGNOTES", "status": "备选"}, "evidence_refs": [{"id": "EVD-CROSSBORDER", "version": 1}, {"id": "EVD-ODI-2024", "version": 1}]}
+{"id": "SEG-EDU", "version": 1, "type": "segment", "name": "教育培训：课堂和内训", "attributes": {"basis": "客群", "parent": "IND-AIMEETINGNOTES", "status": "排除"}, "evidence_refs": [{"id": "EVD-ECON-CENSUS-2", "version": 1}]}
+{"id": "SEG-GOV-PRIVATE", "version": 1, "type": "segment", "name": "政企和大客户私有部署", "attributes": {"basis": "客群", "parent": "IND-AIMEETINGNOTES", "status": "排除"}, "evidence_refs": [{"id": "EVD-IFLY-100M", "version": 1}, {"id": "EVD-BRIEF", "version": 1}]}
+{"id": "PROD-FEISHU-MIAOJI", "version": 1, "type": "product", "name": "飞书妙记 / 智能会议纪要", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-TX-MEETING-AI", "version": 1, "type": "product", "name": "腾讯会议 AI 纪要", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-DT-TINGJI", "version": 1, "type": "product", "name": "钉钉 AI 听记", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-IFLY-TINGJIAN", "version": 1, "type": "product", "name": "讯飞听见", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-TINGWU", "version": 1, "type": "product", "name": "通义听悟", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-OTTER", "version": 1, "type": "product", "name": "Otter.ai", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-GRANOLA", "version": 1, "type": "product", "name": "Granola", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-FATHOM", "version": 1, "type": "product", "name": "Fathom", "attributes": {}, "evidence_refs": []}

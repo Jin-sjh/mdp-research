@@ -1,0 +1,59 @@
+{
+ "task_id": "S01-RESULT",
+ "expected_revision": 2,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-01",
+    "version": 1,
+    "stage": "stage-01",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-AIMEETINGNOTES",
+      "version": 1
+     },
+     {
+      "id": "SEG-STANDALONE",
+      "version": 1
+     },
+     {
+      "id": "SEG-PLATFORM",
+      "version": 1
+     },
+     {
+      "id": "SEG-VERTICAL",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-BUNDLE-FIRST",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "行业定义",
+     "纳入与排除",
+     "地区与时间",
+     "研究问题",
+     "关联领域"
+    ],
+    "artifacts": [
+     "deliverables/stage-01/report.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "口径由本研究设定，没有引用外部分类；平台内置功能是否计入规模按付费意愿单独处理；栈桥的画像和约束全部是任务书假设；标注待核实的内容尚未查证。评审为模型自评，没有人工评审。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-04"
+   }
+  ]
+ }
+}

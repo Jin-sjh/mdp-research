@@ -1,0 +1,73 @@
+{
+ "task_id": "S02-REV1",
+ "expected_revision": 39,
+ "tables": {
+  "evidence": [
+   {
+    "id": "EVD-EL-FY25",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "EssilorLuxottica Q4 and FY 2025 results (press release)",
+    "publisher": "EssilorLuxottica",
+    "url": "https://www.essilorluxottica.com/cap/content/283060/?_iframe=true",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "与 Meta 合作的 AI 眼镜 2025 全年售出超过 700 万副，含 Ray-Ban Meta 和 Oakley Meta；没有与 2024 年比较；“售出”未定义",
+    "published_at": "2026-02-11",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "el-fy25"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S02-CONCENTRATION",
+    "version": 2,
+    "statement": "[推导] 有公司披露支持的 2025 年销量中，Meta 系约占 95%；这个品类的规模目前主要由一家平台公司加一个眼镜集团撑起来。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-EL-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-UNITS25",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-EL-7M",
+      "version": 1,
+      "grade": "E2",
+      "reason": "新闻报道的公司披露，一手文件未能打开。"
+     },
+     {
+      "evidence_id": "EVD-ROKID-300K",
+      "version": 1,
+      "grade": "E2",
+      "reason": "公司负责人陈述，未经审计。"
+     },
+     {
+      "evidence_id": "EVD-EL-FY25",
+      "version": 1,
+      "grade": "E4",
+      "reason": "公司业绩公告原文：含 Ray-Ban Meta 和 Oakley Meta，全年超过 700 万副。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-RAYNEO-D11",
+      "version": 1,
+      "grade": "E2",
+      "reason": "雷鸟自述累计出货超 100 万台，但含范围外的观影眼镜。"
+     }
+    ],
+    "scope": "全球，2025 年",
+    "limitations": "未披露销量的品牌没有计入分母。2026-12-05 修订：700 万副的口径按公司公告核对为 Ray-Ban Meta 与 Oakley Meta 合计，写作“仅 Ray-Ban Meta”的报道是转引改了口径；“售出”是渠道出货还是终端销售，公告没有定义。公告没有给 2024 年台数，原行业报告里“2025 年是上年的三倍多”的增速不成立，已删除。",
+    "falsifier": "小米、阿里或华为披露年销量达到百万级。",
+    "status": "supported"
+   }
+  ]
+ }
+}
