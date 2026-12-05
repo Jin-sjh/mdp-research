@@ -1,6 +1,7 @@
 """Build the static showcase site (case gallery plus one replay page per case). Layout only.
 
-Reads showcase/cases.json and each case's workspace records and deliverables (quick-mode cases
+Reads showcase/cases.json, showcase/references.json (public professional reports: metadata,
+link and verbatim table of contents only, no report text) and each case's workspace records and deliverables (quick-mode cases
 have no workspace, only deliverables/report.md); it never writes a conclusion. Every sentence on a replay page comes from a record or a deliverable file.
 Usage: python scripts/build_showcase_site.py  ->  showcase/site/
 """
@@ -82,6 +83,13 @@ a.card:hover{border-color:var(--accent);text-decoration:none}
 article.doc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 28px 28px}
 article.doc table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
 article.doc th,article.doc td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
+.module{margin-top:44px}.module>h2{margin-top:0}
+.refs{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.ref{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.ref .scope{font-size:14px}.ref .caveat{font-size:13px;color:var(--warn);background:var(--warn-bg);border-radius:8px;padding:4px 8px}
+.ref details{font-size:14px}.ref summary{cursor:pointer;color:var(--accent)}
+.ref ol{margin:6px 0 0;padding-left:0;list-style:none}.ref ol ol{padding-left:18px;list-style:disc;color:var(--muted)}
+.group{margin:22px 0 10px;font-size:16px;font-weight:600}
 article.doc blockquote{margin:0;padding:2px 14px;border-left:3px solid var(--line);color:var(--muted)}
 """
 
@@ -222,11 +230,11 @@ def case_page(case: dict, data: dict) -> str:
             docs.append(f'<a href="{up}/deliverables/{name}">{esc(title)}</a>')
     if (d / "benchmark.md").is_file():
         if _md:
-            (out / "benchmark.html").write_text(doc_page(case, d / "benchmark.md", "与机构材料的对比"),
+            (out / "benchmark.html").write_text(doc_page(case, d / "benchmark.md", "与机构数字的对照"),
                                                 encoding="utf-8", newline="\n")
-            docs.append('<a href="benchmark.html">与机构材料的对比</a>')
+            docs.append('<a href="benchmark.html">与机构数字的对照</a>')
         else:
-            docs.append(f'<a href="{up}/benchmark.md">与机构材料的对比</a>')
+            docs.append(f'<a href="{up}/benchmark.md">与机构数字的对照</a>')
     for name, title in (("competitors.xlsx", "竞品对比表（Excel）"), ("opportunities.xlsx", "机会评分表（Excel）")):
         if (d / "deliverables" / name).is_file():
             docs.append(f'<a href="{up}/deliverables/{name}">{esc(title)}</a>')
@@ -303,7 +311,47 @@ def quick_case_page(case: dict, data: dict) -> str:
     return page(f'{case["title"]} · 案例', body, depth=1)
 
 
-def gallery(cases: list[dict], built: dict[str, dict]) -> str:
+def toc_html(items: list[dict]) -> str:
+    out, open_sub = [], False
+    for it in items:
+        if it["level"] == 1:
+            if open_sub:
+                out.append("</ol></li>")
+                open_sub = False
+            elif out:
+                out.append("</li>")
+            out.append(f"<li>{esc(it['title'])}")
+        else:
+            if not open_sub:
+                out.append("<ol>")
+                open_sub = True
+            out.append(f"<li>{esc(it['title'])}</li>")
+    if open_sub:
+        out.append("</ol>")
+    if out:
+        out.append("</li>")
+    return f"<ol>{''.join(out)}</ol>"
+
+
+def references(refs: dict) -> str:
+    """The professional-reports module: metadata, link and verbatim contents only."""
+    groups = []
+    for g in refs["groups"]:
+        cards = []
+        for r in g["reports"]:
+            meta = " · ".join(x for x in (r["publisher"], r["date"], f'{r["pages"]} 页' if r.get("pages") else "") if x)
+            caveat = f'<div class="caveat">{esc(r["caveat"])}</div>' if r.get("caveat") else ""
+            toc = (f'<details><summary>章节目录</summary>{toc_html(r["toc"])}</details>' if r.get("toc") else "")
+            cards.append(f'<div class="ref"><span class="pill mute">{esc(meta)}</span><div class="title">'
+                         f'<a href="{esc(r["url"])}" rel="noopener">{esc(r["title"])}</a></div>'
+                         f'<div class="scope">{esc(r["scope"])}</div>{caveat}{toc}'
+                         f'<div class="meta">检索 {esc(r["retrieved"])} · {esc(r["access"])}</div></div>')
+        groups.append(f'<div class="group">{esc(g["industry"])}</div><div class="refs">{"".join(cards)}</div>')
+    return (f'<section class="module"><h2>专业报告</h2><div class="sub">{esc(refs["intro"])}</div>'
+            f'{"".join(groups)}</section>')
+
+
+def gallery(cases: list[dict], built: dict[str, dict], refs: dict | None = None) -> str:
     cards = []
     for c in cases:
         data = built.get(c["slug"])
@@ -325,17 +373,19 @@ def gallery(cases: list[dict], built: dict[str, dict]) -> str:
                          f'<div class="q">{esc(c["question"])}</div></div></div>')
     filters = "".join(f'<button data-k="{k}">{v}</button>' for k, v in KINDS.items())
     body = f"""
-<h1>案例</h1>
-<div class="sub">真实市场、真实竞品、真实公开评论；入场公司虚构。每个案例都由技能实际跑出来，人只调整版式。</div>
+<h1>案例与专业报告</h1>
 <div class="notice">{esc(NOTICE)}</div>
+<section class="module"><h2>我们的报告</h2>
+<div class="sub">真实市场、真实竞品、真实公开评论；入场公司虚构。每个案例都由技能实际跑出来，人只调整版式。</div>
 <div class="filters"><button class="on" data-k="all">全部</button>{filters}</div>
-<div class="grid">{"".join(cards)}</div>
+<div class="grid">{"".join(cards)}</div></section>
+{references(refs) if refs else ""}
 <script>
 document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{{
 document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
 document.querySelectorAll('.grid .card').forEach(c=>c.style.display=(b.dataset.k==='all'||c.dataset.kind===b.dataset.k)?'':'none');}});
 </script>"""
-    return page("案例", body)
+    return page("案例与专业报告", body)
 
 
 def main() -> None:
@@ -355,7 +405,9 @@ def main() -> None:
             (SITE / c["slug"]).mkdir()
             (SITE / c["slug"] / "index.html").write_text(quick_case_page(c, data), encoding="utf-8", newline="\n")
             built[c["slug"]] = data
-    (SITE / "index.html").write_text(gallery(cases, built), encoding="utf-8", newline="\n")
+    ref_path = SHOW / "references.json"
+    refs = json.loads(ref_path.read_text(encoding="utf-8")) if ref_path.is_file() else None
+    (SITE / "index.html").write_text(gallery(cases, built, refs), encoding="utf-8", newline="\n")
     print(sorted(str(p.relative_to(SITE)) for p in SITE.rglob("*.html")))
 
 

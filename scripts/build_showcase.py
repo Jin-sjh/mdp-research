@@ -74,7 +74,7 @@ def main(case: Path) -> None:
         parts.append(demote(summary.read_text(encoding="utf-8"), "结论（一页决策摘要）"))
     parts += join(ws, SECTIONS + GATE)
     if bench.is_file():
-        parts.append(demote(bench.read_text(encoding="utf-8"), "与公开专业材料的对比"))
+        parts.append(demote(bench.read_text(encoding="utf-8"), "与研究机构公开数字的对照"))
     parts.append(sources(ws))
     (out / "full-report.md").write_text("\n".join(parts), encoding="utf-8", newline="\n")
     gate = join(ws, GATE)
