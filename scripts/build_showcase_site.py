@@ -52,6 +52,7 @@ h1{font-size:28px;font-weight:600;margin:0 0 6px}h2{font-size:19px;font-weight:6
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;color:inherit}
 a.card:hover{border-color:var(--accent);text-decoration:none}
 .thumb{height:170px;background:var(--line) center top/cover no-repeat}
+.thumb.art{width:100%;object-fit:cover;display:block}
 .thumb.empty{display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px}
 .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
 .title{font-size:17px;font-weight:600}.q{font-size:14px}.meta{font-size:12px;color:var(--muted);margin-top:auto}
@@ -351,17 +352,25 @@ def references(refs: dict) -> str:
             f'{"".join(groups)}</section>')
 
 
+def art(slug: str) -> str:
+    """Card illustration from showcase/assets/<slug>.svg (drawn for this site, no third-party images)."""
+    if (SHOW / "assets" / f"{slug}.svg").is_file():
+        return f'<img class="thumb art" src="assets/{slug}.svg" alt="">'
+    return ""
+
+
 def gallery(cases: list[dict], built: dict[str, dict], refs: dict | None = None) -> str:
     cards = []
     for c in cases:
         data = built.get(c["slug"])
         if data and data.get("quick"):
+            thumb = art(c["slug"]) or '<div class="thumb empty">快速模式 · 单份报告</div>'
             cards.append(f'<a class="card" data-kind="{c["kind"]}" href="{c["slug"]}/index.html">'
-                         f'<div class="thumb empty">快速模式 · 单份报告</div><div class="body">'
+                         f'{thumb}<div class="body">'
                          f'<span class="pill">{esc(KINDS[c["kind"]])} · {esc(c["depth"])}</span><div class="title">{esc(c["title"])}</div>'
                          f'<div class="q">{esc(c["question"])}</div><div class="meta">{data["sources"]} 条来源</div></div></a>')
         elif data:
-            thumb = (f'<div class="thumb" style="background-image:url(../{c["slug"]}/deliverables/dashboard.png)"></div>'
+            thumb = art(c["slug"]) or (f'<div class="thumb" style="background-image:url(../{c["slug"]}/deliverables/dashboard.png)"></div>'
                      if (data["dir"] / "deliverables" / "dashboard.png").is_file() else '<div class="thumb empty">无截图</div>')
             meta = f'{sum(v["status"] == "completed" for v in data["state"]["nodes"].values())} 个阶段 · {data["sources"]} 条来源'
             cards.append(f'<a class="card" data-kind="{c["kind"]}" href="{c["slug"]}/index.html">{thumb}<div class="body">'
@@ -393,6 +402,8 @@ def main() -> None:
     if SITE.exists():
         shutil.rmtree(SITE)
     SITE.mkdir()
+    if (SHOW / "assets").is_dir():
+        shutil.copytree(SHOW / "assets", SITE / "assets")
     (SITE / "site.css").write_text(CSS.strip() + "\n", encoding="utf-8", newline="\n")
     built = {}
     for c in cases:

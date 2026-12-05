@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c2620f"/><stop offset="1" stop-color="#f6c48a"/></linearGradient></defs>
+<rect width="640" height="340" fill="url(#g)"/>
+<circle cx="560" cy="40" r="120" fill="#fff" opacity=".18"/><circle cx="70" cy="320" r="90" fill="#fff" opacity=".14"/>
+<rect x="170" y="60" width="230" height="240" rx="18" fill="#fff"/>
+<g fill="#e9b07a"><rect x="200" y="96" width="120" height="14" rx="7"/></g>
+<g fill="#d9d4cc"><rect x="200" y="132" width="170" height="10" rx="5"/><rect x="200" y="156" width="150" height="10" rx="5"/><rect x="200" y="180" width="160" height="10" rx="5"/></g>
+<g fill="#c2620f"><rect x="200" y="214" width="14" height="14" rx="3"/><rect x="200" y="244" width="14" height="14" rx="3"/></g>
+<g fill="#d9d4cc"><rect x="226" y="216" width="130" height="10" rx="5"/><rect x="226" y="246" width="110" height="10" rx="5"/></g>
+<path d="M420 120 h120 a16 16 0 0 1 16 16 v44 a16 16 0 0 1 -16 16 h-84 l-24 22 v-22 h-12 a16 16 0 0 1 -16 -16 v-44 a16 16 0 0 1 16 -16z" fill="#fff" opacity=".9"/>
+<g fill="#c2620f"><circle cx="458" cy="158" r="7"/><circle cx="482" cy="158" r="7"/><circle cx="506" cy="158" r="7"/></g>
+<path d="M560 64 L564 76 L576 80 L564 84 L560 96 L556 84 L544 80 L556 76Z" fill="#fff"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6d12"/><stop offset="1" stop-color="#ecd27a"/></linearGradient></defs>
+<rect width="640" height="340" fill="url(#g)"/>
+<circle cx="560" cy="40" r="120" fill="#fff" opacity=".18"/><circle cx="70" cy="320" r="90" fill="#fff" opacity=".14"/>
+<circle cx="300" cy="180" r="140" fill="#fff" opacity=".28"/><circle cx="300" cy="210" r="98" fill="#fff" opacity=".45"/><circle cx="300" cy="245" r="52" fill="#fff"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="700" text-anchor="middle"><text x="300" y="80" font-size="26" fill="#fff">TAM</text><text x="300" y="150" font-size="24" fill="#5c4708">SAM</text><text x="300" y="254" font-size="24" fill="#8a6d12">SOM</text></g>
+</svg>
