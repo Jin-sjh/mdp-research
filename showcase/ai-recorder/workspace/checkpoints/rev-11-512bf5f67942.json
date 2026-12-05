@@ -1,0 +1,101 @@
+{
+  "project_id": "MDP-SHOWCASE-RECORDER",
+  "revision": 11,
+  "snapshot_hash": "512bf5f6794259dee039c0ef788ce5b0b719de3ea852b9b56b7b9b6a10fb93c5",
+  "state": {
+    "schema_version": "1.0",
+    "project_id": "MDP-SHOWCASE-RECORDER",
+    "workflow": "full-research",
+    "revision": 11,
+    "merged_tasks": {
+      "S01-SCOPE": "dfb96acff3f2c8816b8af591a73eb647e80d3941546daac6f2f18d3926cfd5c4",
+      "S01-RESULT": "fe8c206eb3166fc35b3e9573fe4669acdd911b7616414c527b12077c73b41e72",
+      "S02-INDUSTRY": "526de6660e4a1f312f01650a7817cb29a3d281e76d235b818ab24ff3d793434c",
+      "S02-RESULT": "910f3a2c0b30ddae846a65bb2bfee5d814da6334c7d0d5974a3f9ee1742a866a",
+      "S03-SEGMENT": "42bc68717c7674608d7fc6b9afb879514b7a765a2ef2e162d3f2aa125438352e",
+      "S03-RESULT": "b99981e349c17be8b640c803b8f184198aad11ccdbb066ce149bdf39a69638e3"
+    },
+    "feedback": [],
+    "nodes": {
+      "stage-01": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T08:38:48.832645+00:00",
+        "input_refs": {},
+        "output_hash": "cedc2f03686e227a7ba764aa2d7bdc946601e36d1d920f8f222300de04f80d7c",
+        "config_hash": "9c885c1af9289e787e3eb1db94ef49cacefa6ccf4a5d0a8e77fd3597f56635e1"
+      },
+      "stage-02": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T08:46:51.818987+00:00",
+        "input_refs": {
+          "stage-01": "cedc2f03686e227a7ba764aa2d7bdc946601e36d1d920f8f222300de04f80d7c"
+        },
+        "output_hash": "aa6533ffd48a1ed1ac3a9f96cd2cc65477dd2d82cf782e9fa69ea6693a658ac1",
+        "config_hash": "9c885c1af9289e787e3eb1db94ef49cacefa6ccf4a5d0a8e77fd3597f56635e1"
+      },
+      "stage-03": {
+        "status": "running",
+        "attempts": 1,
+        "blockers": [],
+        "updated_at": "2026-12-04T08:48:06.919512+00:00",
+        "input_refs": {
+          "stage-02": "aa6533ffd48a1ed1ac3a9f96cd2cc65477dd2d82cf782e9fa69ea6693a658ac1"
+        }
+      },
+      "stage-04": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-05": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-06": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-07": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-08": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-01": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-09": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-02": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      }
+    }
+  },
+  "created_at": "2026-12-04T08:48:10.363290+00:00",
+  "note": "Manifest only; research originals must be backed up separately."
+}

@@ -1,0 +1,21 @@
+{"id": "IND-AIRECORDER", "version": 1, "type": "industry", "name": "消费级 AI 录音硬件", "attributes": {"definition": "以录音、语音转写和 AI 总结为主要用途的独立消费电子设备，配套手机应用和云端服务，通常以硬件加订阅收费；含卡片式、挂件式和带 AI 转写的录音笔", "excluded": ["专业采访录音机、纯录音不转写的录音笔", "司法取证、通话合规录音设备", "会议纪要软件、手机录音、带录音的耳机和眼镜（作为替代品）"], "geography": "全球，重点美国与中国大陆", "as_of": "2026-12-04", "horizon": "2023-2028"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-CARD", "version": 1, "type": "segment", "name": "录音卡片（贴手机背面，可录通话）", "attributes": {"basis": "形态", "parent": "IND-AIRECORDER"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-PIN", "version": 1, "type": "segment", "name": "录音挂件（佩戴，随时或整天录音）", "attributes": {"basis": "形态", "parent": "IND-AIRECORDER"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-PEN", "version": 1, "type": "segment", "name": "带 AI 转写的录音笔", "attributes": {"basis": "形态", "parent": "IND-AIRECORDER"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "CO-PLAUD", "version": 1, "type": "company", "name": "Plaud", "attributes": {"role": "品牌"}, "evidence_refs": [{"id": "EVD-PLAUD-TC-2M", "version": 1}]}
+{"id": "CO-DINGTALK", "version": 1, "type": "company", "name": "钉钉 / 千问办公（阿里巴巴）", "attributes": {"role": "平台型品牌"}, "evidence_refs": [{"id": "EVD-A1-LAUNCH", "version": 1}]}
+{"id": "CO-IFLYTEK", "version": 1, "type": "company", "name": "科大讯飞", "attributes": {"role": "品牌"}, "evidence_refs": [{"id": "EVD-IFLY-FY25", "version": 1}]}
+{"id": "CO-LIMITLESS", "version": 1, "type": "company", "name": "Limitless（已被 Meta 收购）", "attributes": {"role": "品牌，已停售"}, "evidence_refs": [{"id": "EVD-LIMITLESS-META", "version": 1}]}
+{"id": "CO-BEE", "version": 1, "type": "company", "name": "Bee（亚马逊）", "attributes": {"role": "品牌"}, "evidence_refs": [{"id": "EVD-BEE-2026", "version": 1}]}
+{"id": "SEG-OVERSEAS-PRO", "version": 1, "type": "segment", "name": "海外线上的职场个人：通话加面对面会议", "attributes": {"basis": "地区渠道与场景", "parent": "IND-AIRECORDER", "status": "首选假设"}, "evidence_refs": [{"id": "EVD-PLAUD-TC-2M", "version": 1}, {"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-CN-OFFICE", "version": 1, "type": "segment", "name": "国内企业职员（钉钉、飞书用户）", "attributes": {"basis": "地区渠道与场景", "parent": "IND-AIRECORDER", "status": "排除"}, "evidence_refs": [{"id": "EVD-A1-LAUNCH", "version": 1}]}
+{"id": "SEG-MEETING-ROOM", "version": 1, "type": "segment", "name": "多人会议室和远场拾音", "attributes": {"basis": "场景", "parent": "IND-AIRECORDER", "status": "备选"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-LIFELOG", "version": 1, "type": "segment", "name": "全天记录挂件", "attributes": {"basis": "场景", "parent": "IND-AIRECORDER", "status": "排除"}, "evidence_refs": [{"id": "EVD-LIMITLESS-META", "version": 1}]}
+{"id": "SEG-STUDENT", "version": 1, "type": "segment", "name": "课堂和学习", "attributes": {"basis": "场景", "parent": "IND-AIRECORDER", "status": "排除"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "PROD-PLAUD-NOTE-PRO", "version": 1, "type": "product", "name": "Plaud Note Pro", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-PLAUD-NOTEPIN-S", "version": 1, "type": "product", "name": "Plaud NotePin S", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-DINGTALK-A1", "version": 1, "type": "product", "name": "DingTalk A1", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-IFLYTEK-AI-RECORDING-CARD", "version": 1, "type": "product", "name": "iFlytek AI Recording Card", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-SOUNDCORE-WORK", "version": 1, "type": "product", "name": "Soundcore Work", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-BEE-ECLIPSE", "version": 1, "type": "product", "name": "Bee Eclipse", "attributes": {}, "evidence_refs": []}
+{"id": "PROD-OMI", "version": 1, "type": "product", "name": "Omi", "attributes": {}, "evidence_refs": []}

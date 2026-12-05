@@ -1,0 +1,20 @@
+{"id": "IND-SMARTRING", "version": 1, "type": "industry", "name": "消费级健康智能戒指", "attributes": {"definition": "戴在手指上、内置光学心率等传感器、通过手机应用给出睡眠、恢复、活动或生理周期等健康指标的消费电子产品", "excluded": ["只做支付或门禁的戒指", "纯手势控制器、录音或 AI 笔记戒指", "需要处方或只在医疗机构使用的指环式监测设备", "手表、手环、无屏腕带（作为替代品）"], "geography": "全球，重点美国、中国大陆与印度", "as_of": "2026-12-04", "horizon": "2023-2028"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-SUBSCRIPTION", "version": 1, "type": "segment", "name": "收订阅费的健康戒指", "attributes": {"basis": "收费方式", "parent": "IND-SMARTRING"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-NOSUB", "version": 1, "type": "segment", "name": "不收订阅费的健康戒指", "attributes": {"basis": "收费方式", "parent": "IND-SMARTRING"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "CO-OURA", "version": 1, "type": "company", "name": "Oura", "attributes": {"role": "品牌"}, "evidence_refs": [{"id": "EVD-OURA-S1-TC", "version": 1}]}
+{"id": "CO-ULTRAHUMAN", "version": 1, "type": "company", "name": "Ultrahuman", "attributes": {"role": "品牌"}, "evidence_refs": [{"id": "EVD-UH-FY25", "version": 1}]}
+{"id": "CO-RINGCONN", "version": 1, "type": "company", "name": "RingConn（玖治科技）", "attributes": {"role": "品牌"}, "evidence_refs": [{"id": "EVD-RC-800K", "version": 1}]}
+{"id": "CO-SAMSUNG", "version": 1, "type": "company", "name": "三星电子（Galaxy Ring）", "attributes": {"role": "品牌"}, "evidence_refs": [{"id": "EVD-OURA-LICENSE", "version": 1}]}
+{"id": "CO-MOVANO", "version": 1, "type": "company", "name": "Movano Health（Evie）", "attributes": {"role": "品牌，已退出"}, "evidence_refs": [{"id": "EVD-MOVANO-FY25", "version": 1}]}
+{"id": "SEG-GENERAL", "version": 1, "type": "segment", "name": "A 综合健康与睡眠追踪", "attributes": {"recommended": false, "fit": "低", "basis": "购买理由", "parent": "IND-SMARTRING"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-WOMEN", "version": 1, "type": "segment", "name": "B 女性周期、备孕与围绝经期", "attributes": {"recommended": false, "fit": "中低", "basis": "购买理由", "parent": "IND-SMARTRING"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-SHIFT", "version": 1, "type": "segment", "name": "C 轮班与夜班人群", "attributes": {"recommended": true, "fit": "中高", "basis": "购买理由", "parent": "IND-SMARTRING"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-TRAINING", "version": 1, "type": "segment", "name": "D 运动训练与恢复", "attributes": {"recommended": false, "fit": "低", "basis": "购买理由", "parent": "IND-SMARTRING"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-SCREENING", "version": 1, "type": "segment", "name": "E 慢病风险筛查", "attributes": {"recommended": false, "fit": "排除", "basis": "购买理由", "parent": "IND-SMARTRING"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "SEG-VALUE", "version": 1, "type": "segment", "name": "F 不愿付订阅费的价格敏感者", "attributes": {"recommended": false, "fit": "低", "basis": "购买理由", "parent": "IND-SMARTRING"}, "evidence_refs": [{"id": "EVD-BRIEF", "version": 1}]}
+{"id": "PROD-OURA-RING-5", "version": 1, "type": "product", "name": "Oura Ring 5", "attributes": {"extensions": ["hardware", "software", "wearable", "subscription"]}, "evidence_refs": []}
+{"id": "PROD-GALAXY-RING", "version": 1, "type": "product", "name": "Galaxy Ring", "attributes": {"extensions": ["hardware", "software", "wearable", "subscription"]}, "evidence_refs": []}
+{"id": "PROD-ULTRAHUMAN-RING-PRO", "version": 1, "type": "product", "name": "Ultrahuman Ring Pro", "attributes": {"extensions": ["hardware", "software", "wearable", "subscription"]}, "evidence_refs": []}
+{"id": "PROD-RINGCONN-GEN-3", "version": 1, "type": "product", "name": "RingConn Gen 3", "attributes": {"extensions": ["hardware", "software", "wearable", "subscription"]}, "evidence_refs": []}
+{"id": "PROD-AMAZFIT-HELIO-RING", "version": 1, "type": "product", "name": "Amazfit Helio Ring", "attributes": {"extensions": ["hardware", "software", "wearable", "subscription"]}, "evidence_refs": []}
+{"id": "PROD-ISHO-RING", "version": 1, "type": "product", "name": "ISHO Ring", "attributes": {"extensions": ["hardware", "software", "wearable", "subscription"]}, "evidence_refs": []}

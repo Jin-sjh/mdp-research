@@ -1,0 +1,84 @@
+{
+  "project_id": "MDP-SHOWCASE-RECORDER",
+  "revision": 1,
+  "snapshot_hash": "38a989b3c4a44588eaaf37b4ba8c559ad70ad8ecefe4b858caac1a588b4d900e",
+  "state": {
+    "schema_version": "1.0",
+    "project_id": "MDP-SHOWCASE-RECORDER",
+    "workflow": "full-research",
+    "revision": 1,
+    "merged_tasks": {},
+    "feedback": [],
+    "nodes": {
+      "stage-01": {
+        "status": "running",
+        "attempts": 1,
+        "blockers": [],
+        "updated_at": "2026-12-04T08:38:44.615429+00:00",
+        "input_refs": {}
+      },
+      "stage-02": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-03": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-04": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-05": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-06": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-07": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-08": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-01": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-09": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-02": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      }
+    }
+  },
+  "created_at": "2026-12-04T08:38:44.625438+00:00",
+  "note": "Manifest only; research originals must be backed up separately."
+}

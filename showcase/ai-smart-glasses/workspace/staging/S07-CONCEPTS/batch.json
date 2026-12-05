@@ -1,0 +1,512 @@
+{
+ "task_id": "S07-CONCEPTS",
+ "expected_revision": 25,
+ "tables": {
+  "concepts": [
+   {
+    "id": "CON-SOFTWARE-ONLY",
+    "version": 1,
+    "name": "概念一：只做软件的第二机位",
+    "opportunity_refs": [
+     {
+      "id": "OPP-CAMERA-COMPANION",
+      "version": 1
+     }
+    ],
+    "requirement_refs": [
+     {
+      "id": "REQ-HANDSFREE-CAPTURE",
+      "version": 1
+     },
+     {
+      "id": "REQ-FRAMING-PREVIEW",
+      "version": 1
+     }
+    ],
+    "icp": "已拥有运动相机、每月至少拍一次骑行、跑步、滑雪等活动的人；首选北岸自己的相机用户",
+    "jtbd": "把一次活动记录下来，事后能剪成愿意看、愿意发的视频",
+    "value_proposition": "不换设备，把别家眼镜拍的素材自动和北岸相机的素材对齐成多机位",
+    "form": "北岸应用里的一项功能，不做硬件",
+    "core_features": [
+     "导入其他品牌眼镜的视频",
+     "按时间自动与相机素材对齐",
+     "多机位时间线"
+    ],
+    "excluded_features": [
+     "任何新硬件"
+    ],
+    "alternatives": [
+     "只用运动相机加支架",
+     "Oakley Meta 等现有运动款眼镜",
+     "手机"
+    ],
+    "differentiation": "只有同时拥有相机素材流程的公司能做；但能触达的用户限于已有别家眼镜的人",
+    "hypothesis_refs": [
+     {
+      "id": "HYP-D-SECOND-ANGLE",
+      "version": 1
+     },
+     {
+      "id": "HYP-D-FOOTAGE-USED",
+      "version": 1
+     },
+     {
+      "id": "HYP-U-AUTOSYNC",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-BBR",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CON-TURNKEY-SPORT",
+    "version": 1,
+    "name": "概念二：公版方案的运动第二机位眼镜",
+    "opportunity_refs": [
+     {
+      "id": "OPP-CAMERA-COMPANION",
+      "version": 1
+     }
+    ],
+    "requirement_refs": [
+     {
+      "id": "REQ-HANDSFREE-CAPTURE",
+      "version": 1
+     },
+     {
+      "id": "REQ-FRAMING-PREVIEW",
+      "version": 1
+     }
+    ],
+    "icp": "已拥有运动相机、每月至少拍一次骑行、跑步、滑雪等活动的人；首选北岸自己的相机用户",
+    "jtbd": "把一次活动记录下来，事后能剪成愿意看、愿意发的视频",
+    "value_proposition": "给运动相机用户一个不用安装的第一视角机位，素材自动进同一个应用",
+    "form": "拍摄型运动眼镜，无显示，不配镜；用代工厂现成方案",
+    "core_features": [
+     "防抖视频",
+     "与北岸相机同时开始和停止录制",
+     "素材自动进入北岸应用并对齐",
+     "运动镜框与防汗防泼溅",
+     "不可遮挡的拍摄指示灯",
+     "够用的开放式扬声器和麦克风"
+    ],
+    "excluded_features": [
+     "显示",
+     "自研 AI 助手",
+     "配镜",
+     "支付与电商服务",
+     "日常时尚款式",
+     "订阅收费",
+     "需要医疗器械注册的功能"
+    ],
+    "alternatives": [
+     "只用运动相机加支架",
+     "Oakley Meta 等现有运动款眼镜",
+     "手机"
+    ],
+    "differentiation": "差异不在眼镜本身，而在它与北岸相机和应用是一套东西；单看眼镜对 Oakley Meta 没有优势",
+    "hypothesis_refs": [
+     {
+      "id": "HYP-D-SECOND-ANGLE",
+      "version": 1
+     },
+     {
+      "id": "HYP-D-FOOTAGE-USED",
+      "version": 1
+     },
+     {
+      "id": "HYP-V-MARGIN",
+      "version": 1
+     },
+     {
+      "id": "HYP-F-SCHEDULE",
+      "version": 1
+     },
+     {
+      "id": "HYP-F-STABILIZATION",
+      "version": 1
+     },
+     {
+      "id": "HYP-U-AUTOSYNC",
+      "version": 1
+     },
+     {
+      "id": "HYP-P-INDICATOR",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-BBR",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CON-CUSTOM-SPORT",
+    "version": 1,
+    "name": "概念三：深度定制的运动眼镜",
+    "opportunity_refs": [
+     {
+      "id": "OPP-CAMERA-COMPANION",
+      "version": 1
+     }
+    ],
+    "requirement_refs": [
+     {
+      "id": "REQ-HANDSFREE-CAPTURE",
+      "version": 1
+     },
+     {
+      "id": "REQ-FRAMING-PREVIEW",
+      "version": 1
+     }
+    ],
+    "icp": "已拥有运动相机、每月至少拍一次骑行、跑步、滑雪等活动的人；首选北岸自己的相机用户",
+    "jtbd": "把一次活动记录下来，事后能剪成愿意看、愿意发的视频",
+    "value_proposition": "更长的录制时间和更好的画质",
+    "form": "自定义结构的拍摄型运动眼镜：可换电池、更大的传感器",
+    "core_features": [
+     "可换电池",
+     "更大的传感器",
+     "与相机深度同步"
+    ],
+    "excluded_features": [
+     "显示",
+     "自研 AI 助手",
+     "配镜"
+    ],
+    "alternatives": [
+     "只用运动相机加支架",
+     "Oakley Meta 等现有运动款眼镜",
+     "手机"
+    ],
+    "differentiation": "画质和时长上的程度差异；投入和周期可能超出管理层约束",
+    "hypothesis_refs": [
+     {
+      "id": "HYP-D-SECOND-ANGLE",
+      "version": 1
+     },
+     {
+      "id": "HYP-V-MARGIN",
+      "version": 1
+     },
+     {
+      "id": "HYP-F-SCHEDULE",
+      "version": 1
+     },
+     {
+      "id": "HYP-F-STABILIZATION",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-BBR",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "hypotheses": [
+   {
+    "id": "HYP-D-SECOND-ANGLE",
+    "version": 1,
+    "statement": "北岸的运动相机用户愿意多带一副眼镜当第二机位",
+    "category": "desirability",
+    "importance": 5,
+    "uncertainty": 5,
+    "concept_refs": [
+     {
+      "id": "CON-SOFTWARE-ONLY",
+      "version": 1
+     },
+     {
+      "id": "CON-TURNKEY-SPORT",
+      "version": 1
+     },
+     {
+      "id": "CON-CUSTOM-SPORT",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-BBR",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-49786248",
+      "version": 1
+     }
+    ],
+    "success_criteria": "10 位符合条件的受访者中至少 6 位在最近三个月内有过想要第二机位而没拍成的具体经历",
+    "failure_criteria": "10 位中不超过 3 位有这样的经历，或多数明确表示不想多带设备",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-D-FOOTAGE-USED",
+    "version": 1,
+    "statement": "眼镜拍的素材会被用户剪进成片",
+    "category": "desirability",
+    "importance": 5,
+    "uncertainty": 4,
+    "concept_refs": [
+     {
+      "id": "CON-SOFTWARE-ONLY",
+      "version": 1
+     },
+     {
+      "id": "CON-TURNKEY-SPORT",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-ASMI",
+      "version": 1
+     }
+    ],
+    "success_criteria": "概念一上线后 8 周内，导入过眼镜素材的用户里至少 40% 导出了含眼镜素材的成片",
+    "failure_criteria": "不足 15%",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-V-MARGIN",
+    "version": 1,
+    "statement": "售价不高于 399 美元时，概念二的硬件毛利率不低于 35%",
+    "category": "viability",
+    "importance": 5,
+    "uncertainty": 5,
+    "concept_refs": [
+     {
+      "id": "CON-TURNKEY-SPORT",
+      "version": 1
+     },
+     {
+      "id": "CON-CUSTOM-SPORT",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-HSTN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-META-Q3",
+      "version": 1
+     }
+    ],
+    "success_criteria": "两家代工厂的含模具报价在 5 万副规模下，推算毛利率均不低于 35%",
+    "failure_criteria": "两家报价推算的毛利率均低于 25%",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-F-SCHEDULE",
+    "version": 1,
+    "statement": "用现成方案加北岸调校，能在 15 个月、6000 万元内上市",
+    "category": "feasibility",
+    "importance": 4,
+    "uncertainty": 4,
+    "concept_refs": [
+     {
+      "id": "CON-TURNKEY-SPORT",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ],
+    "success_criteria": "代工厂给出的排期不超过 12 个月（留 3 个月余量），研发加模具报价不超过 4500 万元",
+    "failure_criteria": "排期超过 15 个月或报价超过 6000 万元",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-F-STABILIZATION",
+    "version": 1,
+    "statement": "眼镜的防抖能达到进成片的水平",
+    "category": "feasibility",
+    "importance": 4,
+    "uncertainty": 3,
+    "concept_refs": [
+     {
+      "id": "CON-TURNKEY-SPORT",
+      "version": 1
+     },
+     {
+      "id": "CON-CUSTOM-SPORT",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-MI-GEEKPARK",
+      "version": 1
+     }
+    ],
+    "success_criteria": "同条件骑行对比拍摄中，5 位北岸用户里至少 4 位认为现有运动款眼镜的画面可以与相机画面剪在一起",
+    "failure_criteria": "5 位中不超过 1 位认为可以",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-U-AUTOSYNC",
+    "version": 1,
+    "statement": "相机与眼镜的同步录制和自动对齐不需要用户手动操作",
+    "category": "usability",
+    "importance": 3,
+    "uncertainty": 3,
+    "concept_refs": [
+     {
+      "id": "CON-SOFTWARE-ONLY",
+      "version": 1
+     },
+     {
+      "id": "CON-TURNKEY-SPORT",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-ASMI",
+      "version": 1
+     }
+    ],
+    "success_criteria": "可用性测试中 8 位用户里至少 6 位不看说明完成一次多机位成片",
+    "failure_criteria": "8 位中不超过 3 位完成",
+    "experiment_refs": [],
+    "status": "pending"
+   },
+   {
+    "id": "HYP-P-INDICATOR",
+    "version": 1,
+    "statement": "不可遮挡指示灯的设计能满足主要市场的规则并被旁人接受",
+    "category": "privacy",
+    "importance": 4,
+    "uncertainty": 3,
+    "concept_refs": [
+     {
+      "id": "CON-TURNKEY-SPORT",
+      "version": 1
+     },
+     {
+      "id": "CON-CUSTOM-SPORT",
+      "version": 1
+     }
+    ],
+    "evidence_refs": [
+     {
+      "id": "EVD-NY-COURTS",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-STATES",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-CAVETO",
+      "version": 1
+     }
+    ],
+    "success_criteria": "法务确认设计满足美国已生效的州级规则和中国个人信息保护法的要求",
+    "failure_criteria": "任何一个首发市场存在该设计无法满足的强制规定",
+    "experiment_refs": [],
+    "status": "pending"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S07-SEQUENCE",
+    "version": 1,
+    "statement": "[推导] 建议先做不涉及硬件的概念一来回答需求问题，需求成立再评审概念二；概念三现在不建议。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-BBR",
+      "version": 1,
+      "grade": "E2",
+      "reason": "免手持拍摄的用途存在，但第二机位的需求没有直接证据。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "北岸的条件和约束为假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "北岸（假设）的进入决策",
+    "limitations": "概念一依赖其他品牌眼镜允许导出素材，未核实；没有原型和用户测试。",
+    "falsifier": "代工报价显示 399 美元下毛利率可达 35% 且访谈确认需求：可跳过概念一。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S07-DIFF",
+    "version": 1,
+    "statement": "[推导] 概念二的差异化不在眼镜本身，而在与北岸相机和应用的联动；单看眼镜，它对 Oakley Meta 没有优势。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-OAKLEY-VAN-REV",
+      "version": 1,
+      "grade": "E3",
+      "reason": "评测指出现有运动款的第三方对接少。"
+     },
+     {
+      "evidence_id": "EVD-IFIXIT-HSTN",
+      "version": 1,
+      "grade": "E4",
+      "reason": "拆机显示器件为公开在售方案，硬件本身难以拉开差距。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "运动与户外拍摄细分",
+    "limitations": "联动的价值没有用户证据。",
+    "falsifier": "Meta 或运动相机同行推出同样的联动。",
+    "status": "supported"
+   }
+  ]
+ }
+}

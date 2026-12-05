@@ -1,0 +1,433 @@
+{
+ "task_id": "S03-SEGMENT",
+ "expected_revision": 9,
+ "tables": {
+  "entities": [
+   {
+    "id": "SEG-SPORT",
+    "version": 1,
+    "type": "segment",
+    "name": "A 运动与户外拍摄",
+    "attributes": {
+     "recommended": true,
+     "fit": "高",
+     "basis": "主要购买理由",
+     "parent": "IND-AIGLASSES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-LIFESTYLE",
+    "version": 1,
+    "type": "segment",
+    "name": "B 日常时尚拍摄与音频",
+    "attributes": {
+     "recommended": false,
+     "fit": "低",
+     "basis": "主要购买理由",
+     "parent": "IND-AIGLASSES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-WORKDISPLAY",
+    "version": 1,
+    "type": "segment",
+    "name": "C 工作提示显示",
+    "attributes": {
+     "recommended": false,
+     "fit": "低",
+     "basis": "主要购买理由",
+     "parent": "IND-AIGLASSES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-LOCALSERVICE",
+    "version": 1,
+    "type": "segment",
+    "name": "D 本地服务入口（中国大陆）",
+    "attributes": {
+     "recommended": false,
+     "fit": "低",
+     "basis": "主要购买理由",
+     "parent": "IND-AIGLASSES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-ACCESS",
+    "version": 1,
+    "type": "segment",
+    "name": "E 视障辅助",
+    "attributes": {
+     "recommended": false,
+     "fit": "中低",
+     "basis": "主要购买理由",
+     "parent": "IND-AIGLASSES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-AUDIOENTRY",
+    "version": 1,
+    "type": "segment",
+    "name": "F 音频入门",
+    "attributes": {
+     "recommended": false,
+     "fit": "低",
+     "basis": "主要购买理由",
+     "parent": "IND-AIGLASSES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CO-GOPRO",
+    "version": 1,
+    "type": "company",
+    "name": "GoPro（替代品：运动相机）",
+    "attributes": {
+     "role": "替代品厂商"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-GOPRO-FY25",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CO-INSTA360",
+    "version": 1,
+    "type": "company",
+    "name": "影石创新（替代品：运动与全景相机）",
+    "attributes": {
+     "role": "替代品厂商"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-INSTA-FY25",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-GOPRO-FY25",
+    "version": 1,
+    "source_type": "company_filing",
+    "title": "GoPro Announces Fourth Quarter and 2025 Results",
+    "publisher": "GoPro",
+    "url": "https://investor.gopro.com/press-releases/press-release-details/2026/GoPro-Announces-Fourth-Quarter-and-2025-Results/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025 年相机终端销量约 200 万台，同比降 20%；全年收入 6.52 亿美元",
+    "published_at": "2026-03-05",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "gopro-ir"
+   },
+   {
+    "id": "EVD-INSTA-FY25",
+    "version": 1,
+    "source_type": "broker_note",
+    "title": "影石创新(688775)：加大投入提升竞争力 期待新品上市",
+    "publisher": "格隆汇（券商研报转述年报）",
+    "url": "https://m.gelonghui.com/news/5226235",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025 年营业收入 97.41 亿元；消费级智能影像设备销量 392.51 万台，均价 2169.49 元，毛利率 44.87%",
+    "published_at": "2026-04-30",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "insta360-fy2025"
+   },
+   {
+    "id": "EVD-OIA-2026",
+    "version": 1,
+    "source_type": "industry_association",
+    "title": "2026 Outdoor Participation Trends Report: Executive Summary",
+    "publisher": "Outdoor Industry Association",
+    "url": "https://oia.outdoorindustry.org/2026-participation-trends-report-summary",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025 年美国户外活动参与者 1.832 亿人，占 6 岁以上人口 59%",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "oia-2026"
+   },
+   {
+    "id": "EVD-OAKLEY-HSTN-REV",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Oakley Meta glasses review: A familiar formula with some upgrades",
+    "publisher": "Engadget",
+    "url": "https://www.engadget.com/wearables/oakley-meta-glasses-review-a-familiar-formula-with-some-upgrades-120026844.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "HSTN 399 美元起；实测连续听音乐略超 5 小时；镜框偏厚，充电盒大",
+    "published_at": "2025-07-29",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-oakley-hstn-rev"
+   },
+   {
+    "id": "EVD-OAKLEY-VAN-REV",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Oakley Meta Vanguard review: Sporty to a fault",
+    "publisher": "Engadget",
+    "url": "https://www.engadget.com/wearables/oakley-meta-vanguard-review-sporty-to-a-fault-183000829.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Vanguard 499 美元；不支持配镜；实测音频略超 6 小时；延时摄影画面抖动；第三方对接少",
+    "published_at": "2025-10-30",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-oakley-van-rev"
+   }
+  ],
+  "facts": [
+   {
+    "id": "FACT-GOPRO-UNITS25",
+    "version": 1,
+    "entity_id": "CO-GOPRO",
+    "field_id": "base.units_sold",
+    "value": 2000000,
+    "unit": "台",
+    "currency": null,
+    "region": "全球",
+    "period": "2025",
+    "product_version": "相机终端销量（sell-through），披露为“约”",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-GOPRO-FY25",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-INSTA-UNITS25",
+    "version": 1,
+    "entity_id": "CO-INSTA360",
+    "field_id": "base.units_sold",
+    "value": 3925100,
+    "unit": "台",
+    "currency": null,
+    "region": "全球",
+    "period": "2025",
+    "product_version": "消费级智能影像设备，含全景与运动相机、云台、摄像头、无人机；券商转述年报",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-INSTA-FY25",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-SPORT-TAM",
+    "version": 1,
+    "entity_id": "SEG-SPORT",
+    "field_id": "base.units_sold",
+    "value": 890000,
+    "unit": "副",
+    "currency": null,
+    "region": "全球",
+    "period": "年需求，按 2025 年基数",
+    "product_version": "TAM 基准档，不是已实现销量",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-GOPRO-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-INSTA-FY25",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "GoPro 约 200 万台加影石 392.51 万台，合计约 590 万台，乘以眼镜可替代比例。替代比例为假设：保守 5%、基准 15%、乐观 30%，对应 30 万、89 万、177 万副。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-SPORT-TAM-USD",
+    "version": 1,
+    "entity_id": "SEG-SPORT",
+    "field_id": "base.market_size",
+    "value": 400000000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "年需求，按 2025 年基数",
+    "product_version": "TAM 基准档",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-OAKLEY-HSTN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "基准档 89 万副乘以假设单价 450 美元（Oakley Meta HSTN 399 美元起与 Vanguard 499 美元的中间）。三档为 1.3 亿、4.0 亿、8.0 亿美元。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S03-RECOMMEND",
+    "version": 1,
+    "statement": "[推导] 运动与户外拍摄是唯一一个用户最在意的能力（拍得稳、拍得清、耐用）与北岸强项重合，且可以绕开配镜渠道的细分，建议作为进入点。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "北岸的能力来自任务书，是假设。"
+     },
+     {
+      "evidence_id": "EVD-OAKLEY-VAN-REV",
+      "version": 1,
+      "grade": "E3",
+      "reason": "独立评测：运动款不支持配镜，拍摄有抖动问题。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-META-Q3",
+      "version": 1,
+      "grade": "E5",
+      "reason": "该细分已有 Oakley Meta，其背后的 Meta 不以硬件盈利为目标。"
+     }
+    ],
+    "scope": "全球，重点美国",
+    "limitations": "北岸能力为假设；尚未用用户证据验证运动用户买眼镜的主要理由是拍摄。",
+    "falsifier": "用户研究发现运动用户买眼镜主要为了听音乐，或 Oakley Meta 用户对拍摄质量普遍满意。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S03-TAM",
+    "version": 1,
+    "statement": "[推导] 细分 A 的年需求基准档约 89 万副、4 亿美元，保守与乐观档相差 6 倍；北岸首年现实可得约 2 万至 10 万副。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-GOPRO-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-INSTA-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-SPORT-TAM",
+      "version": 1
+     },
+     {
+      "id": "FACT-SPORT-TAM-USD",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-GOPRO-FY25",
+      "version": 1,
+      "grade": "E5",
+      "reason": "公司披露的销量，作为代理指标。"
+     },
+     {
+      "evidence_id": "EVD-INSTA-FY25",
+      "version": 1,
+      "grade": "E2",
+      "reason": "券商转述年报，品类口径偏宽。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球，年需求",
+    "limitations": "替代比例和单价是假设；大疆未计入；北岸客户数由任务书的收入假设倒推。",
+    "falsifier": "出现运动款智能眼镜的公司披露销量，且与基准档相差一个量级。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S03-NOTLIFESTYLE",
+    "version": 1,
+    "statement": "[推导] 最大的日常时尚细分不适合北岸：胜负手是品牌、款式和配镜渠道，而且手机生态厂商正在入场。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-CONNECT26",
+      "version": 1,
+      "grade": "E2",
+      "reason": "头部以多品牌、多价位、上百款式覆盖。"
+     },
+     {
+      "evidence_id": "EVD-AXR-PRE",
+      "version": 1,
+      "grade": "E2",
+      "reason": "三星与谷歌联合眼镜品牌开售。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球",
+    "limitations": "没有量化各细分的规模。",
+    "falsifier": "北岸与眼镜品牌或连锁达成合作。",
+    "status": "supported"
+   }
+  ]
+ }
+}

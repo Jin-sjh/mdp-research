@@ -1,0 +1,1765 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>完整报告 · AI 会议纪要软件</title><link rel="stylesheet" href="../site.css"></head><body><div class="wrap"><p><a href="index.html">← 返回AI 会议纪要软件回放</a></p><article class="doc"><h1>完整报告</h1>
+<blockquote>
+<p>方法演示，非投资或采购建议。入场公司是虚构的，画像和约束是假设；其余来自真实的免费公开资料。</p>
+<p>工作区版本 31，流程 full-research。本文件由 scripts/build_showcase.py 从工作区拼接，只调整版式。</p>
+</blockquote>
+<h2>结论（一页决策摘要）</h2>
+<blockquote>
+<p>方法演示，非投资或采购建议。栈桥协作是虚构的公司，画像和约束是假设；市场、竞品和用户评论来自真实的免费公开资料。</p>
+<p>数据截止 2026-12-04，之后不更新。本摘要在阅读任何研究机构的对标材料之前写定。没有做访谈，没有做实验，没有人审批过。本案例只做到机会排序，不含产品概念、可行性和实验设计。</p>
+</blockquote>
+<h3>要决定的事</h3>
+<p>栈桥是一家做项目管理和文档的中小企业软件公司。它打算拿出 12 人、500 万元、12 个月，把现在免费的 AI 纪要做成能收钱的业务，而且不和飞书、钉钉、腾讯会议的免费纪要正面竞争。</p>
+<p>要决定的是：该把力气放在哪个机会上，以及花钱开发之前先查清什么。</p>
+<h3>建议</h3>
+<p><strong>不做一个独立的纪要应用。把力气放在“纪要接进任务”：腾讯会议、钉钉导出的纪要或上传的录音，在栈桥里变成分派到人、带期限、能追踪的任务。“中小企业销售的会后跟进”是同一能力的销售版本，排第二，和第一名放进同一轮访谈。开发之前，先做 8 到 12 个团队负责人和 6 到 8 个销售负责人的访谈，并在现有客户里放一个上传录音生成任务的入口，看两周使用率。</strong></p>
+<p>把握程度：低。</p>
+<p>把握不高的原因有两个：</p>
+<ul>
+<li><strong>需求的证据在海外。</strong> 两个入选机会的行为证据几乎全部来自海外产品的用户；国内中文评论里出现的是额度和准确率，不是会后跟进。</li>
+<li><strong>账在现有客户里算不过来。</strong> 只卖给现有 8000 个团队，首年约 70 万至 230 万元，低于 500 万元投入，必须带来新客户。</li>
+</ul>
+<p><strong>任务书原定的首选细分（中小企业销售）没有得到国内用户支持，也没有被否定。</strong> 307 条公开评论里，销售相关的 12 条全部来自海外。用户研究之后，这个判断补充了反证，并重新走过细分和竞品两个阶段。</p>
+<h3>依据</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>发现</th>
+<th>性质</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>海外独立产品收得上钱：Otter 年化收入超过 1 亿美元，Gong（销售）超过 3 亿美元；Superhuman 收购 Fathom</td>
+<td>公司陈述</td>
+<td><a href="https://www.businesswire.com/news/home/20250325249430/en">Business Wire，2025-03-25</a>；<a href="https://www.gong.io/press/gong-surpasses-300m-arr-amid-increased-demand-for-ai-powered-revenue-solutions">Gong</a>；<a href="https://blog.superhuman.com/superhuman-acquires-fathom/">Superhuman</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>国内付费意愿低：钉钉用户 7 亿，2023 年底为软件付费的企业只有 12 万家；国内平台都把纪要做进了会议本身</td>
+<td>负责人陈述、新闻、官方页面</td>
+<td><a href="https://m.bjnews.com.cn/detail/1704788856169873.html">新京报</a>；<a href="https://www.pingwest.com/a/307746">品玩：腾讯会议</a>；<a href="https://www.feishu.cn/content/article/7578773484596153570">飞书妙记</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>技术不是门槛：中文转写接口每小时约 0.6 元，没有自有模型也能做；同样没有壁垒</td>
+<td>官方价目</td>
+<td><a href="https://help.aliyun.com/zh/tingwu/pricing-and-billing-rules/">通义听悟计费</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>平台的纪要停在自己的套件里：飞书接自己的任务，腾讯会议接元宝，钉钉配录音卡；海外有人把待办推到 Todoist、ClickUp、Trello，或抱怨待办困在每次通话里</td>
+<td>官方页面、新闻、用户评论归类</td>
+<td><a href="https://news.ycombinator.com/item?id=44456702">Hacker News 讨论</a>；<a href="https://www.trustpilot.com/review/fireflies.ai">Trustpilot：Fireflies</a>，取用于 2026-12</td>
+</tr>
+<tr>
+<td>5</td>
+<td>307 条公开陈述里，中文 35 条：讯飞听见出问题时有人推荐免费的飞书妙记、元宝或微信；有人付了飞书 AI 会员仍要另买豆包会员。平台免费功能是独立产品最近的替代</td>
+<td>用户评论归类</td>
+<td><a href="https://apps.apple.com/cn/app/id1269000865">讯飞听见应用评论</a>；<a href="https://apps.apple.com/cn/app/id1401729613">飞书应用评论</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>海外对机器人进会的反感主要来自被录到的非用户；Otter 因此被集体诉讼。国内平台不放第三方机器人，栈桥只能用录音上传或导入纪要</td>
+<td>用户评论归类、法律新闻</td>
+<td><a href="https://www.trustpilot.com/review/read.ai">Trustpilot：Read AI</a>；<a href="https://uctoday.com/productivity-automation/otter-ai-fails-to-dismiss-core-privacy-claims-in-u-s-court/">UC Today</a></td>
+</tr>
+</tbody>
+</table>
+<h3>机会排序</h3>
+<table>
+<thead>
+<tr>
+<th>排名</th>
+<th>机会</th>
+<th>模型评分</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>纪要接进任务</td>
+<td>68</td>
+<td>入选</td>
+</tr>
+<tr>
+<td>2</td>
+<td>中小企业销售的会后跟进</td>
+<td>61</td>
+<td>入选，和第一名同一轮验证</td>
+</tr>
+<tr>
+<td>3</td>
+<td>访谈调研团队的可靠逐字</td>
+<td>55</td>
+<td>备选</td>
+</tr>
+<tr>
+<td>—</td>
+<td>额度清楚的独立纪要应用</td>
+<td>55 至 63</td>
+<td>不推进：正面竞争免费平台</td>
+</tr>
+<tr>
+<td>—</td>
+<td>不派机器人的采集</td>
+<td>49 至 57</td>
+<td>并入第一名，作为采集方式</td>
+</tr>
+<tr>
+<td>—</td>
+<td>出海团队中英混说</td>
+<td>48</td>
+<td>不推进：数据只在国内</td>
+</tr>
+</tbody>
+</table>
+<h3>最主要的风险和未知</h3>
+<ul>
+<li><strong>国内需求没有直接证据</strong>：这是最可能一票否决的问题。</li>
+<li><strong>平台跟进</strong>：腾讯会议或钉钉一旦免费开放待办同步到第三方项目工具，第一名的差异就会下降。</li>
+<li><strong>差异只对一部分团队成立</strong>：飞书用户已经在套件里打通，目标只是用腾讯会议或钉钉开会、用栈桥管项目的团队，这部分有多少没有数字。</li>
+<li><strong>国内平台的纪要价格和免费额度未知</strong>：价格页没有读取成功。</li>
+<li><strong>国内录音同意的规则没有查</strong>。</li>
+<li><strong>用户证据约九成来自海外产品</strong>：知乎、小红书、V2EX 无法读取，没有访谈。</li>
+</ul>
+<h3>需要你做的决定，以及下一步</h3>
+<p>是否批准一轮访谈，以及在现有客户里放一个上传录音生成任务的入口。不开发独立应用。</p>
+<table>
+<thead>
+<tr>
+<th>先后</th>
+<th>做什么</th>
+<th>回答什么</th>
+<th>不通过就停或换方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>访谈 8 到 12 个用腾讯会议或钉钉开会、用栈桥管项目的团队负责人</td>
+<td>会后待办现在怎么跟、丢过什么</td>
+<td>多数人说待办不会丢，或已有办法</td>
+</tr>
+<tr>
+<td>1</td>
+<td>同一轮访谈加 6 到 8 个中小企业销售负责人</td>
+<td>客户会议后的跟进怎么做、花多少时间</td>
+<td>多数人不写跟进，或已在企业微信、客户管理系统里解决</td>
+</tr>
+<tr>
+<td>2</td>
+<td>现有客户里放上传录音生成任务的入口</td>
+<td>有没有人用、会不会重复用</td>
+<td>通过标准在上线前写定</td>
+</tr>
+<tr>
+<td>2</td>
+<td>核对国内录音同意的规则</td>
+<td>上传他人发言的录音要满足什么条件</td>
+<td>规则要求改变采集方式</td>
+</tr>
+</tbody>
+</table>
+<p>所有验证目前都没有执行。</p>
+<h3>什么情况会推翻这个建议</h3>
+<ul>
+<li>访谈中多数团队负责人说会后待办不会丢：第一名不成立，回到访谈调研或停止单独收费。</li>
+<li>腾讯会议或钉钉免费开放待办同步到第三方项目工具：第一名的差异消失。</li>
+<li>国内中小企业销售普遍提到会后跟进：第二名上调到第一名。</li>
+<li>国内平台大幅压缩免费纪要额度：独立纪要应用的空间变大，需要重新评估。</li>
+</ul>
+<h3>审批</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>评审人</td>
+<td>待人工审批</td>
+</tr>
+<tr>
+<td>决定</td>
+<td>待人工审批</td>
+</tr>
+<tr>
+<td>日期</td>
+<td>待人工审批</td>
+</tr>
+</tbody>
+</table>
+<h2>研究范围</h2>
+<h3>行业定义</h3>
+<p><strong>AI 会议纪要软件</strong>：把会议录音转成文字，并用大模型生成总结、待办和可检索记录的软件。形态有三种：独立产品（上传录音或派机器人进会）、会议平台内置（如腾讯会议、Zoom）、办公套件内置（如飞书、钉钉）。</p>
+<p>选这个口径的理由 [推导]：</p>
+<ul>
+<li>栈桥要决定的是“把纪要做成单独收费的产品，先卖给谁”，所以要把独立产品和平台内置的功能放在一起看。用户眼里它们是同一件事的不同选择。</li>
+<li>平台内置的功能往往免费附送，单独算不出收入，但它决定了独立产品还剩多少空间。所以计入竞争格局，规模测算按付费意愿单独处理。</li>
+<li>录音硬件、纯转写工具、呼叫中心质检是相邻品类，只作为替代和参照。</li>
+</ul>
+<p>这是研究口径，不是行业公认的分类。</p>
+<h3>纳入与排除</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>内容</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>纳入</td>
+<td>独立的会议纪要产品（国内外）</td>
+<td>栈桥要做的品类</td>
+</tr>
+<tr>
+<td>纳入</td>
+<td>会议平台和办公套件内置的纪要功能</td>
+<td>最主要的竞争者，常常免费</td>
+</tr>
+<tr>
+<td>纳入</td>
+<td>面向某个行业的会话记录工具（销售、招聘、调研访谈）</td>
+<td>细分选择的候选</td>
+</tr>
+<tr>
+<td>作为相邻品类</td>
+<td>AI 录音硬件、纯语音转文字工具、客服质检系统</td>
+<td>解决相近的问题，不计入规模</td>
+</tr>
+<tr>
+<td>排除</td>
+<td>医疗病历、司法笔录等需要行业资质的场景</td>
+<td>任务书排除</td>
+</tr>
+</tbody>
+</table>
+<h3>地区与时间</h3>
+<ul>
+<li><strong>地区</strong>：重点中国大陆，栈桥的客户和数据都在这里；海外作为参照，也是可能的出口。</li>
+<li><strong>现状时点</strong>：2026-12-04。</li>
+<li><strong>回看</strong>：2023 年起，大模型让总结和待办提取变得可用。</li>
+<li><strong>展望</strong>：到 2028 年，只讨论方向。</li>
+</ul>
+<h3>研究问题</h3>
+<p>要回答的决策：栈桥的 AI 会议纪要，下一步集中打哪一个细分客群。</p>
+<ol>
+<li>平台公司（飞书、钉钉、腾讯会议）把纪要做到什么程度、收不收钱？留给独立产品的空间在哪里？</li>
+<li>哪些客群开会多、记录要求高、愿意为纪要付钱？各有多少人和团队？</li>
+<li>现有产品（国内外、通用和行业）在各客群里做得怎么样，用户抱怨什么？</li>
+<li>栈桥的长处（纪要待办直接变任务、中小企业线上获客、数据在国内）在哪个客群里最值钱？</li>
+<li>有没有一票否决的问题？最需要先查的是：平台把纪要免费送到什么程度 [待核实]；派机器人进会和录音同意的合规与反感 [待核实]。</li>
+</ol>
+<h3>关联领域</h3>
+<ul>
+<li>视频会议平台和办公套件：最主要的竞争者和渠道。</li>
+<li>语音识别和大模型接口：成本的最大变量。</li>
+<li>销售、招聘、调研访谈等行业软件：细分候选的现有方案。</li>
+<li>个人信息保护和录音同意的规则：功能边界。</li>
+</ul>
+<h3>局限、可推翻条件及后续</h3>
+<ul>
+<li>口径由本研究设定，没有引用外部分类。</li>
+<li>栈桥的画像和约束全部是任务书里的假设。</li>
+<li>研究问题里标“待核实”的内容来自模型的既有印象，要由后续阶段用公开来源查证。</li>
+<li>如果用户研究发现纪要的价值主要在会后检索和知识沉淀，而不是单场会议的总结，口径要扩到“会议知识库”。</li>
+</ul>
+<h2>行业研究</h2>
+<h3>PEST</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>现状</th>
+<th>对栈桥的含义</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>政策与法律</td>
+<td>海外：Otter 被集体诉讼，核心的窃听和隐私诉求在 2026 年 8 月保留；Fireflies 被诉为非用户建立声纹；多所大学禁止第三方纪要机器人；微软允许管理员整体屏蔽外部机器人。国内对会议机器人和录音同意的规则本次没有查</td>
+<td>“派机器人进别人的会”有风险；国内的规则要在动手前单独核对</td>
+<td>法律解读、机构公告、新闻，部分只见搜索摘要</td>
+</tr>
+<tr>
+<td>经济</td>
+<td>海外独立产品收得上钱：Otter 年化收入超过 1 亿美元，Gong 超过 3 亿美元</td>
+<td>单独收费不是空想，但都是海外的成绩</td>
+<td>公司新闻稿</td>
+</tr>
+<tr>
+<td>社会</td>
+<td>国内生成式 AI 用户 6.02 亿（2025 年 12 月）；平台层面，腾讯会议称 AI 功能用户同比增长超过 150%</td>
+<td>用 AI 记会已经很普遍，免费版本养成了习惯</td>
+<td>CNNIC；公司口径</td>
+</tr>
+<tr>
+<td>技术</td>
+<td>中文转写接口每小时 0.6 到 0.8 元；总结用的大模型每百万 tokens 几元</td>
+<td>成本不是门槛，没有自有模型也能做；同样也没有技术壁垒</td>
+<td>官方价目</td>
+</tr>
+</tbody>
+</table>
+<h3>市场规模与口径</h3>
+<p><strong>没有使用研究机构的估算。</strong> 国内没有任何平台或独立产品披露纪要功能的使用量或收入，所以国内的规模只能放到细分阶段，用客群人数乘付费意愿去估。</p>
+<p>能找到的数字：</p>
+<table>
+<thead>
+<tr>
+<th>对象</th>
+<th>数字</th>
+<th>口径</th>
+<th>性质</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Otter</td>
+<td>年化收入超过 1 亿美元；累计用户 3500 万以上</td>
+<td>全球，2025 年</td>
+<td>公司新闻稿</td>
+</tr>
+<tr>
+<td>Fireflies</td>
+<td>估值超过 10 亿美元；用户 2000 万以上、组织约 50 万家；自称盈利</td>
+<td>全球，2025 年 6 月</td>
+<td>公司博客</td>
+</tr>
+<tr>
+<td>Granola</td>
+<td>估值 15 亿美元，用户和收入未披露</td>
+<td>全球，2026 年 3 月</td>
+<td>新闻</td>
+</tr>
+<tr>
+<td>Gong（销售）</td>
+<td>年化收入超过 3 亿美元，客户 4500 家以上</td>
+<td>全球，2025 年</td>
+<td>公司新闻稿</td>
+</tr>
+<tr>
+<td>腾讯会议</td>
+<td>累计用户 4 亿以上</td>
+<td>国内为主，2025 年 9 月</td>
+<td>公司口径，经新闻转述</td>
+</tr>
+<tr>
+<td>钉钉</td>
+<td>用户 7 亿；软件付费企业 12 万家</td>
+<td>国内，2023 年底</td>
+<td>负责人陈述</td>
+</tr>
+<tr>
+<td>企业微信</td>
+<td>连接 1400 万家企业与组织</td>
+<td>国内，2025 年 8 月</td>
+<td>发布会报道</td>
+</tr>
+<tr>
+<td>飞书</td>
+<td>只披露增速：上半年 ARR 增量是去年同期的 2.5 倍；新客户超过九成同时买 AI 产品</td>
+<td>国内，2026 年</td>
+<td>公司口径</td>
+</tr>
+<tr>
+<td>讯飞听见</td>
+<td>用户超过 1 亿</td>
+<td>国内，2025 年 12 月</td>
+<td>公司宣称，搜索摘要</td>
+</tr>
+</tbody>
+</table>
+<p>平台用户数口径各不相同（累计、组织、付费企业），不能相加，也不等于纪要用户。</p>
+<p><strong>一个对比</strong>：钉钉 7 亿用户里，2023 年底为软件付费的企业只有 12 万家。国内中小企业为协作软件付钱的意愿，远低于海外。</p>
+<h3>生命周期</h3>
+<p><strong>成长期，平台主导</strong> [推导]：</p>
+<ul>
+<li>2023 年起，大模型让总结和待办提取变得可用。</li>
+<li>2024 至 2026 年，海外独立产品快速融资（Granola 两年从 A 轮到 15 亿美元估值），同时平台把纪要打包进套餐：Zoom 免费包含，Google 并入套餐涨价，微软 Teams Premium 每人每月 10 美元。</li>
+<li>整合开始：Superhuman 收购 Fathom（2026 年 9 月）。</li>
+<li>国内：腾讯会议 2025 年 8 月上线 AI 纪要、9 月上线 AI 托管；钉钉 2025 年 8 月推出 AI 听记并配录音硬件；飞书称会议是它最早、最成熟的 AI 功能。</li>
+</ul>
+<h3>产业链与价值链</h3>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>谁在做</th>
+<th>利润在哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>转写和大模型接口</td>
+<td>阿里云、火山引擎、讯飞、DeepSeek 等</td>
+<td>价格持续下降</td>
+</tr>
+<tr>
+<td>会议平台和办公套件</td>
+<td>腾讯会议、飞书、钉钉、企业微信；海外 Zoom、微软、Google</td>
+<td>掌握会议入口和组织账号，纪要是套餐的一部分</td>
+</tr>
+<tr>
+<td>独立纪要产品</td>
+<td>讯飞听见、通义听悟；海外 Otter、Fireflies、Granola、Fathom</td>
+<td>海外靠订阅；国内没有披露</td>
+</tr>
+<tr>
+<td>行业工具</td>
+<td>销售会话智能（深维智信、循环智能；海外 Gong）、招聘（Moka）</td>
+<td>按行业价值收费，海外 Gong 证明了规模</td>
+</tr>
+</tbody>
+</table>
+<h3>竞争与壁垒</h3>
+<ul>
+<li><strong>入口在平台手里</strong>：会议在腾讯会议、飞书、钉钉里开，纪要也就在那里生成。独立产品要么派机器人进会，要么让用户上传录音，都多一步。</li>
+<li><strong>技术没有门槛</strong>：接口便宜，人人都能做总结。</li>
+<li><strong>差异在下游</strong>：纪要之后的事（变成任务、写进客户管理系统、形成知识库）和行业模板。</li>
+<li><strong>国内付费意愿低</strong>：钉钉付费企业 12 万家对 7 亿用户。</li>
+</ul>
+<h3>趋势与风险</h3>
+<ul>
+<li>平台继续打包，独立产品往“纪要之后的工作流”和行业走（Granola 称在扩展成企业 AI 应用，Gong 做销售全流程）。</li>
+<li>无机器人的录音方式兴起（Granola 桌面端录音、钉钉和讯飞的录音硬件），回避机器人进会的反感。</li>
+<li>风险：平台把纪要免费送到够用；机器人进会的合规；接口降价让人人都能做。</li>
+</ul>
+<h3>局限、可推翻条件及后续</h3>
+<ul>
+<li>国内平台当前的价格页没有取到，纪要包含在哪个套餐、额度多少未知。</li>
+<li>国内没有任何纪要使用量或收入披露。</li>
+<li>海外数字都是公司口径，没有审计。</li>
+<li>国内对会议机器人和录音同意的规则没有查。</li>
+</ul>
+<p>出现以下情况，判断要改：</p>
+<ul>
+<li>国内平台披露纪要收入或付费用户：规模可以直接估。</li>
+<li>国内平台大幅压缩免费额度或全面收费：独立产品的空间变大。</li>
+<li>国内出现针对会议纪要的执法或诉讼：合规风险上调。</li>
+</ul>
+<h2>市场细分</h2>
+<h3>分类维度</h3>
+<p>按<strong>客群</strong>切：谁在开会、会议记录对他们值多少钱。形态（机器人进会、上传录音、录音硬件）随客群走，不单独作为维度。地区上以中国大陆为主，出海团队单列。</p>
+<h3>赛道地图</h3>
+<table>
+<thead>
+<tr>
+<th>细分</th>
+<th>谁</th>
+<th>会议记录对他们值多少钱</th>
+<th>现有方案</th>
+<th>对栈桥</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A 通用中小团队</td>
+<td>所有开会的人</td>
+<td>省整理时间</td>
+<td>飞书、钉钉、腾讯会议附送</td>
+<td>任务书约束不正面竞争</td>
+</tr>
+<tr>
+<td>B 销售和客户成功</td>
+<td>中小企业里见客户的人</td>
+<td>直接关系成交和跟进</td>
+<td>平台模板（腾讯会议有客户拜访模板）；深维智信、循环智能面向大客户</td>
+<td>纪要变跟进任务正是栈桥长处 [推导]</td>
+</tr>
+<tr>
+<td>C 咨询、调研、用户研究</td>
+<td>做访谈的人</td>
+<td>访谈就是工作产出，要逐字和编码</td>
+<td>通用转写工具；国内没找到专门工具</td>
+<td>空白，但规模没有数字</td>
+</tr>
+<tr>
+<td>D 招聘和人力</td>
+<td>面试官、招聘专员</td>
+<td>面试评价要留档</td>
+<td>Moka 等招聘系统内置</td>
+<td>要接进招聘系统，栈桥没有</td>
+</tr>
+<tr>
+<td>E 出海和跨境团队</td>
+<td>中英混说、跨时区协作的团队</td>
+<td>语言障碍让记录更重要</td>
+<td>平台宣称支持中英混说</td>
+<td>数据在国内是限制，海外合规是短板</td>
+</tr>
+<tr>
+<td>F 教育培训</td>
+<td>老师、培训师、学生</td>
+<td>复习和内训</td>
+<td>免费工具多</td>
+<td>价格敏感，不是栈桥的客户</td>
+</tr>
+<tr>
+<td>G 政企私有部署</td>
+<td>大客户</td>
+<td>合规和保密</td>
+<td>讯飞听见支持私有部署和涉密场景</td>
+<td>栈桥没有大客户和私有部署能力</td>
+</tr>
+</tbody>
+</table>
+<p>律所和医疗不列：任务书排除需要行业资质的功能，律所对保密和私有部署的要求也超出栈桥的能力。</p>
+<h3>各细分的规模线索</h3>
+<p>国内没有任何纪要的使用量或收入披露，下面只是客群的人数和机构数，口径都比细分宽：</p>
+<table>
+<thead>
+<tr>
+<th>细分</th>
+<th>能找到的数字</th>
+<th>口径</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>企业微信连接 1400 万家组织；钉钉 2500 万企业组织、软件付费企业 12 万家</td>
+<td>平台口径，不能相加</td>
+<td>公司陈述</td>
+</tr>
+<tr>
+<td>B</td>
+<td>销售人员没有官方总数</td>
+<td>七普长表里“社会生产服务和生活服务人员”占就业 33.87%，含零售、餐饮、物流，远宽于销售</td>
+<td>国家统计局</td>
+</tr>
+<tr>
+<td>C</td>
+<td>商务服务业企业 406.2 万家、从业 3562.7 万人</td>
+<td>远宽于咨询和调研；市场调查没有单列</td>
+<td>第五次经济普查</td>
+</tr>
+<tr>
+<td>D</td>
+<td>人力资源服务机构 8.1 万家、从业 111.5 万人</td>
+<td>不含企业内部的人力部门</td>
+<td>人社部</td>
+</tr>
+<tr>
+<td>E</td>
+<td>跨境电商主体超过 12 万家；境外企业 5.2 万家、员工 502 万人</td>
+<td>商务部初步统计；对外投资公报</td>
+<td>商务部</td>
+</tr>
+<tr>
+<td>F</td>
+<td>教育法人单位 81.8 万个、从业 2677 万人</td>
+<td>含学校</td>
+<td>第五次经济普查</td>
+</tr>
+</tbody>
+</table>
+<h3>TAM-SAM-SOM</h3>
+<p>只对首选 B 做粗算，单位是元/年。</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>数值</th>
+<th>怎么来的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TAM</td>
+<td>不估</td>
+<td>国内销售人员没有官方总数，硬估没有意义</td>
+</tr>
+<tr>
+<td>SAM：为协作软件付费的中小企业里的销售和客户席位</td>
+<td>约 1.6 亿至 18 亿元，中值约 7 亿元</td>
+<td>付费企业 30 万至 60 万家（钉钉 12 万家，其余按 2.5 至 5 倍假设）× 有销售团队的 30% 至 50% × 每家 5 至 10 席 × 每席每月 30 至 50 元</td>
+</tr>
+<tr>
+<td>SOM：栈桥第一年只靠现有客户</td>
+<td>约 70 万至 230 万元</td>
+<td>8000 个付费团队 × 有销售团队的 30% 至 50% × 首年转化 10% 至 20% × 6 席 × 每席每月 40 元</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>SAM 的上下限相差十倍以上，除钉钉的付费企业数外全部是假设，只用来判断数量级。</li>
+<li><strong>SOM 低于 500 万元的投入</strong>：只卖给现有客户算不过来，必须带来新客户。这一点对任何细分都成立，因为栈桥现有 8000 个团队是天花板。</li>
+<li>每席每月 30 至 50 元的价格参照飞书商业标准版的每人每月 50 元（第三方报道，未核实）和 Otter 年付每月 8.33 美元。</li>
+</ul>
+<h3>能力匹配</h3>
+<table>
+<thead>
+<tr>
+<th>栈桥的条件（任务书假设）</th>
+<th>B 销售</th>
+<th>C 调研</th>
+<th>D 招聘</th>
+<th>E 出海</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>纪要待办直接变任务</td>
+<td><strong>最用得上</strong>：跟进是销售的核心动作</td>
+<td>有用</td>
+<td>一般</td>
+<td>有用</td>
+</tr>
+<tr>
+<td>中小企业线上获客</td>
+<td>用得上</td>
+<td>用得上，但客户分散</td>
+<td>一般，招聘系统是入口</td>
+<td>用得上</td>
+</tr>
+<tr>
+<td>数据在国内</td>
+<td>用得上</td>
+<td>用得上，访谈对象的隐私敏感</td>
+<td>用得上</td>
+<td><strong>限制</strong>：海外客户可能要求海外存储</td>
+</tr>
+<tr>
+<td>没有自有模型、没有视频会议</td>
+<td>要接入平台的会议</td>
+<td>上传录音即可，最不依赖平台</td>
+<td>要接进招聘系统</td>
+<td>同 B</td>
+</tr>
+</tbody>
+</table>
+<h3>候选及排除理由</h3>
+<p><strong>首选假设：B，中小企业的销售和客户成功团队。</strong> [推导]</p>
+<ul>
+<li>客户会议的记录关系到成交；纪要之后要写跟进、变成任务，这是栈桥的长处。</li>
+<li>海外 Gong 证明这一行愿意为会议记录付钱。</li>
+<li>风险：腾讯会议已有客户拜访模板（MEDDICC、BANT）；国内的销售会话智能公司面向大客户，中小企业是否有空间未知。</li>
+</ul>
+<p><strong>备选：C，咨询、调研和用户研究团队。</strong> 最不依赖平台（上传录音即可），国内没有找到专门工具；但规模没有数字。</p>
+<p><strong>备选：D 招聘、E 出海。</strong> D 要接进招聘系统；E 受数据存储和海外合规限制。</p>
+<p><strong>排除</strong>：</p>
+<ul>
+<li>A：平台在送，任务书约束不正面竞争。</li>
+<li>F：价格敏感，不是栈桥的客户。</li>
+<li>G：栈桥没有大客户和私有部署能力，讯飞已经在做。</li>
+</ul>
+<h3>用户研究之后的修订</h3>
+<p>首选细分的判断改为“仍是待验证的假设，并补充反证”。原因：</p>
+<ul>
+<li>307 条公开评论里，销售用纪要做复盘、交接和更新客户管理系统的 12 条全部来自海外。</li>
+<li>国内中小企业的销售一条也没有。</li>
+<li>中文用户里出现的是学生、职场人和做访谈的研究者，抱怨集中在额度和准确率。</li>
+</ul>
+<p>首选没有被否定，但也没有得到国内用户的直接支持。机会排序时，它不能被当作已经验证的需求。</p>
+<h3>局限、可推翻条件及后续</h3>
+<ul>
+<li>细分在用户研究之前划定，是假设。</li>
+<li>国内销售人员、咨询调研从业者没有官方数字；SAM 主要靠假设。</li>
+<li>平台的价格和免费额度未知。</li>
+<li>栈桥的能力来自任务书假设。</li>
+</ul>
+<p>出现以下情况，首选要改：</p>
+<ul>
+<li>用户研究显示销售团队对平台模板已经满意：B 下降。</li>
+<li>评论里集中出现访谈、调研场景的抱怨：C 上升。</li>
+<li>平台披露纪要付费数据：规模要重算。</li>
+</ul>
+<h2>竞品</h2>
+<h3>样本与范围</h3>
+<p>8 个产品，分三组：</p>
+<ul>
+<li>国内平台内置：飞书妙记、腾讯会议 AI 纪要、钉钉 AI 听记。</li>
+<li>国内独立产品：讯飞听见、通义听悟。</li>
+<li>海外独立产品，作参照：Otter、Granola、Fathom。</li>
+</ul>
+<p>价格和功能都按 2026 年 12 月能看到的页面或报道记录。国内三家平台的企业版价格页没有读取成功，纪要的价格和免费额度都标为未知。行业工具没有逐个建档，只作为线索：销售会话智能有深维智信、循环智能和海外的 Gong，招聘有 Moka。</p>
+<h3>单品档案</h3>
+<table>
+<thead>
+<tr>
+<th>产品</th>
+<th>形态</th>
+<th>价格（口径）</th>
+<th>用户量（口径）</th>
+<th>突出点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>飞书妙记</td>
+<td>内置于飞书会议，也能录音或上传</td>
+<td>AI 高级会员个人每月 69 元；妙记额度未显示</td>
+<td>未披露</td>
+<td>说话人区分、待办，和飞书文档、任务打通</td>
+</tr>
+<tr>
+<td>腾讯会议 AI 纪要</td>
+<td>内置于腾讯会议</td>
+<td>未知</td>
+<td>腾讯会议累计 4 亿以上，不是纪要用户</td>
+<td>AI 托管代为参会；客户拜访模板（MEDDICC、BANT）</td>
+</tr>
+<tr>
+<td>钉钉 AI 听记</td>
+<td>内置于钉钉，配录音卡片</td>
+<td>软件单价未找到；A1 Pro 1299 元，前 6 个月每月送 1500 分钟</td>
+<td>未披露</td>
+<td>36 个场景模板、同声传译</td>
+</tr>
+<tr>
+<td>讯飞听见</td>
+<td>独立应用、网页、硬件</td>
+<td>随录音环的会员每年 198 元（基础）或 518 元（高级）</td>
+<td>公司宣称超过 1 亿</td>
+<td>转写品牌；私有部署、涉密场景</td>
+</tr>
+<tr>
+<td>通义听悟</td>
+<td>网页和云接口</td>
+<td>接口每小时 0.6 元</td>
+<td>未披露</td>
+<td>便宜的转写接口，逐字稿为主</td>
+</tr>
+<tr>
+<td>Otter</td>
+<td>机器人进会，加应用</td>
+<td>Pro 年付每月 8.33 美元；免费每月 300 分钟</td>
+<td>累计 3500 万；年化收入超过 1 亿美元</td>
+<td>免费档、客户管理系统集成</td>
+</tr>
+<tr>
+<td>Granola</td>
+<td>桌面端录音，不派机器人</td>
+<td>Business 每人每月 14 美元</td>
+<td>未披露；估值 15 亿美元</td>
+<td>没有机器人，在用户自己的笔记上补全</td>
+</tr>
+<tr>
+<td>Fathom</td>
+<td>机器人进会，或不派机器人（测试版）</td>
+<td>Premium 年付每月 16 美元；Business 25 美元</td>
+<td>未披露</td>
+<td>免费不限次；Business 档同步客户管理系统、给评分卡</td>
+</tr>
+</tbody>
+</table>
+<p>所有“目标用户”“痛点”字段都是厂商宣称，只是待验证的假设。</p>
+<h3>功能与技术比较</h3>
+<ul>
+<li><strong>转写和总结都做到了。</strong> 8 个产品都有转写、说话人区分、总结和待办，差别不在这里。</li>
+<li><strong>入口分三种。</strong></li>
+<li>平台内置：纪要直接从会议里生成。</li>
+<li>机器人进会：Otter、Fathom。</li>
+<li>不派机器人：Granola 用桌面端录音，钉钉和讯飞用录音硬件。</li>
+</ul>
+<p>从 Granola、Fathom 的测试版和两家国内硬件看，不派机器人正在成为卖点。
+- <strong>下游动作是差异所在。</strong>
+  - 飞书接自己的文档和任务。
+  - 腾讯会议接元宝，并有客户拜访模板。
+  - Fathom 和 Otter 写进客户管理系统。
+  - 国内没有看到写进第三方客户管理系统的做法。
+- <strong>技术来源。</strong> 平台用自家模型，飞书推测为豆包，钉钉用通义，讯飞用自家。通义听悟的接口每小时 0.6 元，说明没有自有模型也能做，但同样没有技术壁垒。</p>
+<h3>商业与市场验证</h3>
+<ul>
+<li><strong>海外独立产品收得上钱。</strong> Otter 年化收入超过 1 亿美元，Fathom 自称两年收入增长 90 倍并被 Superhuman 收购，Granola 估值 15 亿美元。这些都是海外的数字，而且是公司口径。</li>
+<li><strong>国内独立产品要么靠品牌和硬件，要么做接口。</strong> 讯飞把会员和录音硬件捆在一起，通义听悟按时长卖接口。两家都没有披露纪要业务的收入。</li>
+<li><strong>国内平台把纪要做成套餐的一部分。</strong> 钉钉甚至用硬件附送分钟。纪要单独值多少钱，国内没有可见的价格。</li>
+<li><strong>销售场景已经有人在做。</strong></li>
+<li>国内：腾讯会议有客户拜访模板；深维智信、循环智能面向大客户。</li>
+<li>海外：Fathom 和 Otter 有面向销售的档位或功能。</li>
+</ul>
+<p>对栈桥的首选细分来说，这意味着空间不是空白，而在“中小企业、纪要变跟进任务”这一段。</p>
+<h3>可迁移能力</h3>
+<p>栈桥（任务书假设）可以借鉴的：</p>
+<ul>
+<li><strong>从 Granola 学</strong>：不派机器人。用户在自己电脑上录音，不用进别人的会，绕开机器人进会的反感和合规问题。</li>
+<li><strong>从 Fathom 学</strong>：免费档足够用，再按团队和客户管理系统同步分档收费。</li>
+<li><strong>从飞书学</strong>：纪要和任务、文档在一个地方。这正是栈桥已有的长处。</li>
+<li><strong>不能学的</strong>：讯飞的私有部署和腾讯会议的会议入口，栈桥没有这些条件。</li>
+</ul>
+<h3>需求假设</h3>
+<p>下面全部来自竞品的宣称和定位，不是用户需求证据，要在用户研究里检验：</p>
+<ol>
+<li>用户想要会议自动变成待办，并分派到人。</li>
+<li>销售想让客户会议的纪要直接进客户管理系统或跟进记录。</li>
+<li>用户反感机器人进会。</li>
+<li>平台送的纪要对多数人已经够用。</li>
+<li>访谈和调研用户需要逐字稿和编码，通用纪要满足不了。</li>
+</ol>
+<h3>局限、可推翻条件及后续</h3>
+<ul>
+<li>国内三家平台的企业版价格和纪要免费额度没有取到，这是最大的缺口。</li>
+<li>Fireflies 的价格没有取到，所以没有建档。</li>
+<li>国内没有找到面向访谈和调研的纪要工具。检索没有覆盖公众号和小程序。</li>
+<li>用户评价主要来自自媒体单人对比，样本很小。</li>
+</ul>
+<p>出现以下情况，判断要改：</p>
+<ul>
+<li>取到平台的纪要价格和额度，而且免费额度很低：独立产品的空间变大。</li>
+<li>平台模板在销售用户的评价里已经够用：首选细分要降级。</li>
+<li>找到国内调研访谈工具并有用户：“调研空白”这条不成立。</li>
+</ul>
+<h2>用户研究</h2>
+<h3>样本</h3>
+<ul>
+<li><strong>规模</strong>：307 条公开陈述，全部为转述，不保留原文和用户名。270 条描述行为，37 条是看法。</li>
+<li><strong>来源</strong>：</li>
+<li>Trustpilot 132 条</li>
+<li>美国区苹果应用商店 87 条</li>
+<li>Hacker News 53 条</li>
+<li>中国区苹果应用商店 25 条</li>
+<li>中文网页 10 条（少数派 7、V2EX 搜索摘要 2、什么值得买 1）</li>
+<li><strong>产品</strong>：Otter 87 条、Fireflies 54 条、Granola 33 条、Read AI 27 条、Fathom 25 条、讯飞听见 24 条、tl;dv 15 条。飞书妙记只有 5 条，通义听悟 5 条，钉钉和腾讯会议的纪要没有找到专门评论。</li>
+<li><strong>偏差</strong>：</li>
+<li>Trustpilot 只读了首页和关键词页（bot、privacy、price 等），偏向投诉。</li>
+<li>Fathom 的页面几乎全是五星。</li>
+<li>部分 Otter 评价自称受邀撰写。</li>
+<li>知乎、小红书、V2EX 无法读取。</li>
+<li><strong>口径</strong>：条数反映能读到什么、怎么筛选，不是比例。一条陈述可以带多个主题。</li>
+</ul>
+<p><strong>最大的局限</strong>：栈桥的目标在国内，而样本约九成是海外产品。国内平台用户对内置纪要的看法，本次几乎没有证据。</p>
+<h3>主题</h3>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>条数（行为）</th>
+<th>中文</th>
+<th>要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>价格和免费额度</td>
+<td>66（57）+ 29</td>
+<td>10 条以上</td>
+<td>抱怨的是规则：截断、静默过期、套餐叠套餐、自动续年费、取消难</td>
+</tr>
+<tr>
+<td>替代方案</td>
+<td>64（62）</td>
+<td>有</td>
+<td>两步链路（转写和总结分开）、本地开源工具、平台自带功能</td>
+</tr>
+<tr>
+<td>机器人进会</td>
+<td>58（54）</td>
+<td>1 条（会前宣布录音）</td>
+<td>非用户被录、机器人反复进会、组织禁用</td>
+</tr>
+<tr>
+<td>行业场景</td>
+<td>52（51）</td>
+<td>少量</td>
+<td>课堂、销售、面试、访谈、问诊、教会</td>
+</tr>
+<tr>
+<td>隐私</td>
+<td>49（38）</td>
+<td>3 条</td>
+<td>被录音、营销邮件、AI 总结自己不在的群聊</td>
+</tr>
+<tr>
+<td>准确率和说话人</td>
+<td>39（30）+ 16</td>
+<td>有</td>
+<td>张冠李戴引发争执；中英、粤英混说识别差</td>
+</tr>
+<tr>
+<td>故障</td>
+<td>37（31）</td>
+<td>有</td>
+<td>手机端上传失败、切换应用录音中断</td>
+</tr>
+<tr>
+<td>待办和集成</td>
+<td>13 + 23</td>
+<td>1 条</td>
+<td>推到 Todoist、ClickUp、Trello、客户管理系统</td>
+</tr>
+<tr>
+<td>平台自带够不够</td>
+<td>12（12）</td>
+<td>3 条</td>
+<td>正反都有</td>
+</tr>
+</tbody>
+</table>
+<h3>需求（JTBD）</h3>
+<table>
+<thead>
+<tr>
+<th>需求</th>
+<th>谁</th>
+<th>证据强度</th>
+<th>对栈桥</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>准确知道谁说了什么</td>
+<td>所有多人会议的记录者</td>
+<td>部分验证，中外都有</td>
+<td>栈桥没有自有模型，只能靠选接口和让用户改正</td>
+</tr>
+<tr>
+<td>待办变成分派到人的任务</td>
+<td>团队负责人、项目经理、销售</td>
+<td>部分验证，<strong>海外为主</strong>，中文 1 条</td>
+<td>正是栈桥的长处，但国内需求没有直接证据</td>
+</tr>
+<tr>
+<td>不被别人的机器人录音</td>
+<td>被录到的同事、客户、供应商</td>
+<td>已验证（海外）</td>
+<td>不派机器人是可取的方向</td>
+</tr>
+<tr>
+<td>收费规则清楚、不被截断</td>
+<td>付费和试用用户</td>
+<td>已验证，中外都有</td>
+<td>定价设计可以做出差异</td>
+</tr>
+<tr>
+<td>销售会后的跟进和交接</td>
+<td>海外销售团队</td>
+<td>部分验证，<strong>国内 0 条</strong></td>
+<td>首选细分没有得到国内支持</td>
+</tr>
+<tr>
+<td>访谈逐字可靠</td>
+<td>研究者、面试官、记者</td>
+<td>部分验证，样本小、正反都有</td>
+<td>不足以支撑一个细分</td>
+</tr>
+<tr>
+<td>转写和总结分开、自己选 AI</td>
+<td>熟练用户</td>
+<td>部分验证，少数人</td>
+<td>说明开放导出和接口有价值</td>
+</tr>
+</tbody>
+</table>
+<h3>和竞品假设对照</h3>
+<p>竞品研究提出的五条需求假设，在评论里的情况：</p>
+<ol>
+<li>会议自动变成待办并分派到人：海外有人这样用；国内几乎没有直接证据。</li>
+<li>销售纪要进客户管理系统：海外有，国内没有。</li>
+<li>反感机器人进会：成立，但主要是被录到的非用户在反感，不是用户本人。</li>
+<li>平台送的纪要对多数人够用：正反都有。Teams 用户说独立工具多余，也有人因为准确率离开 Teams。中文里有人主动推荐免费的飞书妙记。</li>
+<li>访谈调研需要逐字稿：有，但样本很小。也有面试官认为 AI 记录几乎没价值。</li>
+</ol>
+<h3>意外发现</h3>
+<ul>
+<li><strong>非用户是一个群体。</strong> 他们不付费，却决定了机器人在组织里能不能留下。</li>
+<li><strong>中文用户的替代方案是免费平台。</strong> 讯飞听见出问题时，有人推荐飞书妙记、元宝甚至微信。这和行业研究里“平台送到够用”的风险一致。</li>
+<li><strong>飞书内部的套餐叠加也招来不满。</strong> 有人付了 AI 高级会员年费，仍被告知要另买豆包会员才能看智能纪要。平台的收费规则也不清楚。</li>
+</ul>
+<h3>修订上游</h3>
+<p>首选细分（中小企业销售）的判断补充了反证：销售场景的行为证据全部来自海外，国内样本里没有一条。判断仍是待验证的假设，没有被否定。细分阶段和竞品阶段已经重新结束。</p>
+<h3>局限、可推翻条件及后续</h3>
+<ul>
+<li>中文样本 35 条，其中 24 条来自讯飞听见。飞书、钉钉、腾讯会议的纪要评论几乎没有。</li>
+<li>Trustpilot 用关键词筛选，投诉被放大。</li>
+<li>所有陈述都是自述，没有核实。</li>
+<li>没有做访谈。</li>
+</ul>
+<p>出现以下情况，结论要改：</p>
+<ul>
+<li>国内社区或访谈里，中小企业销售大量提到会后跟进：首选细分上升。</li>
+<li>国内平台用户普遍对内置纪要满意：独立产品的空间更小。</li>
+<li>国内出现对会议录音的集中投诉：不派机器人的价值在国内也成立。</li>
+</ul>
+<p>下一步优先做 8 到 12 个国内中小企业销售负责人的访谈。访谈提纲见机会结论的后续部分。</p>
+<h2>机会</h2>
+<h3>供需对照</h3>
+<table>
+<thead>
+<tr>
+<th>需求</th>
+<th>平台（飞书、腾讯会议、钉钉）</th>
+<th>国内独立（讯飞、听悟）</th>
+<th>海外独立</th>
+<th>缺口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>准确知道谁说了什么</td>
+<td>有，仍被抱怨</td>
+<td>有，仍被抱怨</td>
+<td>有，仍被抱怨</td>
+<td>人人有，没有人做好；栈桥没有自有模型，不是它的机会</td>
+</tr>
+<tr>
+<td>待办变成分派到人的任务</td>
+<td>飞书接自己的任务；腾讯、钉钉停在纪要</td>
+<td>没有</td>
+<td>Fathom、Fireflies 推到项目工具</td>
+<td><strong>国内跨平台的会后任务没人做</strong></td>
+</tr>
+<tr>
+<td>销售会后跟进</td>
+<td>腾讯会议有客户拜访模板</td>
+<td>没有</td>
+<td>Fathom、Gong</td>
+<td>中小企业销售没有专门工具，但国内需求无证据</td>
+</tr>
+<tr>
+<td>访谈逐字可靠</td>
+<td>通用</td>
+<td>通用</td>
+<td>通用</td>
+<td>空白，需求可能小</td>
+</tr>
+<tr>
+<td>不被别人的机器人录音</td>
+<td>平台不放第三方机器人</td>
+<td>硬件和上传</td>
+<td>Granola、Fathom 测试版</td>
+<td>国内不成问题</td>
+</tr>
+<tr>
+<td>收费规则清楚</td>
+<td>套餐叠加</td>
+<td>截断、静默过期</td>
+<td>自动续费</td>
+<td>人人有问题，但正面竞争免费平台</td>
+</tr>
+</tbody>
+</table>
+<h3>排序</h3>
+<p>评分为模型给出，满分 100，用默认权重。“硬性条件”指一票否决项：需求、工程、商业、隐私、战略资源、知识产权。</p>
+<table>
+<thead>
+<tr>
+<th>排名</th>
+<th>机会</th>
+<th>分数</th>
+<th>硬性条件</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>纪要接进任务：任何来源的纪要或录音在栈桥里变成分派到人、能追踪的任务</td>
+<td>68</td>
+<td>需求、商业、隐私有条件；工程、战略通过</td>
+<td>入选</td>
+</tr>
+<tr>
+<td>2</td>
+<td>中小企业销售的会后跟进</td>
+<td>61</td>
+<td>需求未知；其余有条件</td>
+<td>入选，和第一名同一轮验证</td>
+</tr>
+<tr>
+<td>3</td>
+<td>访谈调研团队的可靠逐字</td>
+<td>55</td>
+<td>有条件</td>
+<td>备选</td>
+</tr>
+<tr>
+<td>—</td>
+<td>不派机器人的采集</td>
+<td>49 至 57</td>
+<td>商业不通过</td>
+<td>并入第一名，作为采集方式</td>
+</tr>
+<tr>
+<td>—</td>
+<td>额度清楚的独立纪要应用</td>
+<td>55 至 63</td>
+<td>商业、战略不通过</td>
+<td>不推进；作为定价原则</td>
+</tr>
+<tr>
+<td>—</td>
+<td>出海团队中英混说</td>
+<td>48</td>
+<td>隐私、战略不通过</td>
+<td>不推进</td>
+</tr>
+</tbody>
+</table>
+<h3>为什么是第一名</h3>
+<ul>
+<li><strong>不和平台比纪要。</strong> 任务书约束不正面竞争。这个机会把平台的纪要当输入，而不是对手。</li>
+<li><strong>落在栈桥的长处上。</strong> 纪要和任务在一起，正是栈桥已有的（任务书假设）。</li>
+<li><strong>成本低。</strong> 上传录音走接口，每小时约 0.6 元；抽待办用大模型。</li>
+<li><strong>差异只对一部分团队成立。</strong> 飞书用户已经在套件里打通。真正的目标是用腾讯会议或钉钉开会、用栈桥管项目的团队。</li>
+</ul>
+<h3>最可能一票否决的问题</h3>
+<p><strong>国内需求没有直接证据。</strong> 两个入选机会的行为证据几乎全部来自海外：海外有约 32 条待办和集成的陈述、12 条销售陈述，而国内中文评论里出现的是额度和准确率。唯一的国内反证是一条“同事会后十分钟发出带负责人的纪要”。</p>
+<p>第二个风险是<strong>账</strong>：只靠现有客户，首年约 70 万至 230 万元，低于 500 万元投入，必须带来新客户。</p>
+<h3>建议的验证（未执行）</h3>
+<ol>
+<li><strong>访谈</strong>：8 到 12 个用腾讯会议或钉钉开会、用栈桥管项目的团队负责人，加 6 到 8 个中小企业销售负责人。问会后待办和客户跟进现在怎么做、丢过什么、花多少时间。</li>
+<li><strong>现有客户里的入口</strong>：放一个“上传录音生成任务”的入口，看两周内的使用率和重复使用。</li>
+<li><strong>核对国内录音同意的规则</strong>，在动手前完成。</li>
+</ol>
+<p>这些都还没有做，结果留空。是否投入由人决定。</p>
+<h3>局限、可推翻条件及后续</h3>
+<ul>
+<li>评分由模型给出，没有人工复核。</li>
+<li>用户证据约九成来自海外产品，国内平台用户的声音缺失。</li>
+<li>栈桥的能力、客户数和预算全部来自任务书假设。</li>
+<li>国内平台的纪要价格和免费额度未知。</li>
+</ul>
+<p>出现以下情况，排序要改：</p>
+<ul>
+<li>访谈中多数团队负责人说会后待办经常丢：第一名的需求项上调。</li>
+<li>腾讯会议或钉钉开放待办同步到第三方项目工具并免费：第一名的差异下降。</li>
+<li>国内中小企业销售普遍不写跟进：第二名不推进。</li>
+</ul>
+<h2>与公开专业材料的对比</h2>
+<blockquote>
+<p>方法演示，非投资或采购建议。</p>
+<p>状态：对标清单在调研开始前定下；对比正文在一页决策摘要定稿之后写成，标题里的数字已恢复。</p>
+</blockquote>
+<h3>对标清单</h3>
+<p>清单于 2026-12-04 定下，只记机构、链接、日期、地区和指标类型。调研过程中不读取这些页面，也不把它们当来源。</p>
+<p>标题里的数字原先用 <code>[数字]</code> 遮住，对比正文写完后已恢复。</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>机构</th>
+<th>标题（数字已遮）</th>
+<th>链接</th>
+<th>发布日期</th>
+<th>地区</th>
+<th>含哪类指标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>艾媒咨询</td>
+<td>2025年中国白领工作者最常使用的AI工具类型数据分析：办公AI助手以57.27%的占比高居榜首</td>
+<td><a href="https://www.iimedia.cn/c1061/109369.html">艾媒网</a></td>
+<td>2026-02-15</td>
+<td>中国大陆</td>
+<td>白领常用 AI 工具类型的占比，单列“会议协作类 AI”。是用户采用率，不是市场规模</td>
+</tr>
+<tr>
+<td>2</td>
+<td>IDC 中国（相邻口径，仅作参考）</td>
+<td>AI颠覆会议体验，混合云+会议屏成新风口，IDC发布2024年中国视频会议研究报告</td>
+<td><a href="https://www.idc.com/?p=104480">IDC</a></td>
+<td>2025-06-27</td>
+<td>中国大陆</td>
+<td>视频会议（硬件会议、云会议）的市场规模、增速、厂商份额；没有 AI 纪要的专项数据</td>
+</tr>
+</tbody>
+</table>
+<p>没能列入的：</p>
+<ul>
+<li><strong>没有任何一家机构有 AI 会议纪要软件的市场规模或厂商份额的免费页面。</strong> 查过 Gartner、Forrester、IDC、Canalys、Omdia、艾瑞、头豹、沙利文、量子位智库、海比研究、甲子光年、亿欧智库、易观、中国信通院。</li>
+<li>Forrester 的智能会议趋势报告需要付费，不用。</li>
+<li>头豹的 AI 会议硬件词条只见于第三方研报站转载，口径是硬件，不用。</li>
+<li>付费报告商和转售页（QYResearch、Research and Markets、Market.us、华经情报网等）不用。</li>
+<li>自媒体转载付费报告商的“市场占有率排名”不用。</li>
+<li>厂商博客和统计汇编站不用。</li>
+<li>公众号上的机构文章没有检索，可能有遗漏。</li>
+</ul>
+<h3>盲跑的边界</h3>
+<ul>
+<li>第 1 条的标题透露了“办公 AI 助手在白领常用 AI 工具中排第一”这一方向，定清单时已被看到，无法撤回。</li>
+<li><strong>覆盖很窄</strong>：两条都不是 AI 会议纪要软件的规模口径。对标只能检验“会议类 AI 的使用是否普遍”和“平台公司在会议里的地位”，检验不了细分测算。</li>
+<li>调研用的来源里也可能转引这些机构。规则是：遇到就跳过，不记为证据，不用于推算。</li>
+<li>因此这是“不引用、不推算”意义上的盲跑，不是“完全没见过”意义上的盲跑。</li>
+</ul>
+<h3>调研里用什么代替机构数据</h3>
+<p>规模和细分只用下面这些自下而上地推：</p>
+<ul>
+<li>政府统计（国家统计局、人社部、商务部等）。</li>
+<li>公司财报、公告、融资公告、负责人的实名陈述。</li>
+<li>官方产品页、定价页、接口价目表。</li>
+<li>对公司披露事实的新闻报道。</li>
+</ul>
+<h3>对比正文</h3>
+<p>写于 2026-12-04，在一页决策摘要定稿之后。两页都已读取。下面只用页面正文，不用图表里看不到的数字。</p>
+<h4>机构说了什么</h4>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>机构</th>
+<th>关键数字</th>
+<th>口径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>艾媒咨询</td>
+<td>白领最常用的 AI 工具类型里，办公 AI 助手（例举飞书 AI、钉钉 AI、WPS AI）占 57.27%，排第一；会议协作类 AI（例举 Zoom AI、腾讯会议 AI 纪要）占 9.91%，八类中倒数第二。文章解释为“应用场景更聚焦于特定岗位”</td>
+<td>2025 年调研数据的摘录；样本量、方法、时间没有写在文章里</td>
+</tr>
+<tr>
+<td>2</td>
+<td>IDC 中国</td>
+<td>2024 年中国视频会议市场 9.8 亿美元（约 70.2 亿元），增长 6.1%；其中硬件 6.7 亿美元（约 48.1 亿元），云会议 3.0 亿美元（约 22.0 亿元），增长 13.2%；格局“相对稳定”，正文没有厂商份额；AI 正在融入会议，没有纪要的数字</td>
+<td>2024 年实际值；相邻口径</td>
+</tr>
+</tbody>
+</table>
+<h4>逐项对照</h4>
+<table>
+<thead>
+<tr>
+<th>本研究的判断</th>
+<th>机构材料</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口在平台手里，平台把纪要打包进套件</td>
+<td>艾媒：办公 AI 助手（飞书、钉钉）57.27%，远高于会议协作类 AI 的 9.91%；会议类的例子是腾讯会议 AI 纪要</td>
+<td><strong>一致</strong>。白领用到的 AI 主要是平台自带的，单独的会议类 AI 用得少</td>
+</tr>
+<tr>
+<td>用 AI 记会已经普遍</td>
+<td>艾媒：只有 9.91% 的白领把会议协作类 AI 列为最常用</td>
+<td><strong>需要修正</strong>。行业研究里“已经很普遍”的说法偏强。这个数字可能低估，因为平台的纪要会被归进“办公 AI 助手”，但单独来看，会议类 AI 并不普遍</td>
+</tr>
+<tr>
+<td>价值在特定岗位和场景（销售、访谈）</td>
+<td>艾媒作者的解释：会议类 AI 的场景聚焦特定岗位</td>
+<td><strong>方向一致</strong>，但这是作者的解释，不是调研数据</td>
+</tr>
+<tr>
+<td>首选细分 SAM 约 1.6 亿至 18 亿元，中值约 7 亿元</td>
+<td>IDC：整个国内云会议市场 2024 年约 22 亿元</td>
+<td><strong>很可能偏高</strong>。只算中小企业销售席位的纪要，中值就相当于整个云会议市场的三分之一；上限 18 亿元接近整个云会议市场，不可信。两者口径不同（一个是会议软件收入，一个是纪要席位的潜在支出），但国内为会议软件付费的总量就这么大，SAM 应看作上限附近的粗估，实际可能在下限一侧</td>
+</tr>
+<tr>
+<td>SOM 只靠现有客户约 70 万至 230 万元，低于投入</td>
+<td>机构没有对应口径</td>
+<td>无法对照；对 SAM 偏高的修正，只会让“必须带来新客户”这一条更强</td>
+</tr>
+<tr>
+<td>平台格局</td>
+<td>IDC 没有在正文给出厂商份额</td>
+<td>无法对照</td>
+</tr>
+</tbody>
+</table>
+<h4>对建议的影响</h4>
+<p><strong>建议不变，把握程度仍为低。</strong></p>
+<ul>
+<li>艾媒的数字支持“不做独立纪要应用、不和平台比纪要”的判断。</li>
+<li>IDC 的数字说明细分测算偏高。第一名“纪要接进任务”本来就不依赖一个大的纪要市场，而依赖栈桥能不能带来新客户，所以排序不变。</li>
+<li>第二名“中小企业销售的会后跟进”的市场项应当下调，它和第一名的差距会拉大。</li>
+</ul>
+<h4>本研究没有做到的</h4>
+<ul>
+<li>没有国内 AI 纪要的使用量或收入数字，机构也没有免费公开的。</li>
+<li>艾媒的样本量和方法没有读取，9.91% 的口径不完全清楚。</li>
+<li>IDC 的厂商份额在图表里，没有读取。</li>
+</ul>
+<h2>来源</h2>
+<p>编号是工作区里的记录编号。摘录是转述，不是原文。</p>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>标题</th>
+<th>发布方</th>
+<th>发布日期</th>
+<th>取用日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EVD-BRIEF</td>
+<td>任务书：AI 会议纪要软件，下一步该打哪个细分客群（虚构公司画像与约束）</td>
+<td>showcase 任务书</td>
+<td>2026-12-04</td>
+<td>2026-12-04</td>
+<td>本地材料</td>
+</tr>
+<tr>
+<td>EVD-CENSUS-OCC</td>
+<td>中国人口普查年鉴-2020 表 2-2（长表抽样）</td>
+<td>国家统计局</td>
+<td>2022-01-01</td>
+<td>2026-12-04</td>
+<td><a href="https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/B0202.jpg">链接</a></td>
+</tr>
+<tr>
+<td>EVD-CNNIC-57</td>
+<td>第 57 次中国互联网络发展状况统计报告</td>
+<td>CNNIC</td>
+<td>2026-03-04</td>
+<td>2026-12-04</td>
+<td><a href="https://www.cnnic.cn/NMediaFile/2026/0304/MAIN1772588317069TUXN3827X8.pdf">链接</a></td>
+</tr>
+<tr>
+<td>EVD-CROSSBORDER</td>
+<td>商务部：跨境电商主体已超 12 万家</td>
+<td>中国政府网</td>
+<td>2024-06-01</td>
+<td>2026-12-04</td>
+<td><a href="https://www.gov.cn/lianbo/bumen/202406/content_6955410.htm">链接</a></td>
+</tr>
+<tr>
+<td>EVD-CSDN-COMPARE</td>
+<td>国内会议纪要工具对比</td>
+<td>CSDN 转载</td>
+<td>未注明</td>
+<td>2026-12-04</td>
+<td><a href="https://damodev.csdn.net/6aa3cfc6caa31c02abbf0242.html">链接</a></td>
+</tr>
+<tr>
+<td>EVD-DEEPSEEK-PRICE</td>
+<td>DeepSeek API 价格</td>
+<td>DeepSeek</td>
+<td>2026-11-18</td>
+<td>2026-12-04</td>
+<td><a href="https://api-docs.deepseek.com/zh-cn/quick_start/pricing">链接</a></td>
+</tr>
+<tr>
+<td>EVD-DT-A1PRO</td>
+<td>钉钉 A1 Pro 发布</td>
+<td>凤凰网科技</td>
+<td>2026-04-30</td>
+<td>2026-12-04</td>
+<td><a href="https://tech.ifeng.com/c/8skTFqLNNjR">链接</a></td>
+</tr>
+<tr>
+<td>EVD-DT-AI1</td>
+<td>钉钉十周年推出 AI 1.0 版本</td>
+<td>新华网</td>
+<td>2025-08-25</td>
+<td>2026-12-04</td>
+<td><a href="https://www.news.cn/tech/20250825/b0cc089a643b4fad928faae830737a6c/c.html">链接</a></td>
+</tr>
+<tr>
+<td>EVD-DT-TINGJI-UPD</td>
+<td>钉钉 AI 听记同传全量上线</td>
+<td>量子位</td>
+<td>2026-01-20</td>
+<td>2026-12-04</td>
+<td><a href="https://www.qbitai.com/2026/01/370463.html">链接</a></td>
+</tr>
+<tr>
+<td>EVD-DT-USERS</td>
+<td>钉钉 7.5 发布</td>
+<td>新京报</td>
+<td>2024-01-09</td>
+<td>2026-12-04</td>
+<td><a href="https://m.bjnews.com.cn/detail/1704788856169873.html">链接</a></td>
+</tr>
+<tr>
+<td>EVD-ECON-CENSUS-2</td>
+<td>第五次全国经济普查公报（第二号）</td>
+<td>国家统计局</td>
+<td>2024-12-26</td>
+<td>2026-12-04</td>
+<td><a href="https://www.stats.gov.cn/sj/zxfb/202412/t20241226_1957897.html">链接</a></td>
+</tr>
+<tr>
+<td>EVD-ECON-CENSUS-4</td>
+<td>第五次全国经济普查公报（第四号）</td>
+<td>国家统计局</td>
+<td>2026-05-08</td>
+<td>2026-12-04</td>
+<td><a href="https://www.stats.gov.cn/sj/tjgb/jjpcgb/qgjpgb/202605/t20260508_1963637.html">链接</a></td>
+</tr>
+<tr>
+<td>EVD-FATHOM-A</td>
+<td>Fathom raises $17M Series A</td>
+<td>Business Wire</td>
+<td>2024-09-19</td>
+<td>2026-12-04</td>
+<td><a href="https://www.businesswire.com/news/home/20240919574576/en">链接</a></td>
+</tr>
+<tr>
+<td>EVD-FATHOM-PRICE</td>
+<td>Fathom pricing</td>
+<td>Fathom</td>
+<td>未注明</td>
+<td>2026-12-04</td>
+<td><a href="https://www.fathom.ai/pricing">链接</a></td>
+</tr>
+<tr>
+<td>EVD-FATHOM-SH</td>
+<td>Superhuman acquires Fathom</td>
+<td>Superhuman</td>
+<td>2026-09-14</td>
+<td>2026-12-04</td>
+<td><a href="https://blog.superhuman.com/superhuman-acquires-fathom/">链接</a></td>
+</tr>
+<tr>
+<td>EVD-FEISHU-APPSTORE</td>
+<td>飞书 App Store 内购项目</td>
+<td>Apple App Store</td>
+<td>未注明</td>
+<td>2026-12-04</td>
+<td><a href="https://apps.apple.com/cn/app/id1401729613">链接</a></td>
+</tr>
+<tr>
+<td>EVD-FEISHU-ARR</td>
+<td>飞书大会 2026</td>
+<td>中国金融信息网</td>
+<td>2026-09-15</td>
+<td>2026-12-04</td>
+<td><a href="https://www.cnfin.com/gs-lb/detail/20260915/4470235_1.html">链接</a></td>
+</tr>
+<tr>
+<td>EVD-FEISHU-MIAOJI</td>
+<td>飞书妙记介绍</td>
+<td>飞书</td>
+<td>2025-12-01</td>
+<td>2026-12-04</td>
+<td><a href="https://www.feishu.cn/content/article/7578773484596153570">链接</a></td>
+</tr>
+<tr>
+<td>EVD-FEISHU-SEAT</td>
+<td>飞书换帅、钉钉 50 元一人收费</td>
+<td>quasa（第三方媒体）</td>
+<td>未注明</td>
+<td>2026-12-04</td>
+<td><a href="https://quasa.io/zh/media/fei-shu-huan-shi-ding-ding-50cnyan-ren-shou-fei-dui-shang-9800cnyan-nian-qi">链接</a></td>
+</tr>
+<tr>
+<td>EVD-FIREFLIES-1B</td>
+<td>Fireflies $1B valuation</td>
+<td>Fireflies</td>
+<td>2025-06-12</td>
+<td>2026-12-04</td>
+<td><a href="https://fireflies.ai/blog/fireflies-1-billion-valuation/">链接</a></td>
+</tr>
+<tr>
+<td>EVD-FIREFLIES-BIPA</td>
+<td>Lawsuit alleges Fireflies.AI illegally collects biometric data</td>
+<td>National Law Review</td>
+<td>2025-12-22</td>
+<td>2026-12-04</td>
+<td><a href="https://natlawreview.com/article/lawsuit-alleges-firefliesai-corp-illegally-collects-biometric-data-virtual-meetings">链接</a></td>
+</tr>
+<tr>
+<td>EVD-GONG-300M</td>
+<td>Gong surpasses $300M ARR</td>
+<td>Gong</td>
+<td>2025-03-05</td>
+<td>2026-12-04</td>
+<td><a href="https://www.gong.io/press/gong-surpasses-300m-arr-amid-increased-demand-for-ai-powered-revenue-solutions">链接</a></td>
+</tr>
+<tr>
+<td>EVD-GOOGLE-BUNDLE</td>
+<td>Expanding Google AI to more of Google Workspace</td>
+<td>Google Workspace Updates</td>
+<td>2025-01-15</td>
+<td>2026-12-04</td>
+<td><a href="https://workspaceupdates.googleblog.com/2025/01/expanding-google-ai-to-more-of-google-workspace.html">链接</a></td>
+</tr>
+<tr>
+<td>EVD-GRANOLA-C</td>
+<td>Granola raises $125M, hits $1.5B valuation</td>
+<td>TechCrunch</td>
+<td>2026-03-25</td>
+<td>2026-12-04</td>
+<td><a href="https://techcrunch.com/2026/03/25/granola-raises-125m-hits-1-5b-valuation-as-it-expands-from-meeting-notetaker-to-enterprise-ai-app/">链接</a></td>
+</tr>
+<tr>
+<td>EVD-GRANOLA-PRICE</td>
+<td>Granola pricing</td>
+<td>Granola</td>
+<td>未注明</td>
+<td>2026-12-04</td>
+<td><a href="https://www.granola.ai/pricing">链接</a></td>
+</tr>
+<tr>
+<td>EVD-HR-2025</td>
+<td>人力资源服务业发展情况</td>
+<td>光明网转人民日报</td>
+<td>2026-08-12</td>
+<td>2026-12-04</td>
+<td><a href="https://m.gmw.cn/2026-08/12/content_1304546881.htm">链接</a></td>
+</tr>
+<tr>
+<td>EVD-IFLY-100M</td>
+<td>讯飞听见用户破亿</td>
+<td>快科技</td>
+<td>2025-12-10</td>
+<td>2026-12-04</td>
+<td><a href="https://news.mydrivers.com/1/1160/1160229.htm">链接</a></td>
+</tr>
+<tr>
+<td>EVD-IFLY-PRIVATE</td>
+<td>讯飞智慧办公解决方案 3.0</td>
+<td>快科技</td>
+<td>2025-06-01</td>
+<td>2026-12-04</td>
+<td><a href="https://news.mydrivers.com/1/1042/1042313.htm">链接</a></td>
+</tr>
+<tr>
+<td>EVD-IFLY-RING</td>
+<td>听见会员版讯飞 AI 录音环开售</td>
+<td>凤凰网科技</td>
+<td>2026-10-22</td>
+<td>2026-12-04</td>
+<td><a href="https://tech.ifeng.com/c/8xZXvaePNMX">链接</a></td>
+</tr>
+<tr>
+<td>EVD-MEGAVIEW</td>
+<td>深维智信完成 Pre-A 轮融资</td>
+<td>界面新闻</td>
+<td>2022-04-20</td>
+<td>2026-12-04</td>
+<td><a href="https://m.jiemian.com/article/7390825.html">链接</a></td>
+</tr>
+<tr>
+<td>EVD-MOKA-EVA</td>
+<td>Moka 发布 Eva 系列</td>
+<td>36氪</td>
+<td>2026-05-20</td>
+<td>2026-12-04</td>
+<td><a href="https://36kr.com/p/3819979202253189">链接</a></td>
+</tr>
+<tr>
+<td>EVD-MS-BOTBLOCK</td>
+<td>AI meeting bot controls at Microsoft, Zoom and Google</td>
+<td>UC Today</td>
+<td>2026-03-01</td>
+<td>2026-12-04</td>
+<td><a href="https://www.uctoday.com/security-compliance-risk/ai-meeting-bots-controls-microsoft-zoom-google/">链接</a></td>
+</tr>
+<tr>
+<td>EVD-NBS-2025</td>
+<td>2025 年国民经济和社会发展统计公报</td>
+<td>国家统计局</td>
+<td>2026-02-28</td>
+<td>2026-12-04</td>
+<td><a href="https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202602/t20260228_1962662.html">链接</a></td>
+</tr>
+<tr>
+<td>EVD-ODI-2024</td>
+<td>2024 年度中国对外直接投资统计公报</td>
+<td>中国政府网</td>
+<td>2025-09-08</td>
+<td>2026-12-04</td>
+<td><a href="https://www.gov.cn/lianbo/bumen/202509/content_7039614.htm">链接</a></td>
+</tr>
+<tr>
+<td>EVD-OTTER-100M</td>
+<td>Otter.ai surpasses $100M ARR</td>
+<td>Business Wire</td>
+<td>2025-03-25</td>
+<td>2026-12-04</td>
+<td><a href="https://www.businesswire.com/news/home/20250325249430/en">链接</a></td>
+</tr>
+<tr>
+<td>EVD-OTTER-2025</td>
+<td>Otter.ai year-end recap</td>
+<td>Business Wire</td>
+<td>2025-12-22</td>
+<td>2026-12-04</td>
+<td><a href="https://www.businesswire.com/news/home/20251222704206/en/">链接</a></td>
+</tr>
+<tr>
+<td>EVD-OTTER-PRICE</td>
+<td>Otter pricing</td>
+<td>Otter.ai</td>
+<td>未注明</td>
+<td>2026-12-04</td>
+<td><a href="https://otter.ai/pricing">链接</a></td>
+</tr>
+<tr>
+<td>EVD-OTTER-SUIT</td>
+<td>In re Otter.ai Privacy Litigation 驳回动议部分裁定的解读</td>
+<td>UC Today</td>
+<td>2026-08-14</td>
+<td>2026-12-04</td>
+<td><a href="https://uctoday.com/productivity-automation/otter-ai-fails-to-dismiss-core-privacy-claims-in-u-s-court/">链接</a></td>
+</tr>
+<tr>
+<td>EVD-RECURRENT</td>
+<td>循环智能发布场景大模型应用</td>
+<td>投资界</td>
+<td>2024-10-22</td>
+<td>2026-12-04</td>
+<td><a href="https://news.pedaily.cn/20241022/95752.shtml">链接</a></td>
+</tr>
+<tr>
+<td>EVD-STANFORD-BOTS</td>
+<td>Avoiding third-party bots in meetings</td>
+<td>Stanford University IT</td>
+<td>未注明</td>
+<td>2026-12-04</td>
+<td><a href="https://uit.stanford.edu/news/avoiding-third-party-bots-meeting-help">链接</a></td>
+</tr>
+<tr>
+<td>EVD-TEAMS-PREMIUM</td>
+<td>Microsoft Teams Premium</td>
+<td>Microsoft</td>
+<td>未注明</td>
+<td>2026-12-04</td>
+<td><a href="https://www.microsoft.com/en-us/microsoft-teams/premium">链接</a></td>
+</tr>
+<tr>
+<td>EVD-TINGWU-PRICE</td>
+<td>通义听悟计费规则</td>
+<td>阿里云</td>
+<td>未注明</td>
+<td>2026-12-04</td>
+<td><a href="https://help.aliyun.com/zh/tingwu/pricing-and-billing-rules/">链接</a></td>
+</tr>
+<tr>
+<td>EVD-TX-AIMINUTES</td>
+<td>腾讯会议 AI 纪要与 AI 托管</td>
+<td>品玩</td>
+<td>2025-09-18</td>
+<td>2026-12-04</td>
+<td><a href="https://www.pingwest.com/a/307746">链接</a></td>
+</tr>
+<tr>
+<td>EVD-TX-IFANR</td>
+<td>腾讯会议这波 AI 功能，让我彻底戒掉了整理焦虑</td>
+<td>爱范儿</td>
+<td>2026-04-02</td>
+<td>2026-12-04</td>
+<td><a href="https://www.ifanr.com/1660770">链接</a></td>
+</tr>
+<tr>
+<td>EVD-TXMEETING-AI</td>
+<td>腾讯会议接入元宝</td>
+<td>品玩</td>
+<td>2025-09-18</td>
+<td>2026-12-04</td>
+<td><a href="https://www.pingwest.com/a/307746">链接</a></td>
+</tr>
+<tr>
+<td>EVD-TXMEETING-PAID</td>
+<td>腾讯会议 AI 小助手上线</td>
+<td>北京商报</td>
+<td>2024-02-22</td>
+<td>2026-12-04</td>
+<td><a href="https://www.bbtnews.com.cn/2024/0222/504669.shtml">链接</a></td>
+</tr>
+<tr>
+<td>EVD-UR-AS-FEISHU</td>
+<td>飞书应用评论（中国区，按妙记、纪要等关键词筛选）</td>
+<td>苹果应用商店</td>
+<td>2026-11-03</td>
+<td>2026-12-04</td>
+<td><a href="https://apps.apple.com/cn/app/id1401729613">链接</a></td>
+</tr>
+<tr>
+<td>EVD-UR-AS-IFLY</td>
+<td>讯飞听见应用评论（中国区，最新约 50 条中与会议、课堂相关的）</td>
+<td>苹果应用商店</td>
+<td>2026-11-27</td>
+<td>2026-12-04</td>
+<td><a href="https://apps.apple.com/cn/app/id1269000865">链接</a></td>
+</tr>
+<tr>
+<td>EVD-UR-AS-US</td>
+<td>Otter、Fireflies、Granola、Fathom、Read AI 应用评论（美国区，各取最新约 50 条）</td>
+<td>苹果应用商店</td>
+<td>2026-12-02</td>
+<td>2026-12-04</td>
+<td><a href="https://apps.apple.com/us/app/id1276437113">链接</a></td>
+</tr>
+<tr>
+<td>EVD-UR-CN-WEB</td>
+<td>V2EX 讨论（仅搜索摘要）与什么值得买文章</td>
+<td>V2EX、什么值得买</td>
+<td>未注明</td>
+<td>2026-12-04</td>
+<td><a href="https://www.v2ex.com/t/903915">链接</a></td>
+</tr>
+<tr>
+<td>EVD-UR-HN</td>
+<td>Hacker News 关于 AI 会议记录的讨论</td>
+<td>Hacker News</td>
+<td>2026-11-12</td>
+<td>2026-12-04</td>
+<td><a href="https://news.ycombinator.com/item?id=44456702">链接</a></td>
+</tr>
+<tr>
+<td>EVD-UR-SSPAI</td>
+<td>少数派作者的会议记录工作流</td>
+<td>少数派</td>
+<td>2025-01-03</td>
+<td>2026-12-04</td>
+<td><a href="https://sspai.com/post/95339">链接</a></td>
+</tr>
+<tr>
+<td>EVD-UR-TP-FATHOM</td>
+<td>Fathom 的 Trustpilot 评价</td>
+<td>Trustpilot</td>
+<td>2026-11-30</td>
+<td>2026-12-04</td>
+<td><a href="https://www.trustpilot.com/review/fathom.video">链接</a></td>
+</tr>
+<tr>
+<td>EVD-UR-TP-FIREFLIES</td>
+<td>Fireflies 的 Trustpilot 评价</td>
+<td>Trustpilot</td>
+<td>2026-12-02</td>
+<td>2026-12-04</td>
+<td><a href="https://www.trustpilot.com/review/fireflies.ai">链接</a></td>
+</tr>
+<tr>
+<td>EVD-UR-TP-OTTER</td>
+<td>Otter 的 Trustpilot 评价（首页及 bot、privacy、price 等关键词）</td>
+<td>Trustpilot</td>
+<td>2026-10-10</td>
+<td>2026-12-04</td>
+<td><a href="https://www.trustpilot.com/review/otter.ai">链接</a></td>
+</tr>
+<tr>
+<td>EVD-UR-TP-READ-TLDV</td>
+<td>Read AI、tl;dv 的 Trustpilot 评价</td>
+<td>Trustpilot</td>
+<td>2026-11-22</td>
+<td>2026-12-04</td>
+<td><a href="https://www.trustpilot.com/review/read.ai">链接</a></td>
+</tr>
+<tr>
+<td>EVD-VOLC-ASR</td>
+<td>豆包录音文件识别模型 2.0 计费</td>
+<td>火山引擎</td>
+<td>2026-11-23</td>
+<td>2026-12-04</td>
+<td><a href="https://docs.volcengine.com/docs/6561/1359370">链接</a></td>
+</tr>
+<tr>
+<td>EVD-WEWORK-ORG</td>
+<td>企业微信 5.0 发布</td>
+<td>新华网</td>
+<td>2025-08-20</td>
+<td>2026-12-04</td>
+<td><a href="https://www.news.cn/tech/20250820/fbe9a69fd7a742629cf8275238bb7b91/c.html">链接</a></td>
+</tr>
+<tr>
+<td>EVD-ZOOM-AIC</td>
+<td>Zoom AI Companion</td>
+<td>Zoom</td>
+<td>未注明</td>
+<td>2026-12-04</td>
+<td><a href="https://news.zoom.com/zoom-introduces-ai-companion-2-0/">链接</a></td>
+</tr>
+</tbody>
+</table></article></div></body></html>

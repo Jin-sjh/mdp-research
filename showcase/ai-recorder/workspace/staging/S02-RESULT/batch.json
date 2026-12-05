@@ -1,0 +1,232 @@
+{
+ "task_id": "S02-RESULT",
+ "expected_revision": 6,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-02",
+    "version": 1,
+    "stage": "stage-02",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-AIRECORDER",
+      "version": 1
+     },
+     {
+      "id": "SEG-CARD",
+      "version": 1
+     },
+     {
+      "id": "SEG-PIN",
+      "version": 1
+     },
+     {
+      "id": "SEG-PEN",
+      "version": 1
+     },
+     {
+      "id": "CO-PLAUD",
+      "version": 1
+     },
+     {
+      "id": "CO-DINGTALK",
+      "version": 1
+     },
+     {
+      "id": "CO-IFLYTEK",
+      "version": 1
+     },
+     {
+      "id": "CO-LIMITLESS",
+      "version": 1
+     },
+     {
+      "id": "CO-BEE",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-36KR-1M",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-36KR-VAL",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-618",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-EXEC",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFLY-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFLY-OVERSEAS",
+      "version": 1
+     },
+     {
+      "id": "EVD-LIMITLESS-META",
+      "version": 1
+     },
+     {
+      "id": "EVD-LIMITLESS-REGION",
+      "version": 1
+     },
+     {
+      "id": "EVD-BEE-AMZN",
+      "version": 1
+     },
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     },
+     {
+      "id": "EVD-HUMANE-HP",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-PLANS",
+      "version": 1
+     },
+     {
+      "id": "EVD-DT-PLANS",
+      "version": 1
+     },
+     {
+      "id": "EVD-DEEPGRAM",
+      "version": 1
+     },
+     {
+      "id": "EVD-ASSEMBLY",
+      "version": 1
+     },
+     {
+      "id": "EVD-TINGWU",
+      "version": 1
+     },
+     {
+      "id": "EVD-VOLC-ASR",
+      "version": 1
+     },
+     {
+      "id": "EVD-CLAUDE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-QWEN-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-CONSENT",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-SUIT",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-EVIDENCE",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-UNITS-CUM",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-ARR",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-REV-2025",
+      "version": 1
+     },
+     {
+      "id": "FACT-A1-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLY-HW-2025",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-CN",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SUBSTITUTE-FIRST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SIZE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SUBPAYS",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-PLATFORM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-EXIT",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-ASRCOST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-LEGAL",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "PEST",
+     "市场规模与口径",
+     "生命周期",
+     "产业链与价值链",
+     "竞争与壁垒",
+     "趋势与风险"
+    ],
+    "artifacts": [
+     "deliverables/stage-02/report.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "规模全部是自下而上的推算：Plaud 的数字是公司陈述，钉钉的是负责人口头陈述，其余品牌没有披露，区间里这部分是假设；2025 年收入是预计值；中国大陆规模未知；讯飞年报原文未打开；法律内容来自二手解读；接口价格是标价；没有使用研究机构的估算。评审为模型自评，没有人工评审。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-04"
+   }
+  ]
+ }
+}

@@ -143,3 +143,12 @@ def test_dashboard_links_survive_other_drive(project, monkeypatch):
 def load_state_nodes(project):
     import json
     return list(json.loads(safe(project, "state.json").read_text(encoding="utf-8"))["nodes"])
+
+
+def test_dashboard_builds_for_a_stage_without_a_wiki_file(tmp_path):
+    # stage-09 has no wiki draft mapping; the page must still build before it has a report.
+    from make_examples import create as make
+    ws = make(tmp_path / "full", workflow="full-research")
+    result = execute(argparse.Namespace(project=ws, command="review", out=None,
+                                        watch=False, port=8765))
+    assert result["ok"]

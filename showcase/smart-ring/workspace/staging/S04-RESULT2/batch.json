@@ -1,0 +1,1156 @@
+{
+ "task_id": "S04-RESULT2",
+ "expected_revision": 22,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-04",
+    "version": 2,
+    "stage": "stage-04",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-SMARTRING",
+      "version": 1
+     },
+     {
+      "id": "SEG-SUBSCRIPTION",
+      "version": 1
+     },
+     {
+      "id": "SEG-NOSUB",
+      "version": 1
+     },
+     {
+      "id": "CO-OURA",
+      "version": 1
+     },
+     {
+      "id": "CO-ULTRAHUMAN",
+      "version": 1
+     },
+     {
+      "id": "CO-RINGCONN",
+      "version": 1
+     },
+     {
+      "id": "CO-SAMSUNG",
+      "version": 1
+     },
+     {
+      "id": "CO-MOVANO",
+      "version": 1
+     },
+     {
+      "id": "SEG-GENERAL",
+      "version": 1
+     },
+     {
+      "id": "SEG-WOMEN",
+      "version": 1
+     },
+     {
+      "id": "SEG-SHIFT",
+      "version": 1
+     },
+     {
+      "id": "SEG-TRAINING",
+      "version": 1
+     },
+     {
+      "id": "SEG-SCREENING",
+      "version": 1
+     },
+     {
+      "id": "SEG-VALUE",
+      "version": 1
+     },
+     {
+      "id": "PROD-OURA-RING-5",
+      "version": 1
+     },
+     {
+      "id": "PROD-GALAXY-RING",
+      "version": 1
+     },
+     {
+      "id": "PROD-ULTRAHUMAN-RING-PRO",
+      "version": 1
+     },
+     {
+      "id": "PROD-RINGCONN-GEN-3",
+      "version": 1
+     },
+     {
+      "id": "PROD-AMAZFIT-HELIO-RING",
+      "version": 1
+     },
+     {
+      "id": "PROD-ISHO-RING",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-S1-TNW",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-S1-5K",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-S1-MTD",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-S1-TC",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-IPO-POSTPONE",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-55M",
+      "version": 1
+     },
+     {
+      "id": "EVD-UH-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-UH-TC-MAR",
+      "version": 1
+     },
+     {
+      "id": "EVD-UH-TC-SEP",
+      "version": 1
+     },
+     {
+      "id": "EVD-UH-SUIT2",
+      "version": 1
+     },
+     {
+      "id": "EVD-RC-800K",
+      "version": 1
+     },
+     {
+      "id": "EVD-RC-150K",
+      "version": 1
+     },
+     {
+      "id": "EVD-MOVANO-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-ITC-1398",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-LICENSE",
+      "version": 1
+     },
+     {
+      "id": "EVD-FDA-WELLNESS",
+      "version": 1
+     },
+     {
+      "id": "EVD-HAPPY-BP",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFIXIT-RING5",
+      "version": 1
+     },
+     {
+      "id": "EVD-TI-BOM",
+      "version": 1
+     },
+     {
+      "id": "EVD-ZEPP-CUT",
+      "version": 1
+     },
+     {
+      "id": "EVD-WHOOP-G",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-RING5",
+      "version": 1
+     },
+     {
+      "id": "EVD-NHC-2024",
+      "version": 1
+     },
+     {
+      "id": "EVD-CENSUS-CN",
+      "version": 1
+     },
+     {
+      "id": "EVD-CGSS-SHIFT",
+      "version": 1
+     },
+     {
+      "id": "EVD-BLS-SHIFT",
+      "version": 1
+     },
+     {
+      "id": "EVD-WST313",
+      "version": 1
+     },
+     {
+      "id": "EVD-CDC-HH",
+      "version": 1
+     },
+     {
+      "id": "EVD-NIPCM",
+      "version": 1
+     },
+     {
+      "id": "EVD-CSRS-2025",
+      "version": 1
+     },
+     {
+      "id": "EVD-ISHO-SALES",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-STORE",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-MEMBER",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-RING5",
+      "version": 1
+     },
+     {
+      "id": "EVD-AA-RING5",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-PSG",
+      "version": 1
+     },
+     {
+      "id": "EVD-5KR-BEST",
+      "version": 1
+     },
+     {
+      "id": "EVD-SAM-SUPPORT",
+      "version": 1
+     },
+     {
+      "id": "EVD-SAM-SOLDOUT",
+      "version": 1
+     },
+     {
+      "id": "EVD-SAM-SWELL",
+      "version": 1
+     },
+     {
+      "id": "EVD-SAM-RING2",
+      "version": 1
+     },
+     {
+      "id": "EVD-SAM-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-UH-STORE",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-UHPRO",
+      "version": 1
+     },
+     {
+      "id": "EVD-RC-SITE",
+      "version": 1
+     },
+     {
+      "id": "EVD-NBC-RC3",
+      "version": 1
+     },
+     {
+      "id": "EVD-HELIO-GW",
+      "version": 1
+     },
+     {
+      "id": "EVD-HELIO2",
+      "version": 1
+     },
+     {
+      "id": "EVD-ISHO-LAUNCH",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO-SHIFT",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPO-CYCLE",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPU",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPU-SHIFT",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TPR",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-QRING",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-UH",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-ZEPP",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-OURA-CN",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-EVIE",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-SC",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-DRAWER",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-SUB",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-APNEA",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-GYM",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-UNITS-TTM",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-REV-FY25",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-REV-9M26",
+      "version": 1
+     },
+     {
+      "id": "FACT-UH-REV-FY25",
+      "version": 1
+     },
+     {
+      "id": "FACT-UH-RUNRATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RC-UNITS-CUM",
+      "version": 1
+     },
+     {
+      "id": "FACT-MOVANO-REV25",
+      "version": 1
+     },
+     {
+      "id": "FACT-SAMSUNG-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-CN",
+      "version": 1
+     },
+     {
+      "id": "FACT-SHIFT-TAM",
+      "version": 1
+     },
+     {
+      "id": "FACT-SHIFT-SOM",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-PRICING-HARDWARE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-PRICING-SERVICE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-WEARABLE-BATTERY-LIFE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-WEARABLE-WEARING-COMFORT",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-RING-5-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-PRICING-HARDWARE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-PRICING-SERVICE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-WEARABLE-BATTERY-LIFE",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-WEARABLE-WEARING-COMFORT",
+      "version": 1
+     },
+     {
+      "id": "FACT-GALAXY-RING-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-PRICING-HARDWAR",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-PRICING-SERVICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-REGISTERED-USER",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-WEARABLE-BATTERY-LIF",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-WEARABLE-WEARING-COM",
+      "version": 1
+     },
+     {
+      "id": "FACT-ULTRAHUMAN-RING-PRO-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-PRICING-HARDWARE-PRI",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-PRICING-SERVICE-PRIC",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-WEARABLE-BATTERY-LIFE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-WEARABLE-WEARING-COMFORT",
+      "version": 1
+     },
+     {
+      "id": "FACT-RINGCONN-GEN-3-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-PRICING-HARDWARE",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-PRICING-SERVICE-",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-WEARABLE-BATTERY-LIFE",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-WEARABLE-WEARING-COMF",
+      "version": 1
+     },
+     {
+      "id": "FACT-AMAZFIT-HELIO-RING-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-PRICING-HARDWARE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-PRICING-SERVICE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-WEARABLE-BATTERY-LIFE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-WEARABLE-WEARING-COMFORT",
+      "version": 1
+     },
+     {
+      "id": "FACT-ISHO-RING-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "REQ-BATTERY-LONGEVITY",
+      "version": 1
+     },
+     {
+      "id": "REQ-DATA-CONTINUITY",
+      "version": 1
+     },
+     {
+      "id": "REQ-CYCLE-TEMP",
+      "version": 1
+     },
+     {
+      "id": "REQ-NO-SUBSCRIPTION",
+      "version": 1
+     },
+     {
+      "id": "REQ-TRAINING-WEAR",
+      "version": 1
+     },
+     {
+      "id": "REQ-SHIFT-SLEEP",
+      "version": 1
+     },
+     {
+      "id": "REQ-APNEA-CREDIBLE",
+      "version": 1
+     },
+     {
+      "id": "REQ-CN-LOCAL",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-PATENT-FIRST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SIZE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-PATENT",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SUBSCRIPTION",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-STAGE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-RECOMMEND",
+      "version": 2
+     },
+     {
+      "id": "CLM-S03-TAM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-FORMFACTOR",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-NOSEGMENT",
+      "version": 2
+     },
+     {
+      "id": "CLM-S04-SIZEFLOOR",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-EXERCISE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-VALIDATION",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-CHINA",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-TOPTHEMES",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-SHIFT",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-CYCLE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-NOCHINA",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "样本与范围",
+     "单品档案",
+     "功能与技术比较",
+     "商业与市场验证",
+     "可迁移能力",
+     "需求假设"
+    ],
+    "artifacts": [
+     "deliverables/stage-04/synthesis.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "用户研究之后修订：“没有一款产品面向轮班人群”按其推翻条件被推翻，Ultrahuman 应用内已有倒班模式。样本六款，中国大陆在售产品没有系统盘点；相当一部分事实只看到搜索摘要；评测为单人体验；促销期价格不代表常态。评审为模型自评，没有人工评审。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-04"
+   }
+  ]
+ }
+}

@@ -1,0 +1,856 @@
+{
+ "task_id": "S02-INDUSTRY",
+ "expected_revision": 5,
+ "tables": {
+  "entities": [
+   {
+    "id": "CO-PLAUD",
+    "version": 1,
+    "type": "company",
+    "name": "Plaud",
+    "attributes": {
+     "role": "品牌"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CO-DINGTALK",
+    "version": 1,
+    "type": "company",
+    "name": "钉钉 / 千问办公（阿里巴巴）",
+    "attributes": {
+     "role": "平台型品牌"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CO-IFLYTEK",
+    "version": 1,
+    "type": "company",
+    "name": "科大讯飞",
+    "attributes": {
+     "role": "品牌"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-FY25",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CO-LIMITLESS",
+    "version": 1,
+    "type": "company",
+    "name": "Limitless（已被 Meta 收购）",
+    "attributes": {
+     "role": "品牌，已停售"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-LIMITLESS-META",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "CO-BEE",
+    "version": 1,
+    "type": "company",
+    "name": "Bee（亚马逊）",
+    "attributes": {
+     "role": "品牌"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-PLAUD-TC-2M",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Plaud says its software business topped $100M in ARR after shipping over 2M AI notetakers",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/06/16/plaud-says-its-software-business-topped-100m-in-arr-after-shipping-over-2m-ai-notetakers/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "累计出货超过 200 万台；订阅业务年化收入超过 1 亿美元；CEO 称接近一半设备用户升级到付费档",
+    "published_at": "2026-06-16",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "plaud-statements"
+   },
+   {
+    "id": "EVD-PLAUD-36KR-1M",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Plaud 海外优先策略报道",
+    "publisher": "36Kr EN",
+    "url": "https://eu.36kr.com/en/p/3961453579746437",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025 年年中累计约 100 万台；联合创始人对福布斯称 2025 年收入预计 2.5 亿美元；匿名人士称 2024 年约 5600 万美元；不具名业内人士称国内销量可能不超过 10 万台（搜索摘要）",
+    "published_at": "2025-07-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "plaud-statements"
+   },
+   {
+    "id": "EVD-PLAUD-36KR-VAL",
+    "version": 1,
+    "source_type": "news",
+    "title": "Plaud 估值报道",
+    "publisher": "36Kr EN",
+    "url": "https://eu.36kr.com/en/p/3799129165863937",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "匿名人士称 2025 年年中一轮估值约 10 亿美元、2026 年 5 月约 20 亿美元；公司未证实（搜索摘要）",
+    "published_at": "2026-05-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "plaud-val"
+   },
+   {
+    "id": "EVD-A1-LAUNCH",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "钉钉 A1 发布报道",
+    "publisher": "品玩",
+    "url": "https://www.pingwest.com/w/307652",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025-08-25 发布，旗舰版 799 元；首批约 1000 台和第二批预售售罄；买家每月 1000 分钟免费转写；专业版 599 元/年、尊享版 1499 元/年",
+    "published_at": "2025-08-25",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "dingtalk"
+   },
+   {
+    "id": "EVD-A1-618",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "AI硬件席卷618，钉钉A1包揽天猫、抖音、京东销量冠军",
+    "publisher": "量子位",
+    "url": "https://www.qbitai.com/2026/06/437308.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2026 年 618 天猫录音笔店铺与品牌榜第一、抖音与京东相关榜单第一；只有名次，没有销量",
+    "published_at": "2026-06-22",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "dingtalk"
+   },
+   {
+    "id": "EVD-A1-EXEC",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "千问办公负责人谈录音硬件",
+    "publisher": "财闻",
+    "url": "https://www.caiwennews.com/article/1619494.shtml",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "千问办公 CEO 口头称钉钉 A1 卖了“大几十万台”，国内第一；口头陈述，不是书面披露",
+    "published_at": "2026-09-22",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "dingtalk-exec"
+   },
+   {
+    "id": "EVD-IFLY-FY25",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "科大讯飞 2025 年报摘要",
+    "publisher": "东方财富财富号",
+    "url": "https://caifuhao.eastmoney.com/news/20260428215607283421180",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2025 年营收 271.05 亿元（+16.12%），智能硬件收入 21.83 亿元（+7.92%），未单列录音笔（搜索摘要；年报原文未打开）",
+    "published_at": "2026-04-28",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "iflytek"
+   },
+   {
+    "id": "EVD-IFLY-OVERSEAS",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "科大讯飞年报解读",
+    "publisher": "DoNews",
+    "url": "https://www.donews.com/news/detail/8/6534391.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "智能办公本、翻译机、录音笔在美日韩重点海外市场收入增长 438%，基数小",
+    "published_at": "2026-04-28",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "iflytek"
+   },
+   {
+    "id": "EVD-LIMITLESS-META",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Meta acquires AI device startup Limitless",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Meta 收购 Limitless，条款未披露；99 美元挂件停售，老用户免费用一年；公司此前融资超过 3300 万美元",
+    "published_at": "2025-12-05",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "limitless"
+   },
+   {
+    "id": "EVD-LIMITLESS-REGION",
+    "version": 1,
+    "source_type": "news",
+    "title": "Limitless users moved to free Unlimited plan",
+    "publisher": "TechInformed",
+    "url": "https://techinformed.com/meta-acquires-limitless-pendant-users-moved-to-free-unlimited-plan/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "收购后在欧盟、英国、巴西、以色列、韩国、土耳其和中国停止服务，数据导出截止 2025-12-19（搜索摘要）",
+    "published_at": "2025-12-08",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "limitless"
+   },
+   {
+    "id": "EVD-BEE-AMZN",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "Amazon acquires Bee",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2025/07/22/amazon-acquires-bee-the-ai-wearable-that-records-everything-you-say/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "亚马逊宣布收购 Bee；原腕带 49.99 美元加每月 19 美元（搜索摘要）",
+    "published_at": "2025-07-22",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "bee"
+   },
+   {
+    "id": "EVD-BEE-2026",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "Amazon personal AI: Bee Frontier and Bee Eclipse",
+    "publisher": "About Amazon",
+    "url": "https://www.aboutamazon.com/news/devices/amazon-personal-ai-bee-frontier-bee-eclipse",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Frontier 腕带 74.99 美元、Eclipse 卡片 99.99 美元；Bee Pro 每月 11.99 美元；不存储音频",
+    "published_at": "2026-10-15",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "bee"
+   },
+   {
+    "id": "EVD-HUMANE-HP",
+    "version": 1,
+    "source_type": "news",
+    "title": "Humane's AI Pin is dead as HP buys startup's assets for $116M",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "惠普以 1.16 亿美元收购 Humane 资产，AI Pin 2025-02-28 后停止联网（搜索摘要）",
+    "published_at": "2025-02-18",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "humane"
+   },
+   {
+    "id": "EVD-PLAUD-PLANS",
+    "version": 1,
+    "source_type": "official_pricing",
+    "title": "Plaud AI Membership",
+    "publisher": "Plaud",
+    "url": "https://www.plaud.ai/pages/plaud-ai-plan-pricing",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "免费档每月 300 分钟随设备附送；Pro 每月 17.99 美元或按年每月 8.33 美元（1200 分钟）；Unlimited 每月 29.99 美元或按年每月 20 美元；未用分钟不结转",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "plaud-pricing"
+   },
+   {
+    "id": "EVD-DT-PLANS",
+    "version": 1,
+    "source_type": "official_pricing",
+    "title": "DingTalk AI Minutes benefits overview",
+    "publisher": "DingTalk",
+    "url": "https://help.dingtalk.io/ai-minutes/billing-overview",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "免费每月 300 分钟；Premium 每年 99 美元（1500 分钟/月）；Ultimate 每年 239 美元不限量；设备附送分钟与会员叠加",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "dingtalk-pricing"
+   },
+   {
+    "id": "EVD-DEEPGRAM",
+    "version": 1,
+    "source_type": "official_pricing",
+    "title": "Deepgram pricing",
+    "publisher": "Deepgram",
+    "url": "https://deepgram.com/pricing",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Nova-3 预录音每分钟 0.0043 美元，多语种 0.0052 美元，说话人分离包含在内",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "deepgram"
+   },
+   {
+    "id": "EVD-ASSEMBLY",
+    "version": 1,
+    "source_type": "official_pricing",
+    "title": "AssemblyAI pricing",
+    "publisher": "AssemblyAI",
+    "url": "https://www.assemblyai.com/pricing",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "预录音每小时 0.15 至 0.21 美元；说话人分离每小时加 0.02 美元",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "assemblyai"
+   },
+   {
+    "id": "EVD-TINGWU",
+    "version": 1,
+    "source_type": "official_pricing",
+    "title": "通义听悟计费说明",
+    "publisher": "阿里云",
+    "url": "https://help.aliyun.com/zh/tingwu/pricing-and-billing-rules/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "新版接口：文件和实时转写含说话人分离每小时 0.6 元；大模型摘要每项每小时 0.064 元",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "aliyun-tingwu"
+   },
+   {
+    "id": "EVD-VOLC-ASR",
+    "version": 1,
+    "source_type": "official_pricing",
+    "title": "豆包语音 录音文件识别计费",
+    "publisher": "火山引擎",
+    "url": "https://docs.volcengine.com/docs/6561/1359370",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "录音文件识别模型 2.0 每小时 0.8 元；资源包最低每小时 0.67 元",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "volc"
+   },
+   {
+    "id": "EVD-CLAUDE-PRICE",
+    "version": 1,
+    "source_type": "official_pricing",
+    "title": "Claude API pricing",
+    "publisher": "Anthropic",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Sonnet 5.5 每百万输入 2 美元、输出 10 美元；Haiku 5.5 输入 0.10、输出 0.50 美元",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "anthropic"
+   },
+   {
+    "id": "EVD-QWEN-PRICE",
+    "version": 1,
+    "source_type": "official_pricing",
+    "title": "百炼模型价格",
+    "publisher": "阿里云",
+    "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "qwen-flash 每百万输入 0.15 元、输出 1.5 元；qwen-plus 输入 0.8 元、输出 2 元",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "aliyun-bailian"
+   },
+   {
+    "id": "EVD-US-CONSENT",
+    "version": 1,
+    "source_type": "law_regulator",
+    "title": "Wiretap Laws in the United States",
+    "publisher": "Kilpatrick Townsend",
+    "url": "https://ktslaw.com/en/insights/alert/2024/7/wiretap%20laws%20in%20the%20united%20states",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "加州、佛州、伊利诺伊、马里兰、马萨诸塞、蒙大拿、宾州、华盛顿等州要求所有当事人同意；按混合州的算法约 11 至 13 个州（搜索摘要）",
+    "published_at": "2024-07-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "us-consent"
+   },
+   {
+    "id": "EVD-OTTER-SUIT",
+    "version": 1,
+    "source_type": "news",
+    "title": "Otter.ai transcription class action lawsuit",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2025/08/15/g-s1-83087/otter-ai-transcription-class-action-lawsuit",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Otter.ai 被诉在未获全部参会者同意的情况下录音并用于训练，依据联邦和加州窃听法（搜索摘要）",
+    "published_at": "2025-08-15",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "otter-suit"
+   },
+   {
+    "id": "EVD-CN-EVIDENCE",
+    "version": 1,
+    "source_type": "news",
+    "title": "私人录音的证据效力解读",
+    "publisher": "虎嗅",
+    "url": "https://www.huxiu.com/article/4881130.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "私人录音一般可作民事证据，以严重侵害他人权益或违法方式取得的除外；生产销售专用窃听器材属刑事犯罪（搜索摘要，二手解读）",
+    "published_at": "2026-10-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "cn-law"
+   }
+  ],
+  "facts": [
+   {
+    "id": "FACT-PLAUD-UNITS-CUM",
+    "version": 1,
+    "entity_id": "CO-PLAUD",
+    "field_id": "base.units_sold",
+    "value": 2000000,
+    "unit": "台",
+    "currency": null,
+    "region": "全球",
+    "period": "累计至 2026-06",
+    "product_version": "公司宣称“超过”，未经审计",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-PLAUD-ARR",
+    "version": 1,
+    "entity_id": "CO-PLAUD",
+    "field_id": "base.revenue",
+    "value": 100000000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "2026-06 年化",
+    "product_version": "订阅业务年化收入，公司宣称“超过”",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "公司陈述的订阅年化收入，不是经审计的年度收入，不含硬件。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-PLAUD-REV-2025",
+    "version": 1,
+    "entity_id": "CO-PLAUD",
+    "field_id": "base.revenue",
+    "value": 250000000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "2025",
+    "product_version": "联合创始人的预计值",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-36KR-1M",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "联合创始人 2025 年 9 月对媒体给出的全年预计收入，转述自新闻，不是实际数。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-A1-UNITS",
+    "version": 1,
+    "entity_id": "CO-DINGTALK",
+    "field_id": "base.units_sold",
+    "value": 700000,
+    "unit": "台",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2025-08/2026-09 累计",
+    "product_version": "钉钉 A1 系列",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-A1-EXEC",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "负责人口头称“大几十万台”，按 50 万至 90 万台理解，取中值 70 万；口头陈述，没有书面披露。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-IFLY-HW-2025",
+    "version": 1,
+    "entity_id": "CO-IFLYTEK",
+    "field_id": "base.revenue",
+    "value": 2183000000,
+    "unit": "currency",
+    "currency": "CNY",
+    "region": "全球",
+    "period": "2025",
+    "product_version": "全部智能硬件，含学习机、办公本、翻译机、录音笔，未单列录音笔",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-FY25",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-IND-UNITS",
+    "version": 1,
+    "entity_id": "IND-AIRECORDER",
+    "field_id": "base.units_sold",
+    "value": 2700000,
+    "unit": "台",
+    "currency": null,
+    "region": "全球",
+    "period": "约 2025-07/2026-06",
+    "product_version": "本研究口径",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-36KR-1M",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-EXEC",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "自下而上：Plaud 累计从 2025 年年中约 100 万台到 2026 年 6 月超过 200 万台，十二个月约 100 万台；钉钉 A1 系列十三个月 50 万至 90 万台（口头陈述）；讯飞、安克、思必驰、出门问问、Omi、Bee 等没有披露，假设合计 50 万至 150 万台。区间约 200 万至 340 万台，取中值。各家时段不一致。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-IND-VALUE",
+    "version": 1,
+    "entity_id": "IND-AIRECORDER",
+    "field_id": "base.market_size",
+    "value": 330000000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "约 2025",
+    "product_version": "仅 Plaud 与钉钉 A1 两家，是下限",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-36KR-1M",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-EXEC",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "Plaud 2025 年预计收入 2.5 亿美元，加钉钉 A1 约 70 万台乘 799 元折合约 0.8 亿美元。前者是预计值，后者是口头销量乘标价；不含其他品牌，是下限，不是市场总额。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-IND-CN",
+    "version": 1,
+    "entity_id": "IND-AIRECORDER",
+    "field_id": "base.market_size",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2025-2026",
+    "product_version": "钉钉之外没有可以相加的公司披露",
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "candidate_fact_refs": [],
+    "adjudication": null
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S02-SIZE",
+    "version": 1,
+    "statement": "[推导] 全球一年约 200 万到 340 万台，其中 Plaud 约 100 万台、钉钉 A1 系列 50 万到 90 万台；按金额，仅这两家一年约 3.3 亿美元，是下限。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-IND-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-VALUE",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-PLAUD-TC-2M",
+      "version": 1,
+      "grade": "E3",
+      "reason": "公司宣称的累计出货，经新闻转述。"
+     },
+     {
+      "evidence_id": "EVD-A1-EXEC",
+      "version": 1,
+      "grade": "E2",
+      "reason": "负责人口头陈述，没有书面披露。"
+     },
+     {
+      "evidence_id": "EVD-PLAUD-36KR-1M",
+      "version": 1,
+      "grade": "E2",
+      "reason": "2025 年收入是预计值，搜索摘要。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球，约 2025-07 至 2026-06",
+    "limitations": "其余品牌没有披露，区间里这部分是假设；钉钉的数字是口头陈述；各公司时段不一致。",
+    "falsifier": "讯飞或另一家品牌披露年销量超过 100 万台。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-SUBPAYS",
+    "version": 1,
+    "statement": "[来源] 头部证明订阅收得上来：Plaud 累计出货超过 200 万台，订阅年化收入超过 1 亿美元，CEO 称接近一半设备用户升级到付费档。",
+    "kind": "source",
+    "fact_refs": [
+     {
+      "id": "FACT-PLAUD-ARR",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-UNITS-CUM",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-PLAUD-TC-2M",
+      "version": 1,
+      "grade": "E3",
+      "reason": "公司陈述，经新闻转述，未经审计。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "Plaud，全球",
+    "limitations": "“接近一半”是 CEO 的说法，口径（按活跃设备还是累计设备）不清。",
+    "falsifier": "Plaud 披露的付费率明显低于这一说法，或订阅收入停止增长。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-PLATFORM",
+    "version": 1,
+    "statement": "[推导] 中国大陆的主角是平台公司：钉钉（阿里）、飞书合作款（字节）和讯飞都把硬件当作入口，附送的免费转写是海外品牌的三到五倍，独立硬件公司靠订阅赚钱的空间更小。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-A1-LAUNCH",
+      "version": 1,
+      "grade": "E3",
+      "reason": "钉钉 A1 每月附送 1000 分钟。"
+     },
+     {
+      "evidence_id": "EVD-A1-618",
+      "version": 1,
+      "grade": "E3",
+      "reason": "618 各平台榜单第一，只有名次。"
+     },
+     {
+      "evidence_id": "EVD-PLAUD-PLANS",
+      "version": 1,
+      "grade": "E4",
+      "reason": "Plaud 免费档每月 300 分钟。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆",
+    "limitations": "没有中国大陆的规模数字；平台公司的硬件是否盈利没有披露。",
+    "falsifier": "平台公司削减免费分钟或停售硬件。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-EXIT",
+    "version": 1,
+    "statement": "[来源] 海外创业公司多以被大公司收购收场：Limitless 被 Meta 收购后停售并在多个地区停服，Bee 被亚马逊收购后降价并接入 Alexa+，Humane 资产被惠普收购后设备停止联网。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-LIMITLESS-META",
+      "version": 1,
+      "grade": "E3",
+      "reason": "收购与停售，新闻报道公司公告。"
+     },
+     {
+      "evidence_id": "EVD-BEE-2026",
+      "version": 1,
+      "grade": "E4",
+      "reason": "亚马逊官方页面。"
+     },
+     {
+      "evidence_id": "EVD-HUMANE-HP",
+      "version": 1,
+      "grade": "E3",
+      "reason": "新闻报道，搜索摘要。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国，2025-2026",
+    "limitations": "Humane 不是录音设备，作为同类 AI 硬件的参照。",
+    "falsifier": "Plaud 或另一家独立公司公开上市或披露盈利。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-ASRCOST",
+    "version": 1,
+    "statement": "[推导] 转写的云端成本已经很低：国内接口每小时 0.6 到 0.8 元，海外每小时 0.15 到 0.26 美元；订阅价能不能覆盖成本，主要取决于大模型总结和用户的使用时长，留待可行性分析测算。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-TINGWU",
+      "version": 1,
+      "grade": "E4",
+      "reason": "阿里云官方价目。"
+     },
+     {
+      "evidence_id": "EVD-VOLC-ASR",
+      "version": 1,
+      "grade": "E4",
+      "reason": "火山引擎官方价目。"
+     },
+     {
+      "evidence_id": "EVD-DEEPGRAM",
+      "version": 1,
+      "grade": "E4",
+      "reason": "官方价目。"
+     },
+     {
+      "evidence_id": "EVD-ASSEMBLY",
+      "version": 1,
+      "grade": "E4",
+      "reason": "官方价目。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "接口标价，2026-12-04",
+    "limitations": "标价不含折扣和大客户价；没有算入存储、带宽和失败重试。",
+    "falsifier": "主流接口大幅涨价，或头部披露云端成本占订阅收入的比例。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S02-LEGAL",
+    "version": 1,
+    "statement": "[推导] 录音的法律风险是真实的：美国约 11 到 13 个州要求所有当事人同意，Otter.ai 已因此被集体诉讼；中国私人录音一般可作证据，但专用窃听器材违法。没有查到针对录音卡片品牌的诉讼。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-US-CONSENT",
+      "version": 1,
+      "grade": "E3",
+      "reason": "律所整理，搜索摘要。"
+     },
+     {
+      "evidence_id": "EVD-OTTER-SUIT",
+      "version": 1,
+      "grade": "E3",
+      "reason": "新闻报道起诉，搜索摘要。"
+     },
+     {
+      "evidence_id": "EVD-CN-EVIDENCE",
+      "version": 1,
+      "grade": "E2",
+      "reason": "二手解读，未读法条原文。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国与中国大陆",
+    "limitations": "不是法律意见；法条原文没有打开；诉讼结果未知。",
+    "falsifier": "法院驳回针对 Otter.ai 的主要诉求，或出现针对录音卡片品牌的诉讼。",
+    "status": "supported"
+   }
+  ]
+ }
+}

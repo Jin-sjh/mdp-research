@@ -1,0 +1,593 @@
+{
+ "task_id": "S06-OPPS",
+ "expected_revision": 28,
+ "tables": {
+  "opportunities": [
+   {
+    "id": "OPP-NOTES-TO-TASKS",
+    "version": 1,
+    "name": "纪要接进任务：任何来源的纪要或录音（腾讯会议、钉钉导出，或上传录音）在栈桥里变成分派到人、带期限、能追踪的任务",
+    "requirement_refs": [
+     {
+      "id": "REQ-NOTES-TO-TASKS",
+      "version": 1
+     },
+     {
+      "id": "REQ-ACCURATE-ATTRIBUTION",
+      "version": 1
+     },
+     {
+      "id": "REQ-DIY-CHAIN",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-FEISHU-MIAOJI",
+      "version": 1
+     },
+     {
+      "id": "PROD-TX-MEETING-AI",
+      "version": 1
+     },
+     {
+      "id": "PROD-DT-TINGJI",
+      "version": 1
+     },
+     {
+      "id": "PROD-FATHOM",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "平台的纪要停在自己的套件里：腾讯会议和钉钉的待办不进第三方项目工具，飞书只接自己的任务。海外有人把待办推到 Todoist、ClickUp、Trello，或抱怨待办困在每次通话里。栈桥不和平台比纪要，而是接住平台的纪要，做纪要之后的事。",
+    "scores": {
+     "user_value": 4,
+     "demand_intensity": 3,
+     "differentiation": 3,
+     "technical_feasibility": 4,
+     "business_value": 3,
+     "market_space": 3
+    },
+    "score_basis": {
+     "user_value": "会上定下的事没人跟，是会议记录之后真正的损失；变成任务后有人负责、有期限。",
+     "demand_intensity": "海外约 32 条待办和集成的陈述，多为行为；中文只有 1 条，国内需求没有直接证据，只给 3 分。",
+     "differentiation": "不和平台比转写和总结；但飞书用户已经在套件里打通，差异只对用腾讯会议、钉钉开会而用栈桥管项目的团队成立。",
+     "technical_feasibility": "上传录音走通义听悟等接口，每小时约 0.6 元；从纪要里抽待办和负责人用大模型；栈桥已有任务系统（任务书假设）。",
+     "business_value": "可作为现有套餐的加购或更高档位；只靠现有客户首年约 70 万至 230 万元，低于 500 万元投入，需要带来新客户。",
+     "market_space": "用协作软件付费的中小企业是天花板；没有单独的数字。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-HN",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TP-FIREFLIES",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TP-FATHOM",
+      "version": 1
+     },
+     {
+      "id": "EVD-FEISHU-MIAOJI",
+      "version": 1
+     },
+     {
+      "id": "EVD-TX-AIMINUTES",
+      "version": 1
+     },
+     {
+      "id": "EVD-TINGWU-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [
+     {
+      "id": "EVD-UR-AS-IFLY",
+      "version": 1
+     }
+    ],
+    "hard_gates": {
+     "demand": "Conditional",
+     "engineering": "Pass",
+     "business": "Conditional",
+     "privacy_safety": "Conditional",
+     "strategy_resources": "Pass",
+     "ip": "Unknown"
+    },
+    "falsifier": "国内访谈显示团队并不在意会后待办的分派和追踪；或腾讯会议、钉钉开放待办同步到第三方项目工具并免费。",
+    "next_validation": "访谈 8 到 12 个用腾讯会议或钉钉开会、用栈桥管项目的团队负责人，问会后待办现在怎么跟；在现有客户里放一个“上传录音生成任务”的入口，看两周内的使用率。",
+    "status": "Shortlisted"
+   },
+   {
+    "id": "OPP-SALES-FOLLOWUP",
+    "version": 1,
+    "name": "中小企业销售的会后跟进：客户会议纪要直接生成跟进任务、交接记录和轻量客户档案",
+    "requirement_refs": [
+     {
+      "id": "REQ-SALES-FOLLOWUP",
+      "version": 1
+     },
+     {
+      "id": "REQ-NOTES-TO-TASKS",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-TX-MEETING-AI",
+      "version": 1
+     },
+     {
+      "id": "PROD-FATHOM",
+      "version": 1
+     },
+     {
+      "id": "PROD-OTTER",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "海外销售团队为 Fathom、Fireflies 付费，用于复盘、交接和更新客户管理系统；国内深维智信、循环智能面向大客户，腾讯会议只有客户拜访模板。中小企业销售会后的跟进没有专门的工具，但本次样本里国内销售一条声音也没有。",
+    "scores": {
+     "user_value": 4,
+     "demand_intensity": 2,
+     "differentiation": 3,
+     "technical_feasibility": 3,
+     "business_value": 3,
+     "market_space": 3
+    },
+    "score_basis": {
+     "user_value": "跟进直接关系到成交，比通用会议的价值高。",
+     "demand_intensity": "海外 12 条行为证据和团队采购；国内 0 条，只给 2 分。",
+     "differentiation": "腾讯会议的客户拜访模板只到纪要，不到跟进任务；大客户工具不卖中小企业。",
+     "technical_feasibility": "销售会议多在电话、微信和线下，采集比线上会议难；要接客户管理系统，栈桥没有。",
+     "business_value": "销售席位愿意付更高价；SAM 中值约 7 亿元，但上下限相差十倍以上。",
+     "market_space": "SAM 约 1.6 亿至 18 亿元，主要靠假设。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-TP-FATHOM",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-US",
+      "version": 1
+     },
+     {
+      "id": "EVD-GONG-300M",
+      "version": 1
+     },
+     {
+      "id": "EVD-TX-IFANR",
+      "version": 1
+     },
+     {
+      "id": "EVD-MEGAVIEW",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [
+     {
+      "id": "EVD-UR-AS-IFLY",
+      "version": 1
+     }
+    ],
+    "hard_gates": {
+     "demand": "Unknown",
+     "engineering": "Conditional",
+     "business": "Conditional",
+     "privacy_safety": "Conditional",
+     "strategy_resources": "Conditional",
+     "ip": "Unknown"
+    },
+    "falsifier": "访谈显示国内中小企业销售会后不写跟进，或已在企业微信、客户管理系统里解决。",
+    "next_validation": "和机会一同一轮访谈里加入 6 到 8 个中小企业销售负责人，问客户会议后的跟进怎么做、花多少时间、用什么工具。",
+    "status": "Shortlisted"
+   },
+   {
+    "id": "OPP-RESEARCH-INTERVIEW",
+    "version": 1,
+    "name": "访谈调研团队：访谈录音的可靠逐字、说话人改名和按主题整理",
+    "requirement_refs": [
+     {
+      "id": "REQ-INTERVIEW-TRANSCRIPT",
+      "version": 1
+     },
+     {
+      "id": "REQ-ACCURATE-ATTRIBUTION",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-TINGWU",
+      "version": 1
+     },
+     {
+      "id": "PROD-IFLY-TINGJIAN",
+      "version": 1
+     },
+     {
+      "id": "PROD-FEISHU-MIAOJI",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "国内没有找到专门面向访谈的工具；有研究者嫌飞书妙记说话人标错在找替代，少数派作者在听悟里手工改说话人名。但也有面试官认为 AI 记录几乎没用。",
+    "scores": {
+     "user_value": 3,
+     "demand_intensity": 2,
+     "differentiation": 3,
+     "technical_feasibility": 4,
+     "business_value": 2,
+     "market_space": 2
+    },
+    "score_basis": {
+     "user_value": "访谈就是工作产出。",
+     "demand_intensity": "约 10 条，正反都有。",
+     "differentiation": "国内空白，但空白可能意味着需求小。",
+     "technical_feasibility": "上传录音即可，最不依赖平台。",
+     "business_value": "客户分散，和栈桥现有客户重合少。",
+     "market_space": "咨询和调研从业者没有单列数字。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-HN",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-CN-WEB",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-SSPAI",
+      "version": 1
+     },
+     {
+      "id": "EVD-CSDN-COMPARE",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [
+     {
+      "id": "EVD-UR-HN",
+      "version": 1
+     }
+    ],
+    "hard_gates": {
+     "demand": "Conditional",
+     "engineering": "Pass",
+     "business": "Conditional",
+     "privacy_safety": "Conditional",
+     "strategy_resources": "Conditional",
+     "ip": "Unknown"
+    },
+    "falsifier": "找到国内已有用户的访谈工具；或调研团队用通用工具已经满意。",
+    "next_validation": "作为备选：访谈中顺带问做用户研究的客户。",
+    "status": "Evaluated"
+   },
+   {
+    "id": "OPP-NO-BOT-CAPTURE",
+    "version": 1,
+    "name": "不派机器人的采集：电脑端或手机端本地录音后上传",
+    "requirement_refs": [
+     {
+      "id": "REQ-NO-BOT-SPREAD",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-GRANOLA",
+      "version": 1
+     },
+     {
+      "id": "PROD-FATHOM",
+      "version": 1
+     },
+     {
+      "id": "PROD-DT-TINGJI",
+      "version": 1
+     },
+     {
+      "id": "PROD-IFLY-TINGJIAN",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "海外对机器人进会的反感来自被录到的非用户；国内平台本就不放第三方机器人，栈桥只能用录音上传或导入平台导出的纪要。",
+    "scores": {
+     "user_value": 3,
+     "demand_intensity": 2,
+     "differentiation": 2,
+     "technical_feasibility": 4,
+     "business_value": 2,
+     "market_space": null
+    },
+    "score_basis": {
+     "user_value": "不打扰别人。",
+     "demand_intensity": "证据全在海外。",
+     "differentiation": "在国内是必然选择，不是差异。",
+     "technical_feasibility": "成熟。",
+     "business_value": "不单独收费。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-TP-READ-TLDV",
+      "version": 1
+     },
+     {
+      "id": "EVD-GRANOLA-PRICE",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [
+     {
+      "id": "EVD-UR-TP-FATHOM",
+      "version": 1
+     }
+    ],
+    "hard_gates": {
+     "demand": "Conditional",
+     "engineering": "Pass",
+     "business": "Fail",
+     "privacy_safety": "Conditional",
+     "strategy_resources": "Pass",
+     "ip": "Unknown"
+    },
+    "falsifier": "国内平台开放第三方机器人。",
+    "next_validation": "并入机会一，作为采集方式；国内录音同意的规则在动手前单独核对。",
+    "status": "Evaluated"
+   },
+   {
+    "id": "OPP-FAIR-QUOTA",
+    "version": 1,
+    "name": "独立的会议纪要应用，以清楚的额度和不截断为卖点",
+    "requirement_refs": [
+     {
+      "id": "REQ-FAIR-QUOTA",
+      "version": 1
+     },
+     {
+      "id": "REQ-ACCURATE-ATTRIBUTION",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-IFLY-TINGJIAN",
+      "version": 1
+     },
+     {
+      "id": "PROD-FEISHU-MIAOJI",
+      "version": 1
+     },
+     {
+      "id": "PROD-OTTER",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "额度截断、静默过期和套餐叠加是中外共同的抱怨；但中文用户的替代是免费的飞书妙记、元宝和微信。",
+    "scores": {
+     "user_value": 3,
+     "demand_intensity": 4,
+     "differentiation": 2,
+     "technical_feasibility": 4,
+     "business_value": 1,
+     "market_space": null
+    },
+    "score_basis": {
+     "user_value": "不在关键会议上丢内容。",
+     "demand_intensity": "价格和额度的抱怨最多。",
+     "differentiation": "规则可以被平台和讯飞很快跟进。",
+     "technical_feasibility": "成熟。",
+     "business_value": "和平台免费功能正面竞争，收不上钱。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-AS-IFLY",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-FEISHU",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TP-OTTER",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [
+     {
+      "id": "EVD-UR-AS-IFLY",
+      "version": 1
+     }
+    ],
+    "hard_gates": {
+     "demand": "Pass",
+     "engineering": "Pass",
+     "business": "Fail",
+     "privacy_safety": "Conditional",
+     "strategy_resources": "Fail",
+     "ip": "Unknown"
+    },
+    "falsifier": "国内平台大幅压缩免费额度。",
+    "next_validation": "不推进；把“额度清楚、不截断”作为机会一的定价原则。",
+    "status": "Rejected"
+   },
+   {
+    "id": "OPP-CROSSBORDER",
+    "version": 1,
+    "name": "出海团队的中英混说会议纪要",
+    "requirement_refs": [
+     {
+      "id": "REQ-ACCURATE-ATTRIBUTION",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-FEISHU-MIAOJI",
+      "version": 1
+     },
+     {
+      "id": "PROD-OTTER",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "中英、粤英混说识别差是中外共同的抱怨；但出海客户可能要求海外存储，栈桥的数据只在国内。",
+    "scores": {
+     "user_value": 3,
+     "demand_intensity": 2,
+     "differentiation": 2,
+     "technical_feasibility": 3,
+     "business_value": 2,
+     "market_space": 2
+    },
+    "score_basis": {
+     "user_value": "语言障碍让记录更重要。",
+     "demand_intensity": "混说抱怨约 20 条，出海团队本身只 1 条。",
+     "differentiation": "飞书宣称支持中英混说。",
+     "technical_feasibility": "依赖接口的混说能力。",
+     "business_value": "跨境电商主体超过 12 万家，但付费意愿未知。",
+     "market_space": "没有细分数字。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-AS-IFLY",
+      "version": 1
+     },
+     {
+      "id": "EVD-CROSSBORDER",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [],
+    "hard_gates": {
+     "demand": "Conditional",
+     "engineering": "Conditional",
+     "business": "Conditional",
+     "privacy_safety": "Fail",
+     "strategy_resources": "Fail",
+     "ip": "Unknown"
+    },
+    "falsifier": "出海客户接受数据存在国内。",
+    "next_validation": "不推进。",
+    "status": "Rejected"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S06-RANK",
+    "version": 1,
+    "statement": "[推导] 排第一的是“纪要接进任务”：不和平台比纪要，接住平台和录音的纪要做之后的分派和追踪，正好落在栈桥的长处上；“中小企业销售的会后跟进”排第二，是同一能力在销售场景的版本，但国内需求没有直接证据。访谈调研作为备选，独立纪要应用和出海方向不推进。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-HN",
+      "version": 1,
+      "grade": "E2",
+      "reason": "待办困在每次通话里。"
+     },
+     {
+      "evidence_id": "EVD-UR-TP-FIREFLIES",
+      "version": 1,
+      "grade": "E2",
+      "reason": "任务导出到项目工具。"
+     },
+     {
+      "evidence_id": "EVD-UR-AS-IFLY",
+      "version": 1,
+      "grade": "E2",
+      "reason": "中文用户的替代是免费平台。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "栈桥的长处来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "栈桥（假设）的进入决策",
+    "limitations": "评分由模型给出，权重用默认值；前两名的国内需求证据都很弱。",
+    "falsifier": "国内访谈显示会后待办和销售跟进都不是痛点。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S06-DEMAND-RISK",
+    "version": 1,
+    "statement": "[推导] 最可能一票否决的是国内需求：两个入选机会的行为证据几乎全部来自海外，国内中文评论里出现的是额度和准确率，不是会后跟进。在花钱开发之前，先用访谈和现有客户里的一个入口确认需求。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-AS-IFLY",
+      "version": 1,
+      "grade": "E2",
+      "reason": "中文抱怨集中在额度和准确率。"
+     },
+     {
+      "evidence_id": "EVD-UR-TP-FATHOM",
+      "version": 1,
+      "grade": "E2",
+      "reason": "销售证据在海外。"
+     }
+    ],
+    "counterevidence": [
+     {
+      "evidence_id": "EVD-UR-CN-WEB",
+      "version": 1,
+      "grade": "E2",
+      "reason": "有同事会后十分钟发出带负责人的纪要，说明国内也有人看重会后分派。"
+     }
+    ],
+    "scope": "中国大陆中小企业",
+    "limitations": "中文样本 35 条，平台用户的声音缺失。",
+    "falsifier": "访谈中多数团队负责人说会后待办经常丢。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S06-SOM-GAP",
+    "version": 1,
+    "statement": "[推导] 即使需求成立，只卖给现有客户首年约 70 万至 230 万元，低于 500 万元的投入；机会一要算得过来，必须带来新客户，例如面向用腾讯会议或钉钉开会的团队做线上获客。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-SOM-ZHANQIAO",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "客户数、预算来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "栈桥（假设），单独收费后第一年",
+    "limitations": "比例和价格全部是假设。",
+    "falsifier": "现有客户转化率远高于 20%，或加购价能定到每席每月 80 元以上。",
+    "status": "supported"
+   }
+  ]
+ }
+}

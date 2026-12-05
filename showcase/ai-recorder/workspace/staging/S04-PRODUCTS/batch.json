@@ -1,0 +1,4053 @@
+{
+ "task_id": "S04-PRODUCTS",
+ "expected_revision": 13,
+ "tables": {
+  "entities": [
+   {
+    "id": "PROD-PLAUD-NOTE-PRO",
+    "version": 1,
+    "type": "product",
+    "name": "Plaud Note Pro",
+    "attributes": {},
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-PLAUD-NOTEPIN-S",
+    "version": 1,
+    "type": "product",
+    "name": "Plaud NotePin S",
+    "attributes": {},
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-DINGTALK-A1",
+    "version": 1,
+    "type": "product",
+    "name": "DingTalk A1",
+    "attributes": {},
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "version": 1,
+    "type": "product",
+    "name": "iFlytek AI Recording Card",
+    "attributes": {},
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-SOUNDCORE-WORK",
+    "version": 1,
+    "type": "product",
+    "name": "Soundcore Work",
+    "attributes": {},
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-BEE-ECLIPSE",
+    "version": 1,
+    "type": "product",
+    "name": "Bee Eclipse",
+    "attributes": {},
+    "evidence_refs": []
+   },
+   {
+    "id": "PROD-OMI",
+    "version": 1,
+    "type": "product",
+    "name": "Omi",
+    "attributes": {},
+    "evidence_refs": []
+   }
+  ],
+  "facts": [
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "ai.capabilities",
+    "value": "云端转写、说话人区分、模板总结、问答；可选 GPT-5、Gemini、Claude Sonnet",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-NBC-NOTEPRO",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-PLANS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.company",
+    "value": "Plaud（总部美国，团队主要在中国）",
+    "unit": null,
+    "currency": null,
+    "region": "全球",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.core_features",
+    "value": "4 麦加振动传感器、50 小时续航（宣称）、64GB、转写、说话人区分、模板化总结、多模型可选",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PCW-NOTEPRO",
+      "version": 1
+     },
+     {
+      "id": "EVD-NBC-NOTEPRO",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.feedback",
+    "value": "[第三方实测] 优点：薄、通话加面对面、模型可选；缺点：只能云端处理、订阅贵、部分 Android 录通话麻烦、术语和相近声音易错、磁吸线易脱",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PCW-NOTEPRO",
+      "version": 1
+     },
+     {
+      "id": "EVD-NBC-NOTEPRO",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.form",
+    "value": "信用卡大小的录音卡片，2.99 毫米、30 克，带屏，磁吸在手机背面",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PCW-NOTEPRO",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.interaction",
+    "value": "实体按键加小屏；其余在手机应用和网页里",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PCW-NOTEPRO",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.launch_date",
+    "value": "2025-08 发布，2025-09 发货；国内 2025-09-22",
+    "unit": null,
+    "currency": null,
+    "region": "全球",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PCW-NOTEPRO",
+      "version": 1
+     },
+     {
+      "id": "EVD-KR-PLAUDCN",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 不用手动记笔记，通话和面对面都能自动转写和总结",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-CA",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-PRICING-HARDWARE-PRI",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.pricing.hardware_price",
+    "value": 189,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-06",
+    "product_version": "美国标价；国内 1299 元",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PCW-NOTEPRO",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-PRICING-SERVICE-PRIC",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.pricing.service_price",
+    "value": 8.33,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-12，每月",
+    "product_version": "Pro 按年付每月 8.33 美元（1200 分钟），月付 17.99 美元；免费档每月 300 分钟",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-PLANS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.revenue",
+    "value": 100000000,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "全球",
+    "period": "2026-06 年化",
+    "product_version": "公司订阅年化收入，不含硬件",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "公司陈述的订阅年化收入。",
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.revenue_model",
+    "value": "硬件加订阅；免费档随设备附送，订阅年化收入超过 1 亿美元（公司口径）",
+    "unit": null,
+    "currency": null,
+    "region": "全球",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-PLANS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.scenarios",
+    "value": "电话、面对面会议、讲座；通话靠贴在手机背面的振动传感器拾取",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PCW-NOTEPRO",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-CA",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.target_users",
+    "value": "[厂商宣称] 需要记录会议和通话的职场人士；团队版面向企业",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-CA",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.units_sold",
+    "value": 2000000,
+    "unit": "台",
+    "currency": null,
+    "region": "全球",
+    "period": "累计至 2026-06",
+    "product_version": "公司全部型号累计，不是 Note Pro 单款",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTE-PRO-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTE-PRO",
+    "field_id": "base.value",
+    "value": "通话加面对面一机两用；模型可选；112 种以上语言；安全认证齐全",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Note Pro，2025-08 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-PLANS",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-CA",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "ai.capabilities",
+    "value": "同 Plaud 云端能力",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-PLANS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.company",
+    "value": "Plaud",
+    "unit": null,
+    "currency": null,
+    "region": "全球",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-NOTEPIN-S",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.core_features",
+    "value": "宣称 20 小时续航、64GB、拾音 3 米、按键标记；与 Note Pro 共用应用和订阅",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-NOTEPIN-S",
+      "version": 1
+     },
+     {
+      "id": "EVD-MEETGEEK-PIN",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.feedback",
+    "value": "[第三方评测] 被称为上一代的小改款；价格需要明确用途才划算；针对 S 的独立评测很少",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-MEETGEEK-PIN",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.form",
+    "value": "拇指大小的挂件，17.4 克，夹子、磁吸、挂绳或腕带佩戴",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-NOTEPIN-S",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.interaction",
+    "value": "单个实体按键；其余在应用里",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-NOTEPIN-S",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.launch_date",
+    "value": "2026-01-04（CES）；国内 2025-09 预售",
+    "unit": null,
+    "currency": null,
+    "region": "全球",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-NOTEPIN-S",
+      "version": 1
+     },
+     {
+      "id": "EVD-KR-PLAUDCN",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 随时开录，不用掏手机",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-NOTEPIN-S",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-PRICING-HARDWARE-PR",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.pricing.hardware_price",
+    "value": 179,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-12",
+    "product_version": "美国标价；国内 1249 元",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-NOTEPIN-S",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-PRICING-SERVICE-PRI",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.pricing.service_price",
+    "value": 8.33,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-12，每月",
+    "product_version": "同 Plaud 订阅",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-PLANS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.revenue_model",
+    "value": "硬件加订阅，同 Plaud",
+    "unit": null,
+    "currency": null,
+    "region": "全球",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-PLANS",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.scenarios",
+    "value": "面对面会议、走动中的交流；不录通话；线上会议用桌面应用",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-NOTEPIN-S",
+      "version": 1
+     },
+     {
+      "id": "EVD-MEETGEEK-PIN",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.target_users",
+    "value": "[厂商宣称] 需要随身记录面对面交流的人",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-NOTEPIN-S",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-PLAUD-NOTEPIN-S-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-PLAUD-NOTEPIN-S",
+    "field_id": "base.value",
+    "value": "可穿戴、按键标记重点",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "NotePin S，2026-01 发布",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-NOTEPIN-S",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "ai.capabilities",
+    "value": "云端转写、总结、8 种语言实时翻译；通义千问、QwQ、DeepSeek",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.company",
+    "value": "钉钉 / 千问办公（阿里巴巴）",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.core_features",
+    "value": "5 麦加骨传导麦、拾音 8 米、宣称 45 小时、64GB、通义千问与 DeepSeek",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.feedback",
+    "value": "[第三方评测] 同传只出文字、生僻术语偶有错误；2026 年 618 多个平台榜单第一",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-618",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.form",
+    "value": "录音卡片，3.8 毫米、40.8 克，磁吸在手机背面",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.interaction",
+    "value": "按键加屏幕（旗舰版）；其余在钉钉里",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.launch_date",
+    "value": "2025-08-25；A1 Pro 2026-04-30；千问 A2 2026-09-22",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-PRO",
+      "version": 1
+     },
+     {
+      "id": "EVD-QWEN-A2",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 会议和通话自动转写、总结，并进入钉钉的工作流",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-PRICING-HARDWARE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.pricing.hardware_price",
+    "value": 799,
+    "unit": "currency",
+    "currency": "CNY",
+    "region": "中国大陆",
+    "period": "2025-08",
+    "product_version": "有屏旗舰版；青春版 499 元；A1 Pro 1299 元",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-PRICING-SERVICE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.pricing.service_price",
+    "value": 599,
+    "unit": "currency",
+    "currency": "CNY",
+    "region": "中国大陆",
+    "period": "2025-08，每年",
+    "product_version": "专业版每年 599 元；买家每月 1000 分钟免费",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.revenue_model",
+    "value": "硬件加平台会员；硬件是钉钉的入口",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.scenarios",
+    "value": "面对面会议、通话、跨语言交流（8 种语言实时翻译）",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.target_users",
+    "value": "[推断] 钉钉的企业和职场用户",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.units_sold",
+    "value": 700000,
+    "unit": "台",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "2025-08/2026-09",
+    "product_version": "A1 系列累计，负责人口头称“大几十万台”",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-A1-EXEC",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "口头陈述，按 50 万至 90 万台理解取中值。",
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-DINGTALK-A1-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-DINGTALK-A1",
+    "field_id": "base.value",
+    "value": "价格低（499 至 799 元）、附送每月 1000 分钟、接入钉钉",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "A1，2025-08 发布；另有 A1 Pro 与后继千问 A2",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-AI-CAPABILITIE",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "ai.capabilities",
+    "value": "云端转写和总结；模型未披露",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "AI 录音卡，2026-06 开售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-ACTIVE-US",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.company",
+    "value": "科大讯飞",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "AI 录音卡，2026-06 开售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-CORE-FEAT",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.core_features",
+    "value": "骨传导录通话、约 20 小时续航、云端转写",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "AI 录音卡，2026-06 开售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-CROWDFUND",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.feedback",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.form",
+    "value": "录音卡片，约 4 毫米、约 33 克，磁吸手机",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "AI 录音卡，2026-06 开售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-INTERACTI",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.interaction",
+    "value": "按键；其余在应用里",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "AI 录音卡，2026-06 开售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-LAUNCH-DA",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.launch_date",
+    "value": "2026-06-03",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "AI 录音卡，2026-06 开售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD-SALE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 通话和面对面都能录，转写准",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "AI 录音卡，2026-06 开售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PAYING-US",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PRICING-H",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.pricing.hardware_price",
+    "value": 999,
+    "unit": "currency",
+    "currency": "CNY",
+    "region": "中国大陆",
+    "period": "2026-06",
+    "product_version": "标价",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD-SALE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PRICING-S",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.pricing.service_price",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-REGISTERE",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-REVENUE-M",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.revenue_model",
+    "value": "硬件加转写时长；超出额度约每小时 0.5 元（页面乱码，不确定）",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "AI 录音卡，2026-06 开售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.scenarios",
+    "value": "通话（骨传导传感器）、面对面会议",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "AI 录音卡，2026-06 开售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-TARGET-US",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.target_users",
+    "value": "[推断] 讯飞录音笔和听见的既有用户、职场人士",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "AI 录音卡，2026-06 开售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-UNITS-SOL",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-IFLYTEK-AI-RECORDING-CARD-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+    "field_id": "base.value",
+    "value": "讯飞的语音识别品牌；待机长",
+    "unit": null,
+    "currency": null,
+    "region": "中国大陆",
+    "period": null,
+    "product_version": "AI 录音卡，2026-06 开售",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-IFLY-CARD",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "ai.capabilities",
+    "value": "云端转写和总结；海外未披露模型，国内版用豆包",
+    "unit": null,
+    "currency": null,
+    "region": "全球",
+    "period": null,
+    "product_version": "Soundcore Work，2025-09 起上市；国内版 AI 录音豆 2026-01",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     },
+     {
+      "id": "EVD-ANKER-CN",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.company",
+    "value": "安克创新（国内版与飞书合作）",
+    "unit": null,
+    "currency": null,
+    "region": "全球",
+    "period": null,
+    "product_version": "Soundcore Work，2025-09 起上市；国内版 AI 录音豆 2026-01",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     },
+     {
+      "id": "EVD-ANKER-CN",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.core_features",
+    "value": "双麦、拾音 5 米、本体 8 小时加充电盒 32 小时、8 或 64GB、140 种以上语言",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Soundcore Work，2025-09 起上市；国内版 AI 录音豆 2026-01",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.feedback",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.form",
+    "value": "硬币大小的磁吸纽扣，10 克，配充电盒",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Soundcore Work，2025-09 起上市；国内版 AI 录音豆 2026-01",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.interaction",
+    "value": "按键；其余在应用里",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Soundcore Work，2025-09 起上市；国内版 AI 录音豆 2026-01",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.launch_date",
+    "value": "2025 年 9 月起；国内 2026-01-19",
+    "unit": null,
+    "currency": null,
+    "region": "全球",
+    "period": null,
+    "product_version": "Soundcore Work，2025-09 起上市；国内版 AI 录音豆 2026-01",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     },
+     {
+      "id": "EVD-ANKER-CN",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 小巧、本地加密存储的会议记录",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Soundcore Work，2025-09 起上市；国内版 AI 录音豆 2026-01",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-PRICING-HARDWARE-PRI",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.pricing.hardware_price",
+    "value": 159.99,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-12",
+    "product_version": "标价，页面显示减 50 美元；国内 899 元",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-PRICING-SERVICE-PRIC",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.pricing.service_price",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.revenue_model",
+    "value": "硬件加订阅；每台每月 300 分钟免费，付费档价格页面未显示",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Soundcore Work，2025-09 起上市；国内版 AI 录音豆 2026-01",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.scenarios",
+    "value": "面对面会议；官方页面未提通话录音",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Soundcore Work，2025-09 起上市；国内版 AI 录音豆 2026-01",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.target_users",
+    "value": "[厂商宣称] 需要记录会议的职场人士",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Soundcore Work，2025-09 起上市；国内版 AI 录音豆 2026-01",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-SOUNDCORE-WORK-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-SOUNDCORE-WORK",
+    "field_id": "base.value",
+    "value": "最小最轻；价格低；音频本地加密、可选不存云端",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Soundcore Work，2025-09 起上市；国内版 AI 录音豆 2026-01",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-SOUNDCORE",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "ai.capabilities",
+    "value": "实时处理后删除音频；对话总结、记忆、待办；模型未披露",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Bee Eclipse，2026-10 美国预订",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.company",
+    "value": "Bee（亚马逊）",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Bee Eclipse，2026-10 美国预订",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.core_features",
+    "value": "宣称 21 天以上续航、对话总结、14 天记忆（免费）、待办",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Bee Eclipse，2026-10 美国预订",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.feedback",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.form",
+    "value": "信用卡大小的卡片，磁吸手机背面；同时有腕带款 Frontier",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Bee Eclipse，2026-10 美国预订",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.interaction",
+    "value": "按键与指示灯；其余在应用和 Alexa 里",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Bee Eclipse，2026-10 美国预订",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.launch_date",
+    "value": "2026-10-15 发布，美国预订",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Bee Eclipse，2026-10 美国预订",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 记住说过的事，自动生成回顾和待办",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Bee Eclipse，2026-10 美国预订",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-PRICING-HARDWARE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.pricing.hardware_price",
+    "value": 99.99,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-10",
+    "product_version": "预订价",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-PRICING-SERVICE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.pricing.service_price",
+    "value": 11.99,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-10，每月",
+    "product_version": "Bee Pro 每月；免费档有总结和 14 天记忆",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.revenue_model",
+    "value": "硬件加订阅，服务于亚马逊生态",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Bee Eclipse，2026-10 美国预订",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.scenarios",
+    "value": "面对面交流；通话录音时每次向对方请求同意",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Bee Eclipse，2026-10 美国预订",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.target_users",
+    "value": "[厂商宣称] 想要个人 AI 助理记住对话和待办的普通消费者",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Bee Eclipse，2026-10 美国预订",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-BEE-ECLIPSE-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-BEE-ECLIPSE",
+    "field_id": "base.value",
+    "value": "接入 Alexa+ 和亚马逊；不存储音频",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Bee Eclipse，2026-10 美国预订",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-AI-CAPABILITIES",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "ai.capabilities",
+    "value": "手机端转写、云端转写、可接第三方转写服务",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Omi 挂件，2026-12 官网版本",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-ACTIVE-USERS",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.active_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-COMPANY",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.company",
+    "value": "Based Hardware（Omi）",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Omi 挂件，2026-12 官网版本",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-CORE-FEATURES",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.core_features",
+    "value": "双麦、150 毫安时、宣称 2 至 3 天（另一页称 10 至 14 小时）、25 种以上语言、应用商店",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Omi 挂件，2026-12 官网版本",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-CROWDFUNDING",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.crowdfunding",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-FEEDBACK",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.feedback",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-FORM",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.form",
+    "value": "直径 2.5 厘米的挂件",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Omi 挂件，2026-12 官网版本",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-INTERACTION",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.interaction",
+    "value": "几乎无交互，全部在应用里",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Omi 挂件，2026-12 官网版本",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-LAUNCH-DATE",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.launch_date",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "unknown",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-PAIN",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.pain",
+    "value": "[厂商宣称] 全天记录并可自行扩展的开源 AI 伴侣",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Omi 挂件，2026-12 官网版本",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-PAYING-USERS",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.paying_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-PREORDERS",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.preorders",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_applicable",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-PRICING-HARDWARE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.pricing.hardware_price",
+    "value": 229,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-12",
+    "product_version": "官网标价；其他页面有 179、129 美元的说法",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-PRICING-SERVICE-PRICE",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.pricing.service_price",
+    "value": 19,
+    "unit": "currency",
+    "currency": "USD",
+    "region": "美国",
+    "period": "2026-12，每月",
+    "product_version": "Unlimited 每月起价；免费档手机端无限加 300 分钟云端",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-PROFIT",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.profit",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-REGISTERED-USERS",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.registered_users",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-RETENTION",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.retention",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-REVENUE",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.revenue",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-REVENUE-MODEL",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.revenue_model",
+    "value": "硬件加订阅，开源社区",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Omi 挂件，2026-12 官网版本",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-SCENARIOS",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.scenarios",
+    "value": "全天记录、会议",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Omi 挂件，2026-12 官网版本",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-TARGET-USERS",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.target_users",
+    "value": "[厂商宣称] 技术尝鲜者和开发者",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Omi 挂件，2026-12 官网版本",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-UNITS-SOLD",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.units_sold",
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "region": null,
+    "period": null,
+    "product_version": null,
+    "observed_at": null,
+    "status": "not_disclosed",
+    "evidence_refs": [],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   },
+   {
+    "id": "FACT-OMI-BASE-VALUE",
+    "version": 1,
+    "entity_id": "PROD-OMI",
+    "field_id": "base.value",
+    "value": "开源；手机端转写免费无限；可自带转写服务",
+    "unit": null,
+    "currency": null,
+    "region": "美国",
+    "period": null,
+    "product_version": "Omi 挂件，2026-12 官网版本",
+    "observed_at": "2026-12-04",
+    "status": "confirmed",
+    "evidence_refs": [
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": null,
+    "adjudication": null,
+    "candidate_fact_refs": []
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-PCW-NOTEPRO",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Plaud Note Pro review",
+    "publisher": "PCWorld",
+    "url": "https://www.pcworld.com/article/3168220/plaud-note-pro-review.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "189 美元；85.6×54.1×2.99 毫米、30 克、AMOLED 屏、磁吸；4 个 MEMS 麦克风加 1 个振动传感器，贴在手机背面录通话；宣称 50 小时；64GB；AI 只在云端；缺点：磁吸线不附送、部分 Android 手机录通话麻烦、订阅贵、俚语和术语识别差",
+    "published_at": "2026-06-25",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-pcw-notepro"
+   },
+   {
+    "id": "EVD-NBC-NOTEPRO",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Review of the Plaud Note Pro AI Recorder",
+    "publisher": "Notebookcheck",
+    "url": "https://www.notebookcheck.net/Review-of-the-Plaud-Note-Pro-AI-Recorder.1254695.0.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "可选 GPT-5、Gemini、Claude Sonnet 等模型；声音相近时说话人归属出错更多；磁吸线易脱落；189 美元各渠道售罄",
+    "published_at": "2026-10-05",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-nbc-notepro"
+   },
+   {
+    "id": "EVD-PLAUD-CA",
+    "version": 1,
+    "source_type": "official_page",
+    "title": "Plaud Note Pro product page",
+    "publisher": "Plaud",
+    "url": "https://ca.plaud.ai/products/plaud-note-pro",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "通话与面对面自动切换；“按 HIPAA 要求设计”；不经同意不用用户数据训练；页面显示应用商店 4.9 分约 2 万条评分",
+    "published_at": "2026-12-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "plaud-site"
+   },
+   {
+    "id": "EVD-KR-PLAUDCN",
+    "version": 1,
+    "source_type": "news",
+    "title": "Can Plaud's overseas-first strategy give it an edge in China",
+    "publisher": "KrASIA",
+    "url": "https://kr-asia.com/can-plauds-overseas-first-strategy-give-it-an-edge-in-chinas-crowded-voice-recorder-market",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "Note Pro 国内 1299 元，NotePin S 1249 元，2025-09-22 在国内发布（搜索摘要）",
+    "published_at": "2025-09-22",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-kr-plaudcn"
+   },
+   {
+    "id": "EVD-NOTEPIN-S",
+    "version": 1,
+    "source_type": "official_page",
+    "title": "Plaud NotePin S product page",
+    "publisher": "Plaud",
+    "url": "https://www.plaud.ai/products/plaud-notepin-s-wearable-ai-note-taker",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "179 美元；17.4 克；夹子、磁吸、挂绳或腕带佩戴；按键标记重点；宣称 20 小时；拾音 3 米；线上会议用免费的桌面应用",
+    "published_at": "2026-12-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "plaud-site"
+   },
+   {
+    "id": "EVD-MEETGEEK-PIN",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "Plaud NotePin review",
+    "publisher": "MeetGeek",
+    "url": "https://meetgeek.ai/blog/plaud-notepin-review",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "64GB；只录面对面，不录通话；价格需要明确的用途才划算（搜索摘要；作者是同类软件公司）",
+    "published_at": "2025-06-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-meetgeek-pin"
+   },
+   {
+    "id": "EVD-SSPAI-A1",
+    "version": 1,
+    "source_type": "independent_review",
+    "title": "钉钉 A1 体验",
+    "publisher": "少数派",
+    "url": "https://sspai.com/post/102091",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "799 元有屏版、499 元青春版；3.8 毫米、40.8 克；5 个全向麦克风加 1 个骨传导麦克风，拾音 8 米；660 毫安时，宣称 45 小时；64GB；恒玄 BES2800；接入通义千问和 DeepSeek；每月 1000 分钟免费转写；同传只出文字、生僻术语偶有错误",
+    "published_at": "2025-08-25",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-sspai-a1"
+   },
+   {
+    "id": "EVD-A1-PRO",
+    "version": 1,
+    "source_type": "news",
+    "title": "钉钉 A1 Pro 发布",
+    "publisher": "量子位",
+    "url": "https://www.qbitai.com/2026/04/411600.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "1299 元；2980 毫安时、宣称 180 小时、可反向给手机充电；头半年每月 1500 分钟",
+    "published_at": "2026-04-30",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "dingtalk"
+   },
+   {
+    "id": "EVD-QWEN-A2",
+    "version": 1,
+    "source_type": "news",
+    "title": "千问 A2 录音硬件发布",
+    "publisher": "界面新闻",
+    "url": "https://m.jiemian.com/article/15129077.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "1199 元；67 克；6 个麦克风；内置 4G 不连手机也能用；宣称 40 小时；转写后物理删除原始音频，只留文字，准确性事后难以核对",
+    "published_at": "2026-09-22",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "dingtalk"
+   },
+   {
+    "id": "EVD-IFLY-CARD",
+    "version": 1,
+    "source_type": "news",
+    "title": "讯飞 AI 录音卡发布",
+    "publisher": "通信世界",
+    "url": "http://www.cctime.com/html/2026-6-10/1736555.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "999 元；约 4 毫米、约 33 克；磁吸手机；骨传导传感器录通话；约 20 小时；云端转写；超出额度约每小时 0.5 元（页面乱码，额度数字不确定）",
+    "published_at": "2026-06-10",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "iflytek"
+   },
+   {
+    "id": "EVD-IFLY-CARD-SALE",
+    "version": 1,
+    "source_type": "news",
+    "title": "讯飞 AI 录音卡开售",
+    "publisher": "新浪",
+    "url": "https://news.sina.cn/ai/2026-06-03/detail-iniacnun2391237.d.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2026-06-03 在京东、天猫、抖音开售，999 元（搜索摘要）",
+    "published_at": "2026-06-03",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "iflytek"
+   },
+   {
+    "id": "EVD-SOUNDCORE",
+    "version": 1,
+    "source_type": "official_page",
+    "title": "Soundcore Work AI voice recorder",
+    "publisher": "Soundcore",
+    "url": "https://soundcore.com/products/d3200-soundcore-work-ai-voice-recorder",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "159.99 美元，页面显示减 50 美元；硬币大小、10 克；双麦克风、5 米；本体 8 小时、配充电盒 32 小时；8GB 或 64GB；音频与文字本地 AES-256 加密，关闭云存储时转写后删除；每台每月 300 分钟；应用 SOC 2 Type I",
+    "published_at": "2026-12-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "soundcore-site"
+   },
+   {
+    "id": "EVD-ANKER-CN",
+    "version": 1,
+    "source_type": "news",
+    "title": "安克 AI 录音豆上架",
+    "publisher": "IT之家",
+    "url": "https://ithome.com/0/914/396.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "国内版 899 元，与飞书合作，国内用豆包模型（搜索摘要）",
+    "published_at": "2026-01-19",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "soundcore-site"
+   },
+   {
+    "id": "EVD-OMI",
+    "version": 1,
+    "source_type": "official_page",
+    "title": "Omi product page",
+    "publisher": "Omi",
+    "url": "https://www.omi.me/pages/product-2",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "229 美元（另有 179、129 美元的说法互相矛盾）；直径 2.5 厘米；2 个麦克风；150 毫安时、2 至 3 天；手机端免费无限转写加每月 300 分钟云端；可自带转写服务；软硬件开源；宣称 SOC 2 与 HIPAA",
+    "published_at": "2026-12-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "omi-site"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S04-FORM",
+    "version": 1,
+    "statement": "[来源] 2026 年的主流形态是贴在手机背面的录音卡片，用振动或骨传导拾取通话：Plaud Note Pro、钉钉 A1、讯飞录音卡、Bee Eclipse 都是如此。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-PCW-NOTEPRO",
+      "version": 1,
+      "grade": "E3",
+      "reason": "独立评测。"
+     },
+     {
+      "evidence_id": "EVD-SSPAI-A1",
+      "version": 1,
+      "grade": "E3",
+      "reason": "独立评测。"
+     },
+     {
+      "evidence_id": "EVD-IFLY-CARD",
+      "version": 1,
+      "grade": "E2",
+      "reason": "发布报道。"
+     },
+     {
+      "evidence_id": "EVD-BEE-2026",
+      "version": 1,
+      "grade": "E4",
+      "reason": "官方页面。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国与中国大陆，2026 年",
+    "limitations": "挂件和纽扣形态仍在卖。",
+    "falsifier": "挂件类产品销量披露超过卡片类。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S04-NOHWMOAT",
+    "version": 1,
+    "statement": "[推导] 硬件没有门槛：几家的麦克风数量、续航和存储都在同一档，差别在软件、免费额度和生态。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-PCW-NOTEPRO",
+      "version": 1,
+      "grade": "E3",
+      "reason": "4 麦加振动传感器、64GB。"
+     },
+     {
+      "evidence_id": "EVD-SSPAI-A1",
+      "version": 1,
+      "grade": "E3",
+      "reason": "5 麦加骨传导、64GB、恒玄主控。"
+     },
+     {
+      "evidence_id": "EVD-SOUNDCORE",
+      "version": 1,
+      "grade": "E4",
+      "reason": "双麦。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球",
+    "limitations": "没有任何一款的公开拆机成本；转写准确率没有横向对照测试。",
+    "falsifier": "出现横向测试显示某款硬件的拾音明显决定了转写准确率。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S04-FREEQUOTA",
+    "version": 1,
+    "statement": "[来源] 免费额度分两档：海外品牌每月 300 分钟（Plaud、安克、Omi 云端），国内平台每月 1000 到 1500 分钟（钉钉 A1、A1 Pro）。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-PLAUD-PLANS",
+      "version": 1,
+      "grade": "E4",
+      "reason": "官方价目。"
+     },
+     {
+      "evidence_id": "EVD-SOUNDCORE",
+      "version": 1,
+      "grade": "E4",
+      "reason": "官方页面。"
+     },
+     {
+      "evidence_id": "EVD-SSPAI-A1",
+      "version": 1,
+      "grade": "E3",
+      "reason": "评测。"
+     },
+     {
+      "evidence_id": "EVD-A1-PRO",
+      "version": 1,
+      "grade": "E2",
+      "reason": "发布报道。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国与中国大陆，2026-12",
+    "limitations": "讯飞录音卡的额度页面乱码，未计入。",
+    "falsifier": "主要品牌调整免费额度。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S04-PRIVACY",
+    "version": 1,
+    "statement": "[来源] 隐私成为卖点的两种做法：一种是不存音频（Bee、千问 A2），代价是事后无法核对转写；另一种是堆安全认证（Plaud、安克）。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BEE-2026",
+      "version": 1,
+      "grade": "E4",
+      "reason": "官方页面。"
+     },
+     {
+      "evidence_id": "EVD-QWEN-A2",
+      "version": 1,
+      "grade": "E2",
+      "reason": "发布报道。"
+     },
+     {
+      "evidence_id": "EVD-PLAUD-PLANS",
+      "version": 1,
+      "grade": "E4",
+      "reason": "官方页面列出的认证。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球，2026 年",
+    "limitations": "认证是厂商自述，没有核对证书。",
+    "falsifier": "监管机构对其中一家采取行动。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S04-WEAKNESS",
+    "version": 1,
+    "statement": "[实测] 独立评测指出的共同短板集中在软件和订阅：只能云端、订阅贵、术语和相近声音识别差，而不是录音硬件本身。",
+    "kind": "measured",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-PCW-NOTEPRO",
+      "version": 1,
+      "grade": "E3",
+      "reason": "单人评测。"
+     },
+     {
+      "evidence_id": "EVD-NBC-NOTEPRO",
+      "version": 1,
+      "grade": "E3",
+      "reason": "单人评测。"
+     },
+     {
+      "evidence_id": "EVD-SSPAI-A1",
+      "version": 1,
+      "grade": "E3",
+      "reason": "单人评测。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国与中国大陆",
+    "limitations": "都是单人评测，不是对照测试；国内品牌的独立评测少。",
+    "falsifier": "对照测试显示硬件拾音是转写错误的主因。",
+    "status": "supported"
+   }
+  ]
+ }
+}

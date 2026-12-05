@@ -1,0 +1,307 @@
+{
+ "task_id": "S03-RESULT",
+ "expected_revision": 10,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-03",
+    "version": 1,
+    "stage": "stage-03",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-AIGLASSES",
+      "version": 1
+     },
+     {
+      "id": "SEG-CAMERA",
+      "version": 1
+     },
+     {
+      "id": "SEG-DISPLAY",
+      "version": 1
+     },
+     {
+      "id": "SEG-AUDIO",
+      "version": 1
+     },
+     {
+      "id": "CO-ELMETA",
+      "version": 1
+     },
+     {
+      "id": "CO-ROKID",
+      "version": 1
+     },
+     {
+      "id": "SEG-SPORT",
+      "version": 1
+     },
+     {
+      "id": "SEG-LIFESTYLE",
+      "version": 1
+     },
+     {
+      "id": "SEG-WORKDISPLAY",
+      "version": 1
+     },
+     {
+      "id": "SEG-LOCALSERVICE",
+      "version": 1
+     },
+     {
+      "id": "SEG-ACCESS",
+      "version": 1
+     },
+     {
+      "id": "SEG-AUDIOENTRY",
+      "version": 1
+     },
+     {
+      "id": "CO-GOPRO",
+      "version": 1
+     },
+     {
+      "id": "CO-INSTA360",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-7M",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-7M-NZ",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-Q2",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-Q3",
+      "version": 1
+     },
+     {
+      "id": "EVD-META-Q2",
+      "version": 1
+     },
+     {
+      "id": "EVD-META-Q3",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID-CEO",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID-300K",
+      "version": 1
+     },
+     {
+      "id": "EVD-EVEN-TC",
+      "version": 1
+     },
+     {
+      "id": "EVD-RAYNEO-D11",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-SUBSIDY",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-PIPL",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-NORULE",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-TARIFF",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-STATES",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-CAVETO",
+      "version": 1
+     },
+     {
+      "id": "EVD-NY-COURTS",
+      "version": 1
+     },
+     {
+      "id": "EVD-UK-COURTS",
+      "version": 1
+     },
+     {
+      "id": "EVD-GOERTEK-H1",
+      "version": 1
+     },
+     {
+      "id": "EVD-BES-H1",
+      "version": 1
+     },
+     {
+      "id": "EVD-DOCTOR-IR",
+      "version": 1
+     },
+     {
+      "id": "EVD-HUMANE",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENVISION",
+      "version": 1
+     },
+     {
+      "id": "EVD-APPLE-RPT",
+      "version": 1
+     },
+     {
+      "id": "EVD-AXR-PRE",
+      "version": 1
+     },
+     {
+      "id": "EVD-CONNECT26",
+      "version": 1
+     },
+     {
+      "id": "EVD-GOPRO-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-INSTA-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-OIA-2026",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-HSTN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     },
+     {
+      "id": "FACT-EL-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-EL-WEAR-9M26",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-VALUE25",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-CN-SIZE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-GROWTH-Q3",
+      "version": 1
+     },
+     {
+      "id": "FACT-GOPRO-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-INSTA-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-SPORT-TAM",
+      "version": 1
+     },
+     {
+      "id": "FACT-SPORT-TAM-USD",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-THREEFORMS",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-CONCENTRATION",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SIZE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-STAGE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-NOPROFIT",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-BARRIER",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-REGRISK",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-RECOMMEND",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-TAM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-NOTLIFESTYLE",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "分类维度",
+     "赛道地图",
+     "TAM-SAM-SOM",
+     "能力匹配",
+     "候选及排除理由"
+    ],
+    "artifacts": [
+     "deliverables/stage-03/report.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "TAM 的核心参数“替代比例”是假设，三档相差 6 倍；运动相机销量作为代理指标口径不严（影石偏宽、大疆未计入）；美国骑行与跑步人数未能在可访问的来源确认，未使用；北岸的能力和客户数来自任务书假设；只对推荐细分做了测算。评审为模型自评，没有人工评审。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-04"
+   }
+  ]
+ }
+}

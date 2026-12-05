@@ -1,0 +1,1624 @@
+{
+ "task_id": "S05-RESULT3",
+ "expected_revision": 50,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-05",
+    "version": 2,
+    "stage": "stage-05",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-AIGLASSES",
+      "version": 1
+     },
+     {
+      "id": "SEG-CAMERA",
+      "version": 1
+     },
+     {
+      "id": "SEG-DISPLAY",
+      "version": 1
+     },
+     {
+      "id": "SEG-AUDIO",
+      "version": 1
+     },
+     {
+      "id": "CO-ELMETA",
+      "version": 1
+     },
+     {
+      "id": "CO-ROKID",
+      "version": 1
+     },
+     {
+      "id": "SEG-SPORT",
+      "version": 1
+     },
+     {
+      "id": "SEG-LIFESTYLE",
+      "version": 1
+     },
+     {
+      "id": "SEG-WORKDISPLAY",
+      "version": 1
+     },
+     {
+      "id": "SEG-LOCALSERVICE",
+      "version": 1
+     },
+     {
+      "id": "SEG-ACCESS",
+      "version": 1
+     },
+     {
+      "id": "SEG-AUDIOENTRY",
+      "version": 1
+     },
+     {
+      "id": "CO-GOPRO",
+      "version": 1
+     },
+     {
+      "id": "CO-INSTA360",
+      "version": 1
+     },
+     {
+      "id": "PROD-RAY-BAN-META-GEN-3",
+      "version": 1
+     },
+     {
+      "id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+      "version": 1
+     },
+     {
+      "id": "PROD-META-RAY-BAN-DISPLAY",
+      "version": 1
+     },
+     {
+      "id": "PROD-EVEN-G2",
+      "version": 1
+     },
+     {
+      "id": "PROD-XIAOMI-AI-GLASSES",
+      "version": 1
+     },
+     {
+      "id": "PROD-ROKID-GLASSES-2",
+      "version": 1
+     },
+     {
+      "id": "PROD-QIANWEN-N1",
+      "version": 1
+     },
+     {
+      "id": "PROD-RAYNEO-V4",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-7M",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-7M-NZ",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-Q2",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-Q3",
+      "version": 1
+     },
+     {
+      "id": "EVD-META-Q2",
+      "version": 1
+     },
+     {
+      "id": "EVD-META-Q3",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID-CEO",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID-300K",
+      "version": 1
+     },
+     {
+      "id": "EVD-EVEN-TC",
+      "version": 1
+     },
+     {
+      "id": "EVD-RAYNEO-D11",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-SUBSIDY",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-PIPL",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-NORULE",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-TARIFF",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-STATES",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-CAVETO",
+      "version": 1
+     },
+     {
+      "id": "EVD-NY-COURTS",
+      "version": 1
+     },
+     {
+      "id": "EVD-UK-COURTS",
+      "version": 1
+     },
+     {
+      "id": "EVD-GOERTEK-H1",
+      "version": 1
+     },
+     {
+      "id": "EVD-BES-H1",
+      "version": 1
+     },
+     {
+      "id": "EVD-DOCTOR-IR",
+      "version": 1
+     },
+     {
+      "id": "EVD-HUMANE",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENVISION",
+      "version": 1
+     },
+     {
+      "id": "EVD-APPLE-RPT",
+      "version": 1
+     },
+     {
+      "id": "EVD-AXR-PRE",
+      "version": 1
+     },
+     {
+      "id": "EVD-CONNECT26",
+      "version": 1
+     },
+     {
+      "id": "EVD-GOPRO-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-INSTA-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-OIA-2026",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-HSTN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-META-NEWS-G3",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-G3-REV",
+      "version": 1
+     },
+     {
+      "id": "EVD-DT-G3",
+      "version": 1
+     },
+     {
+      "id": "EVD-VM-CONNECT",
+      "version": 1
+     },
+     {
+      "id": "EVD-UVR-SUB",
+      "version": 1
+     },
+     {
+      "id": "EVD-TC-SUB",
+      "version": 1
+     },
+     {
+      "id": "EVD-META-BATT",
+      "version": 1
+     },
+     {
+      "id": "EVD-AC-OAKLEY",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFIXIT-HSTN",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFIXIT-DISP",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-DISP",
+      "version": 1
+     },
+     {
+      "id": "EVD-UVR-DISP",
+      "version": 1
+     },
+     {
+      "id": "EVD-AC-DISP",
+      "version": 1
+     },
+     {
+      "id": "EVD-UVR-RX",
+      "version": 1
+     },
+     {
+      "id": "EVD-EVEN-PAGE",
+      "version": 1
+     },
+     {
+      "id": "EVD-TC-EVEN",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENG-G2",
+      "version": 1
+     },
+     {
+      "id": "EVD-MS-G2",
+      "version": 1
+     },
+     {
+      "id": "EVD-MI-DONEWS",
+      "version": 1
+     },
+     {
+      "id": "EVD-MI-GEEKPARK",
+      "version": 1
+     },
+     {
+      "id": "EVD-MI-LEITECH",
+      "version": 1
+     },
+     {
+      "id": "EVD-MI-TEARDOWN",
+      "version": 1
+     },
+     {
+      "id": "EVD-MI-36KR",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID2-TMT",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID2-IFANR",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID2-VR",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID2-PAGE",
+      "version": 1
+     },
+     {
+      "id": "EVD-QW-N1",
+      "version": 1
+     },
+     {
+      "id": "EVD-QW-ZDX",
+      "version": 1
+     },
+     {
+      "id": "EVD-QW-HUXIU",
+      "version": 1
+     },
+     {
+      "id": "EVD-QW-YICAI",
+      "version": 1
+     },
+     {
+      "id": "EVD-QW-STORES",
+      "version": 1
+     },
+     {
+      "id": "EVD-RN-V4-36KR",
+      "version": 1
+     },
+     {
+      "id": "EVD-RN-V4-VR",
+      "version": 1
+     },
+     {
+      "id": "EVD-RN-V4-HUXIU",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TP",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-BBD",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-BBR",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-ASMI",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-ASMETA",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-ASG1",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-45285263",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-49786248",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-49249966",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-45142454",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-50341953",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-45978025",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-49827467",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-45285736",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-44329881",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-44333821",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-45285110",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-BILI-A",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-BILI-B",
+      "version": 1
+     },
+     {
+      "id": "EVD-FDA-EYEWEAR",
+      "version": 1
+     },
+     {
+      "id": "EVD-AMAZON-FEES",
+      "version": 1
+     },
+     {
+      "id": "EVD-SRRC",
+      "version": 1
+     },
+     {
+      "id": "EVD-CCC-BATT",
+      "version": 1
+     },
+     {
+      "id": "EVD-GEMINI-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-YIDAO-TURNKEY",
+      "version": 1
+     },
+     {
+      "id": "EVD-LONGCHEER-IR",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-FY25",
+      "version": 1
+     },
+     {
+      "id": "FACT-EL-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-EL-WEAR-9M26",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-VALUE25",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-CN-SIZE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-GROWTH-Q3",
+      "version": 1
+     },
+     {
+      "id": "FACT-GOPRO-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-INSTA-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-SPORT-TAM",
+      "version": 1
+     },
+     {
+      "id": "FACT-SPORT-TAM-USD",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-PRICING-HARDWARE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-PRICING-SERVICE-",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-WEARABLE-BATTERY-LIFE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-WEARABLE-WEARING-COMF",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAY-BAN-META-GEN-3-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-AI-CAPABILITIE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-ACTIVE-US",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-CORE-FEAT",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-CROWDFUND",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-INTERACTI",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-LAUNCH-DA",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PAYING-US",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PRICING-H",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PRICING-S",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-REGISTERE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-REVENUE-M",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-TARGET-US",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-UNITS-SOL",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-WEARABLE-BATTE",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-WEARABLE-DIMEN",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-WEARABLE-WEARI",
+      "version": 1
+     },
+     {
+      "id": "FACT-OAKLEY-META-HSTN-VANGUARD-WEARABLE-WEIGH",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PRICING-HARDWA",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PRICING-SERVIC",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-REGISTERED-USE",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-WEARABLE-BATTERY-LI",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-WEARABLE-WEARING-CO",
+      "version": 1
+     },
+     {
+      "id": "FACT-META-RAY-BAN-DISPLAY-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-PRICING-HARDWARE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-PRICING-SERVICE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-WEARABLE-BATTERY-LIFE",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-WEARABLE-WEARING-COMFORT",
+      "version": 1
+     },
+     {
+      "id": "FACT-EVEN-G2-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-PRICING-HARDWARE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-PRICING-SERVICE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-WEARABLE-BATTERY-LIFE",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-WEARABLE-WEARING-COMFORT",
+      "version": 1
+     },
+     {
+      "id": "FACT-XIAOMI-AI-GLASSES-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-PRICING-HARDWARE-PR",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-PRICING-SERVICE-PRI",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-WEARABLE-BATTERY-LIFE",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-WEARABLE-WEARING-COMFORT",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-GLASSES-2-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-PRICING-HARDWARE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-PRICING-SERVICE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-WEARABLE-BATTERY-LIFE",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-WEARABLE-WEARING-COMFORT",
+      "version": 1
+     },
+     {
+      "id": "FACT-QIANWEN-N1-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-AI-CAPABILITIES",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-ACTIVE-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-COMPANY",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-CORE-FEATURES",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-CROWDFUNDING",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-FEEDBACK",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-FORM",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-INTERACTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-LAUNCH-DATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-PAIN",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-PAYING-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-PREORDERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-PRICING-HARDWARE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-PRICING-SERVICE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-PROFIT",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-REGISTERED-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-REVENUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-REVENUE-MODEL",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-SCENARIOS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-TARGET-USERS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-UNITS-SOLD",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-BASE-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-WEARABLE-BATTERY-LIFE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-WEARABLE-DIMENSIONS",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-WEARABLE-WEARING-COMFORT",
+      "version": 1
+     },
+     {
+      "id": "FACT-RAYNEO-V4-WEARABLE-WEIGHT",
+      "version": 1
+     },
+     {
+      "id": "REQ-HANDSFREE-CAPTURE",
+      "version": 1
+     },
+     {
+      "id": "REQ-FRAMING-PREVIEW",
+      "version": 1
+     },
+     {
+      "id": "REQ-OPEN-EAR-AUDIO",
+      "version": 1
+     },
+     {
+      "id": "REQ-RELIABLE-CONNECTION",
+      "version": 1
+     },
+     {
+      "id": "REQ-DURABILITY-SERVICE",
+      "version": 1
+     },
+     {
+      "id": "REQ-OWN-ASSISTANT",
+      "version": 1
+     },
+     {
+      "id": "REQ-GLANCE-AT-WORK",
+      "version": 1
+     },
+     {
+      "id": "REQ-ACCESSIBILITY",
+      "version": 1
+     },
+     {
+      "id": "OPP-CAMERA-COMPANION",
+      "version": 2
+     },
+     {
+      "id": "OPP-SPORT-CAPTURE",
+      "version": 1
+     },
+     {
+      "id": "OPP-RELIABLE-GLASSES",
+      "version": 1
+     },
+     {
+      "id": "OPP-AUDIO-FIRST",
+      "version": 1
+     },
+     {
+      "id": "OPP-OPEN-ASSISTANT",
+      "version": 1
+     },
+     {
+      "id": "CON-SOFTWARE-ONLY",
+      "version": 1
+     },
+     {
+      "id": "CON-TURNKEY-SPORT",
+      "version": 1
+     },
+     {
+      "id": "CON-CUSTOM-SPORT",
+      "version": 1
+     },
+     {
+      "id": "HYP-D-SECOND-ANGLE",
+      "version": 1
+     },
+     {
+      "id": "HYP-D-FOOTAGE-USED",
+      "version": 1
+     },
+     {
+      "id": "HYP-V-MARGIN",
+      "version": 1
+     },
+     {
+      "id": "HYP-F-SCHEDULE",
+      "version": 1
+     },
+     {
+      "id": "HYP-F-STABILIZATION",
+      "version": 1
+     },
+     {
+      "id": "HYP-U-AUTOSYNC",
+      "version": 1
+     },
+     {
+      "id": "HYP-P-INDICATOR",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-THREEFORMS",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-CONCENTRATION",
+      "version": 2
+     },
+     {
+      "id": "CLM-S02-SIZE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-STAGE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-NOPROFIT",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-BARRIER",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-REGRISK",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-RECOMMEND",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-TAM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-NOTLIFESTYLE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-SAMEPARTS",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-BATTERYGAP",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-SPORTGAP",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-PRICELADDER",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-MONETIZE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S04-CN-ECOSYSTEM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-TOPPAINS",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-NOTBEIAN",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-RETENTION",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-CAPTUREJOB",
+      "version": 1
+     },
+     {
+      "id": "CLM-S05-SUBSCRIPTION",
+      "version": 1
+     },
+     {
+      "id": "CLM-S06-RANK",
+      "version": 1
+     },
+     {
+      "id": "CLM-S06-NOGATEPASS",
+      "version": 1
+     },
+     {
+      "id": "CLM-S07-SEQUENCE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S07-DIFF",
+      "version": 1
+     },
+     {
+      "id": "CLM-S08-VOLUME",
+      "version": 1
+     },
+     {
+      "id": "CLM-S08-MARGIN",
+      "version": 1
+     },
+     {
+      "id": "CLM-S08-UNKNOWNCOST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S08-FDA",
+      "version": 1
+     },
+     {
+      "id": "CLM-S08-GATE",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "采样与偏差",
+     "原始表达",
+     "JTBD与场景",
+     "现有方案与成本",
+     "需求状态",
+     "反例及假设"
+    ],
+    "artifacts": [
+     "deliverables/stage-05/report.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "没有访谈、问卷和使用数据，只有公开评论；缺 Reddit、知乎、亚马逊、京东、小红书等渠道；中文样本几乎只有小米；Best Buy 评论均带激励标记，应用商店评论偏向故障；条数不能当比例；运动与户外用户的直接证据只有几条，不足以支撑或否定推荐的细分；网页经自动化工具阅读和转述，未逐条人工复核。评审为模型自评，没有人工评审。 2026-12-05 因行业阶段的增速修订重新结束，本阶段结论不变。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-05"
+   }
+  ]
+ }
+}

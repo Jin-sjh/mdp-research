@@ -1,0 +1,16 @@
+[
+  {"slug": "ai-smart-glasses", "title": "AI 智能眼镜", "kind": "hardware", "depth": "全流程，到第一次评审材料",
+   "asker": "中型消费电子品牌的产品总监", "question": "明年要不要进入 AI 智能眼镜，以什么形态、面向谁？"},
+  {"slug": "smart-ring", "title": "智能戒指", "kind": "hardware", "depth": "行业到产品概念",
+   "asker": "健康穿戴创业团队的 PM", "question": "龙头之外，还有哪个人群值得一家小团队切入？"},
+  {"slug": "ai-recorder", "title": "AI 录音 / 笔记硬件", "kind": "hardware", "depth": "竞品拆解与可行性",
+   "asker": "硬件公司的商业分析师", "question": "硬件加订阅，这笔账算不算得过来？"},
+  {"slug": "ai-meeting-notes", "title": "AI 会议纪要软件", "kind": "software", "depth": "细分、竞品、用户、机会排序",
+   "asker": "协作产品的 PM", "question": "下一步该打哪个细分客群？"},
+  {"slug": "glasses-market-size-check", "title": "核查一条被广泛转引的 AI 眼镜数字", "kind": "single", "depth": "证据核查",
+   "asker": "做行业汇报的分析师", "question": "这条被广泛转引的数字，原始出处是什么，靠不靠得住？"},
+  {"slug": "ring-review-clustering", "title": "智能戒指评论聚类", "kind": "single", "depth": "用户研究",
+   "asker": "健康穿戴产品的用户研究员", "question": "公开评论里，用户到底在抱怨什么？"},
+  {"slug": "meeting-notes-tam", "title": "AI 会议纪要软件的 TAM/SAM/SOM", "kind": "single", "depth": "市场细分测算",
+   "asker": "准备融资材料的创始人", "question": "自下而上算，这个市场到底多大？"}
+]

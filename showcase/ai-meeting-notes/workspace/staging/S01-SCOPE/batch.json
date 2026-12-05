@@ -1,0 +1,137 @@
+{
+ "task_id": "S01-SCOPE",
+ "expected_revision": 1,
+ "tables": {
+  "entities": [
+   {
+    "id": "IND-AIMEETINGNOTES",
+    "version": 1,
+    "type": "industry",
+    "name": "AI 会议纪要软件",
+    "attributes": {
+     "definition": "把会议录音转成文字，并用大模型生成总结、待办和可检索记录的软件；含独立产品、会议平台内置和办公套件内置三种形态",
+     "excluded": [
+      "医疗病历、司法笔录等需要行业资质的场景",
+      "AI 录音硬件、纯语音转文字工具、客服质检系统（作为相邻品类）"
+     ],
+     "geography": "重点中国大陆，海外作为参照",
+     "as_of": "2026-12-04",
+     "horizon": "2023-2028"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-STANDALONE",
+    "version": 1,
+    "type": "segment",
+    "name": "独立的会议纪要产品",
+    "attributes": {
+     "basis": "形态",
+     "parent": "IND-AIMEETINGNOTES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-PLATFORM",
+    "version": 1,
+    "type": "segment",
+    "name": "会议平台和办公套件内置的纪要功能",
+    "attributes": {
+     "basis": "形态",
+     "parent": "IND-AIMEETINGNOTES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-VERTICAL",
+    "version": 1,
+    "type": "segment",
+    "name": "面向某个行业的会话记录工具（销售、招聘、调研访谈等）",
+    "attributes": {
+     "basis": "形态",
+     "parent": "IND-AIMEETINGNOTES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-BRIEF",
+    "version": 1,
+    "source_type": "internal_brief",
+    "title": "任务书：AI 会议纪要软件，下一步该打哪个细分客群（虚构公司画像与约束）",
+    "publisher": "showcase 任务书",
+    "url": null,
+    "local_path": "evidence/originals/brief.md",
+    "locator": "全文",
+    "excerpt": "我方画像与团队约束，均为假设",
+    "published_at": "2026-12-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "showcase-brief"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S01-SCOPE",
+    "version": 1,
+    "statement": "[推导] 把独立产品和平台内置的纪要功能放在同一个口径里看，规模按付费意愿单独测算，最适合回答栈桥先打哪个客群的问题。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "任务书是提问人的设定，不是市场证据。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆为主，2026-12-04",
+    "limitations": "口径是设定的，未引用外部分类；我方画像为假设。",
+    "falsifier": "用户研究发现纪要的价值主要在会后检索和知识沉淀：口径要扩到会议知识库。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S01-BUNDLE-FIRST",
+    "version": 1,
+    "statement": "[推测] 最可能一票否决的问题是平台免费附送：飞书、钉钉、腾讯会议把纪要做到够用并免费之后，独立收费的空间可能只剩特定行业。需要先查清。",
+    "kind": "speculative",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "来自模型的既有印象，本阶段没有查证。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆",
+    "limitations": "未经查证，由后续阶段核实。",
+    "falsifier": "平台的纪要功能收费或限额很紧，且通用场景的用户愿意为独立产品付费。",
+    "status": "inconclusive"
+   }
+  ]
+ }
+}

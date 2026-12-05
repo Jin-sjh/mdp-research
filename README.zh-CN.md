@@ -175,6 +175,42 @@ Agent 应先明确这次要作的决策、范围、资料和预期产物，选�
 | 机会池 | 覆盖矩阵、六维评分区间、独立证据等级、硬风险和四个机会管理视图 | [带评分算例的方法卡](skills/opportunity-discovery/references/methods.md) |
 | 产品与验证资料 | ICP、价值主张、备选形态、技术商业可行性、预登记实验和两级评审资料 | [实验模板](skills/mvp-validation/assets/templates/experiment.md) |
 
+## 案例
+
+在真实市场上实际跑出来的案例。每个案例给出当时的提问、得到的结论和全部产出文件。入场公司是虚构的，画像和约束是假设。
+
+<table>
+<tr>
+<td width="56%" valign="top"><a href="showcase/ai-smart-glasses/deliverables/decision-summary.md"><img src="showcase/ai-smart-glasses/deliverables/dashboard.png" alt="AI 智能眼镜案例的成果总览页：九个阶段完成八个，五个机会按分数区间排序，第一次评审待人工审批" /></a></td>
+<td valign="top">
+<sub>硬件 · 全流程 · 旗舰案例</sub><br />
+<b>AI 智能眼镜：要不要进入</b><br /><br />
+<b>提问</b><br />
+<i>“我们做便携影像设备，没有眼镜渠道。2027 年要不要进入 AI 智能眼镜？以什么形态、面向谁、在哪个市场首发？”</i><br /><br />
+<b>结果</b><br />
+现在不以硬件进入；先用约 4 个月做四项低成本验证，再评审硬件。把握程度：中。<br /><br />
+<sub>8 个调研阶段 · 94 个公开来源 · 约 185 条用户评论 · 数据截止 2026-12-04</sub><br /><br />
+<a href="showcase/ai-smart-glasses/deliverables/decision-summary.md">一页决策摘要</a> · <a href="showcase/ai-smart-glasses/deliverables/full-report.md">完整报告</a> · <a href="showcase/ai-smart-glasses/deliverables/gate1-materials.md">评审材料</a> · <a href="showcase/ai-smart-glasses/deliverables/competitors.xlsx">竞品表</a> · <a href="showcase/ai-smart-glasses/benchmark.md">与机构材料对比</a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><sub>硬件 · 到产品概念</sub><br /><b>智能戒指</b><br /><br /><i>“龙头之外，还有哪个人群值得切？”</i><br /><br /><b>结论：</b>面向记录周期和备孕的女性，做“公版戒指加会员换新”。最初排第一的轮班人群，被用户评论推翻后降为一项功能。<br /><br /><sub>7 个调研阶段 · 266 条公开用户陈述 · 数据截止 2026-12-04</sub><br /><a href="showcase/smart-ring/deliverables/decision-summary.md">决策摘要</a> · <a href="showcase/smart-ring/deliverables/full-report.md">完整报告</a></td>
+<td width="33%" valign="top"><sub>硬件加订阅 · 竞品与可行性</sub><br /><b>AI 录音 / 笔记硬件</b><br /><br /><i>“硬件加订阅，这笔账算不算得过来？”</i><br /><br /><b>结论：</b>勉强。基准情景要卖约 3 万台才回本，首年可得 1 万到 4 万台；订阅每台只多赚约 3 美元。开模前先验证售价和获客成本；国内不做。<br /><br /><sub>8 个调研阶段 · 322 条公开用户陈述 · 数据截止 2026-12-04</sub><br /><a href="showcase/ai-recorder/deliverables/decision-summary.md">决策摘要</a> · <a href="showcase/ai-recorder/deliverables/full-report.md">完整报告</a> · <a href="showcase/ai-recorder/deliverables/gate1-materials.md">评审材料</a></td>
+<td width="33%" valign="top"><sub>软件 · 细分到机会排序</sub><br /><b>AI 会议纪要软件</b><br /><br /><i>“下一步该打哪个细分客群？”</i><br /><br /><b>结论：</b>不做独立纪要应用，做“纪要接进任务”：腾讯会议、钉钉导出的纪要或上传的录音变成能追踪的任务；中小企业销售的会后跟进排第二。任务书原定的销售细分在国内用户评论里没有证据，开发前先访谈。<br /><br /><sub>6 个调研阶段 · 307 条公开用户陈述 · 数据截止 2026-12-04</sub><br /><a href="showcase/ai-meeting-notes/deliverables/decision-summary.md">决策摘要</a> · <a href="showcase/ai-meeting-notes/deliverables/full-report.md">完整报告</a> · <a href="showcase/ai-meeting-notes/deliverables/opportunities.xlsx">机会表</a></td>
+</tr>
+</table>
+
+单技能案例，用技能默认的快速模式跑出（一份带来源的报告，不建工作区）：
+
+- **证据核查** · [“Meta AI 眼镜 2025 年卖了 700 万副”](showcase/glasses-market-size-check/deliverables/report.md)：公司数字站得住，但中文转引改了品牌、时段和指标，“翻 3 倍”用的是累计基数。
+- **评论聚类** · [不按人群搜的智能戒指评论](showcase/ring-review-clustering/deliverables/report.md)：420 条陈述里排前面的是耐用、售后和应用更新；倒班、周期、呼吸暂停等人群需求几乎消失。
+- **市场测算** · [自下而上测算国内 AI 会议纪要的 TAM/SAM/SOM](showcase/meeting-notes-tam/deliverables/report.md)：SAM 约每年 2.4 亿元（0.16 亿至 19.7 亿元）；最不可靠的一步是付费转化率。
+
+方法演示，不是投资或采购建议。来源是免费公开资料，没有做访谈和实验，评审审批栏留给人填。规则和全部案例见 [`showcase/`](showcase/README.md)。
+
 ## 三层九阶段怎样衔接
 
 <img src="docs/assets/workflow.svg" width="1200" alt="九阶段研究流程：供需双轨在机会识别汇合，产品验证经过两个人工决策门" />

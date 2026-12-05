@@ -1,0 +1,140 @@
+{
+ "task_id": "S01-SCOPE",
+ "expected_revision": 1,
+ "tables": {
+  "entities": [
+   {
+    "id": "IND-AIGLASSES",
+    "version": 1,
+    "type": "industry",
+    "name": "消费级 AI 智能眼镜",
+    "attributes": {
+     "definition": "眼镜形态、可全天佩戴、带摄像头或麦克风并把所见所听交给 AI 助手、面向个人消费者公开销售",
+     "excluded": [
+      "VR/MR 头显",
+      "观影显示眼镜",
+      "企业与工业头戴设备",
+      "仅面向开发者的 AR 眼镜",
+      "无 AI 助手的音频眼镜"
+     ],
+     "geography": "全球，重点美国与中国大陆",
+     "as_of": "2026-12-04",
+     "horizon": "2023-2029"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-CAMERA",
+    "version": 1,
+    "type": "segment",
+    "name": "拍摄型：有摄像头，无显示",
+    "attributes": {
+     "basis": "形态",
+     "parent": "IND-AIGLASSES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-DISPLAY",
+    "version": 1,
+    "type": "segment",
+    "name": "显示型：有近眼显示",
+    "attributes": {
+     "basis": "形态",
+     "parent": "IND-AIGLASSES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-AUDIO",
+    "version": 1,
+    "type": "segment",
+    "name": "音频型：只有麦克风和扬声器",
+    "attributes": {
+     "basis": "形态",
+     "parent": "IND-AIGLASSES"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-BRIEF",
+    "version": 1,
+    "source_type": "internal_brief",
+    "title": "任务书：AI 智能眼镜，要不要进入（虚构公司画像与约束）",
+    "publisher": "showcase 任务书",
+    "url": null,
+    "local_path": "evidence/originals/brief.md",
+    "locator": "全文",
+    "excerpt": "我方画像与管理层约束均为假设",
+    "published_at": "2026-12-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "showcase-brief"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S01-SCOPE",
+    "version": 1,
+    "statement": "[推导] 以硬件形态把研究对象归为消费级 AI 智能眼镜，并把手机、运动相机、耳机作为必看的替代品，最适合回答北岸是否进入的决定。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E3",
+      "reason": "任务书是决策人的设定，不是市场证据。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球，重点美国与中国大陆；2026-12-04",
+    "limitations": "口径设定，未引用外部市场事实；我方画像为假设。",
+    "falsifier": "用户研究发现多数买家主要把产品当耳机用，则主口径应改为个人音频。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S01-THREEFORMS",
+    "version": 1,
+    "statement": "[推导] 范围内的产品按形态分为拍摄型、显示型、音频型三类，后续规模、竞品和成本都应分开统计。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E3",
+      "reason": "任务书是决策人的设定，不是市场证据。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "消费级 AI 智能眼镜",
+    "limitations": "分类先于数据，尚未用销量验证三类是否各自成规模。",
+    "falsifier": "行业研究发现三类的买家、渠道和价位没有可观察的差别。",
+    "status": "supported"
+   }
+  ]
+ }
+}

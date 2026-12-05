@@ -1,0 +1,24 @@
+{
+  "snapshot_hash": "c57f4d0284c0a4264f73b31edc94aadd87ff68aacc6f0e1684b0b0ed22348443",
+  "paths": [
+    "deliverables/stage-04/products/PROD-PLAUD-NOTE-PRO.md",
+    "deliverables/stage-04/products/PROD-PLAUD-NOTEPIN-S.md",
+    "deliverables/stage-04/products/PROD-DINGTALK-A1.md",
+    "deliverables/stage-04/products/PROD-IFLYTEK-AI-RECORDING-CARD.md",
+    "deliverables/stage-04/products/PROD-SOUNDCORE-WORK.md",
+    "deliverables/stage-04/products/PROD-BEE-ECLIPSE.md",
+    "deliverables/stage-04/products/PROD-OMI.md",
+    "deliverables/stage-04/synthesis.md"
+  ],
+  "generated_at": "2026-12-04T09:08:04.008201+00:00",
+  "artifact_hashes": {
+    "deliverables/stage-04/products/PROD-PLAUD-NOTE-PRO.md": "1e57016ec85229b4aa23e1e8964f39426f98a49319f80a15174a8c7867d85403",
+    "deliverables/stage-04/products/PROD-PLAUD-NOTEPIN-S.md": "45e48668e1f63ec0e12e109aca44034853949262d3cfd9519779981d88ece08f",
+    "deliverables/stage-04/products/PROD-DINGTALK-A1.md": "ce3538d53f673a89752b5dbae35fe97537405b020826705a5758937cb7dea19d",
+    "deliverables/stage-04/products/PROD-IFLYTEK-AI-RECORDING-CARD.md": "f79ccf0fd299b3e3910eb7e2a4b32ea22f0fd673eec270ac8f1747e178ecdaa4",
+    "deliverables/stage-04/products/PROD-SOUNDCORE-WORK.md": "48296d251e325f33bc36269ce5e77f88222feae14073dbb82de8f2b571c93a1c",
+    "deliverables/stage-04/products/PROD-BEE-ECLIPSE.md": "a672bfe87fefd869356edaf6d0728c6b871daaccb7dd91626040e8a0fadbae64",
+    "deliverables/stage-04/products/PROD-OMI.md": "d5a84ab8d494de8de0b72ad37a5c16467303486c3d50b6cdcbfab11410b59b55",
+    "deliverables/stage-04/synthesis.md": "79c3b9ddb01d3f08c954388bf45eed0aeb683e350e37afce778de3f7bf7ca834"
+  }
+}

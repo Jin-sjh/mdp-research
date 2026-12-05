@@ -1,0 +1,271 @@
+{
+ "task_id": "S03-RESULT",
+ "expected_revision": 10,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-03",
+    "version": 1,
+    "stage": "stage-03",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-AIRECORDER",
+      "version": 1
+     },
+     {
+      "id": "SEG-CARD",
+      "version": 1
+     },
+     {
+      "id": "SEG-PIN",
+      "version": 1
+     },
+     {
+      "id": "SEG-PEN",
+      "version": 1
+     },
+     {
+      "id": "CO-PLAUD",
+      "version": 1
+     },
+     {
+      "id": "CO-DINGTALK",
+      "version": 1
+     },
+     {
+      "id": "CO-IFLYTEK",
+      "version": 1
+     },
+     {
+      "id": "CO-LIMITLESS",
+      "version": 1
+     },
+     {
+      "id": "CO-BEE",
+      "version": 1
+     },
+     {
+      "id": "SEG-OVERSEAS-PRO",
+      "version": 1
+     },
+     {
+      "id": "SEG-CN-OFFICE",
+      "version": 1
+     },
+     {
+      "id": "SEG-MEETING-ROOM",
+      "version": 1
+     },
+     {
+      "id": "SEG-LIFELOG",
+      "version": 1
+     },
+     {
+      "id": "SEG-STUDENT",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-36KR-1M",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-36KR-VAL",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-618",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-EXEC",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFLY-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFLY-OVERSEAS",
+      "version": 1
+     },
+     {
+      "id": "EVD-LIMITLESS-META",
+      "version": 1
+     },
+     {
+      "id": "EVD-LIMITLESS-REGION",
+      "version": 1
+     },
+     {
+      "id": "EVD-BEE-AMZN",
+      "version": 1
+     },
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     },
+     {
+      "id": "EVD-HUMANE-HP",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-PLANS",
+      "version": 1
+     },
+     {
+      "id": "EVD-DT-PLANS",
+      "version": 1
+     },
+     {
+      "id": "EVD-DEEPGRAM",
+      "version": 1
+     },
+     {
+      "id": "EVD-ASSEMBLY",
+      "version": 1
+     },
+     {
+      "id": "EVD-TINGWU",
+      "version": 1
+     },
+     {
+      "id": "EVD-VOLC-ASR",
+      "version": 1
+     },
+     {
+      "id": "EVD-CLAUDE-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-QWEN-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-CONSENT",
+      "version": 1
+     },
+     {
+      "id": "EVD-OTTER-SUIT",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-EVIDENCE",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-UNITS-CUM",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-ARR",
+      "version": 1
+     },
+     {
+      "id": "FACT-PLAUD-REV-2025",
+      "version": 1
+     },
+     {
+      "id": "FACT-A1-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IFLY-HW-2025",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-CN",
+      "version": 1
+     },
+     {
+      "id": "FACT-SAM-OVERSEAS",
+      "version": 1
+     },
+     {
+      "id": "FACT-SOM-TINGAN",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SUBSTITUTE-FIRST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SIZE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SUBPAYS",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-PLATFORM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-EXIT",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-ASRCOST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-LEGAL",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-RECOMMEND",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-CNPLATFORM",
+      "version": 1
+     },
+     {
+      "id": "CLM-S03-SOM",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "分类维度",
+     "赛道地图",
+     "TAM-SAM-SOM",
+     "能力匹配",
+     "候选及排除理由"
+    ],
+    "artifacts": [
+     "deliverables/stage-03/report.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "细分在用户研究之前划定，是假设；海外与国内的比例、听岸的份额都是假设，首年可得量上下限相差四倍；听岸的能力来自任务书假设。评审为模型自评，没有人工评审。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-04"
+   }
+  ]
+ }
+}

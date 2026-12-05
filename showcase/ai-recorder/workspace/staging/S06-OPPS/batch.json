@@ -1,0 +1,538 @@
+{
+ "task_id": "S06-OPPS",
+ "expected_revision": 24,
+ "tables": {
+  "opportunities": [
+   {
+    "id": "OPP-RELIABLE-CARD",
+    "version": 1,
+    "name": "海外职场人士：一张可靠、通话和面对面都能录、价格透明、数据带得走的录音卡片",
+    "requirement_refs": [
+     {
+      "id": "REQ-RELIABLE-CAPTURE",
+      "version": 1
+     },
+     {
+      "id": "REQ-CALL-RECORDING",
+      "version": 1
+     },
+     {
+      "id": "REQ-PREDICTABLE-COST",
+      "version": 1
+     },
+     {
+      "id": "REQ-DATA-PORTABILITY",
+      "version": 1
+     },
+     {
+      "id": "REQ-MOUNT",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-PLAUD-NOTE-PRO",
+      "version": 1
+     },
+     {
+      "id": "PROD-BEE-ECLIPSE",
+      "version": 1
+     },
+     {
+      "id": "PROD-SOUNDCORE-WORK",
+      "version": 1
+     },
+     {
+      "id": "PROD-OMI",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "已购用户抱怨最多的是连接同步、硬件故障和售后，其次是订阅出乎意料、免费分钟少、导出难和停服风险。Plaud 在 2026 年 10 至 11 月的更新拿掉了功能，引发退订；Bee 便宜但订阅和数据保留受亚马逊控制；Omi 连接不稳。没有一家同时主打可靠、价格透明和数据可导出。",
+    "scores": {
+     "user_value": 4,
+     "demand_intensity": 4,
+     "differentiation": 2,
+     "technical_feasibility": 4,
+     "business_value": 2,
+     "market_space": 3
+    },
+    "score_basis": {
+     "user_value": "录不上、同步丢、坏了没人管，会让整台设备失去意义；问诊和客户会议的记录丢了代价高。",
+     "demand_intensity": "连接 37、硬件故障 22、售后 51、订阅 40，行为条数多；但 Trustpilot 和关键词检索偏向抱怨。",
+     "differentiation": "“可靠”很难在亚马逊详情页上被相信，Plaud 也能很快修复更新争议；价格透明和导出对手容易跟进。只给 2 分。",
+     "technical_feasibility": "麦克风阵列、蓝牙固件和供应链正是听岸的长处（任务书假设）；通话拾取用成熟的振动或骨传导方案。",
+     "business_value": "初步测算：基准情景每台贡献约 37 美元，回本约 3 万台，比首年可得量的中值 2.5 万台高；售价降到 99 美元则毛利跌破 30% 的约束。详见可行性阶段。",
+     "market_space": "海外线上一年约 110 万至 200 万台，首年可得约 1 万至 4 万台（份额是假设）。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-AS-OMI",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-BEE",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TP-PLAUD",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-PLAUD",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-LIM",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-PLANS",
+      "version": 1
+     },
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [
+     {
+      "id": "EVD-UR-AS-PLAUD",
+      "version": 1
+     }
+    ],
+    "hard_gates": {
+     "demand": "Conditional",
+     "engineering": "Pass",
+     "business": "Conditional",
+     "privacy_safety": "Conditional",
+     "strategy_resources": "Conditional",
+     "ip": "Unknown"
+    },
+    "falsifier": "亚马逊评论显示主流品牌的可靠性问题很少；或 Plaud 修复争议后留住了用户；或成本核算显示基准情景下回本量远超首年可得量。",
+    "next_validation": "读亚马逊美国站前三品牌各 200 条中差评，核对可靠性抱怨是否普遍；做一页假门测试，看“可靠、无强制订阅、可导出”的说法能否拿到点击和预订。",
+    "status": "Shortlisted"
+   },
+   {
+    "id": "OPP-NO-SUB",
+    "version": 1,
+    "name": "不收订阅费：转写在手机端完成或用用户自己的接口，硬件买断",
+    "requirement_refs": [
+     {
+      "id": "REQ-PREDICTABLE-COST",
+      "version": 1
+     },
+     {
+      "id": "REQ-OWN-SUMMARY",
+      "version": 1
+     },
+     {
+      "id": "REQ-DATA-PORTABILITY",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-PLAUD-NOTE-PRO",
+      "version": 1
+     },
+     {
+      "id": "PROD-BEE-ECLIPSE",
+      "version": 1
+     },
+     {
+      "id": "PROD-OMI",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "订阅被反感（40 条），有人把转写贴进 ChatGPT、自带转写服务；Omi 手机端转写免费无限，但设备不可靠。听岸没有做过订阅，任务书又要求云端成本由订阅覆盖：不碰云端，这条约束自然满足。",
+    "scores": {
+     "user_value": 3,
+     "demand_intensity": 3,
+     "differentiation": 3,
+     "technical_feasibility": 3,
+     "business_value": 2,
+     "market_space": null
+    },
+    "score_basis": {
+     "user_value": "省掉每月的钱，数据留在自己手里。",
+     "demand_intensity": "订阅 40 条（17 条行为）；“没有月费才买”只是未购者的看法。",
+     "differentiation": "主流品牌都收订阅；Omi 有手机端免费转写但口碑差。",
+     "technical_feasibility": "手机端转写的准确率和耗电要验证，多语言和说话人区分会弱于云端；听岸没有像样的应用。",
+     "business_value": "没有持续收入，每台的利润只有硬件毛利；但也没有云端成本和免费用户的负担。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-TP-PLAUD",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-AS-OMI",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-SMZDM-A1",
+      "version": 1
+     },
+     {
+      "id": "EVD-OMI",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [
+     {
+      "id": "EVD-UR-AS-PLAUD",
+      "version": 1
+     }
+    ],
+    "hard_gates": {
+     "demand": "Conditional",
+     "engineering": "Conditional",
+     "business": "Conditional",
+     "privacy_safety": "Pass",
+     "strategy_resources": "Pass",
+     "ip": "Unknown"
+    },
+    "falsifier": "手机端转写准确率明显低于云端，用户不接受；或用户愿意为可靠硬件支付订阅。",
+    "next_validation": "在三款主流手机上跑开源转写模型，测一小时会议的准确率、耗时和耗电；和机会一做价格对比的假门测试。",
+    "status": "Shortlisted"
+   },
+   {
+    "id": "OPP-MEETING-ROOM",
+    "version": 1,
+    "name": "多人会议：靠麦克风阵列把谁说了什么分清",
+    "requirement_refs": [
+     {
+      "id": "REQ-SPEAKER-LABELS",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-PLAUD-NOTE-PRO",
+      "version": 1
+     },
+     {
+      "id": "PROD-DINGTALK-A1",
+      "version": 1
+     },
+     {
+      "id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "多人会议里说话人认不全：评测者的 8 人测试里 Plaud 只认出 2 人、钉钉 A1 认出 5 人；多桌活动只认出自己一桌。但抱怨主要来自 Plaud 一次更新取消说话人记忆，是软件问题，不是拾音问题。",
+    "scores": {
+     "user_value": 3,
+     "demand_intensity": 2,
+     "differentiation": 3,
+     "technical_feasibility": 3,
+     "business_value": null,
+     "market_space": null
+    },
+    "score_basis": {
+     "user_value": "会议记录员和经理需要知道谁说了什么。",
+     "demand_intensity": "21 条，8 条行为，集中在一次更新之后。",
+     "differentiation": "听岸的会议全向麦能力用得上；用声源方向辅助区分说话人是推导，没有验证。",
+     "technical_feasibility": "阵列做声源定位是听岸的强项；在卡片尺寸里放下足够间距的麦克风是难点。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-SMZDM-TEST",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-TP-PLAUD-SPK",
+      "version": 1
+     },
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [
+     {
+      "id": "EVD-UR-AS-PLAUD",
+      "version": 1
+     }
+    ],
+    "hard_gates": {
+     "demand": "Unknown",
+     "engineering": "Conditional",
+     "business": "Unknown",
+     "privacy_safety": "Conditional",
+     "strategy_resources": "Pass",
+     "ip": "Unknown"
+    },
+    "falsifier": "对照测试显示阵列定位能把多人会议的说话人区分明显提高；或会议室场景的规模和付费意愿有数字。",
+    "next_validation": "不单独立项；作为卡片的一项可选能力，在样机阶段做 6 至 8 人会议的对照测试。",
+    "status": "Evaluated"
+   },
+   {
+    "id": "OPP-ODM",
+    "version": 1,
+    "name": "给平台公司和品牌代工录音卡片",
+    "requirement_refs": [
+     {
+      "id": "REQ-RELIABLE-CAPTURE",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-DINGTALK-A1",
+      "version": 1
+     },
+     {
+      "id": "PROD-SOUNDCORE-WORK",
+      "version": 1
+     },
+     {
+      "id": "PROD-BEE-ECLIPSE",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "平台公司（阿里、字节合作款、亚马逊）都在做录音硬件，但不是都有自己的硬件团队；听岸一半收入本来就来自代工。没有找到哪家在找代工方的公开证据。",
+    "scores": {
+     "user_value": null,
+     "demand_intensity": 2,
+     "differentiation": 2,
+     "technical_feasibility": 4,
+     "business_value": 3,
+     "market_space": 3
+    },
+    "score_basis": {
+     "demand_intensity": "没有公开证据显示平台在找代工；安克和飞书是品牌合作，不是代工。",
+     "differentiation": "华南代工厂多，录音卡片的硬件没有门槛。",
+     "technical_feasibility": "听岸现成的能力。",
+     "business_value": "不碰订阅和应用，风险低；代工毛利通常远低于自有品牌（行业印象，待核实）。",
+     "market_space": "跟着平台的出货量走，钉钉 A1 一家累计约 50 万至 90 万台。"
+    },
+    "evidence_grade": "E3",
+    "evidence_refs": [
+     {
+      "id": "EVD-A1-EXEC",
+      "version": 1
+     },
+     {
+      "id": "EVD-ANKER-CN",
+      "version": 1
+     },
+     {
+      "id": "EVD-BEE-2026",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [],
+    "hard_gates": {
+     "demand": "Unknown",
+     "engineering": "Pass",
+     "business": "Conditional",
+     "privacy_safety": "Pass",
+     "strategy_resources": "Pass",
+     "ip": "Pass"
+    },
+    "falsifier": "平台公司公开招标或有人披露代工方。",
+    "next_validation": "作为对照方案保留：用相同的 800 万元投入，比较自有品牌和代工的回报。",
+    "status": "Evaluated"
+   },
+   {
+    "id": "OPP-PARTNER",
+    "version": 1,
+    "name": "和海外会议或办公软件合作，用对方的账号和模型",
+    "requirement_refs": [
+     {
+      "id": "REQ-OWN-SUMMARY",
+      "version": 1
+     },
+     {
+      "id": "REQ-SPEAKER-LABELS",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-SOUNDCORE-WORK",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "安克在国内和飞书合作，用对方的模型和办公生态，补上没有自有模型的短板。海外有没有软件公司愿意这样合作，没有找到证据。",
+    "scores": {
+     "user_value": 3,
+     "demand_intensity": null,
+     "differentiation": 2,
+     "technical_feasibility": 4,
+     "business_value": 2,
+     "market_space": null
+    },
+    "score_basis": {
+     "user_value": "用户在已经用的软件里直接拿到纪要。",
+     "differentiation": "取决于合作方。",
+     "technical_feasibility": "只需对接接口。",
+     "business_value": "订阅收入归平台，听岸只赚硬件。"
+    },
+    "evidence_grade": "E3",
+    "evidence_refs": [
+     {
+      "id": "EVD-ANKER-CN",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [],
+    "hard_gates": {
+     "demand": "Unknown",
+     "engineering": "Pass",
+     "business": "Conditional",
+     "privacy_safety": "Conditional",
+     "strategy_resources": "Conditional",
+     "ip": "Unknown"
+    },
+    "falsifier": "有海外会议软件公开寻找硬件伙伴。",
+    "next_validation": "在概念阶段作为机会一的变体：应用里留出接到外部软件的接口。",
+    "status": "Evaluated"
+   },
+   {
+    "id": "OPP-CN-CARD",
+    "version": 1,
+    "name": "国内独立品牌的录音卡片",
+    "requirement_refs": [
+     {
+      "id": "REQ-PREDICTABLE-COST",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-DINGTALK-A1",
+      "version": 1
+     },
+     {
+      "id": "PROD-IFLYTEK-AI-RECORDING-CARD",
+      "version": 1
+     },
+     {
+      "id": "PROD-SOUNDCORE-WORK",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "平台公司附送每月 1000 至 1500 分钟，青春版 499 元；中文未购者认为手机应用就够。",
+    "scores": {
+     "user_value": 2,
+     "demand_intensity": 2,
+     "differentiation": 1,
+     "technical_feasibility": 4,
+     "business_value": 1,
+     "market_space": null
+    },
+    "score_basis": {
+     "user_value": "已有平台产品满足。",
+     "demand_intensity": "国内已购用户的证据几乎没有。",
+     "differentiation": "打不过平台的补贴。",
+     "technical_feasibility": "没有技术难点。",
+     "business_value": "订阅收不上来，硬件价格被压到 499 元。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-SMZDM-A1",
+      "version": 1
+     },
+     {
+      "id": "EVD-SSPAI-A1",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-PRO",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [],
+    "hard_gates": {
+     "demand": "Conditional",
+     "engineering": "Pass",
+     "business": "Fail",
+     "privacy_safety": "Pass",
+     "strategy_resources": "Fail",
+     "ip": "Unknown"
+    },
+    "falsifier": "平台公司削减免费额度或停售硬件。",
+    "next_validation": "不推进。",
+    "status": "Rejected"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S06-RANK",
+    "version": 1,
+    "statement": "[推导] 六个机会里，“可靠、价格透明、数据带得走的卡片”排第一，“不收订阅费”排第二，两者是同一张卡片的两种收费方式，留给概念阶段比较；多人会议降为一项功能，代工和软件合作作为对照方案。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-AS-OMI",
+      "version": 1,
+      "grade": "E2",
+      "reason": "连接问题集中。"
+     },
+     {
+      "evidence_id": "EVD-UR-TP-PLAUD",
+      "version": 1,
+      "grade": "E2",
+      "reason": "订阅和售后纠纷。"
+     },
+     {
+      "evidence_id": "EVD-UR-SMZDM-TEST",
+      "version": 1,
+      "grade": "E2",
+      "reason": "说话人区分差距。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "听岸（假设）的进入决策",
+    "limitations": "评分由模型给出，权重用默认值；第二名的市场项留空；代工的需求没有证据。",
+    "falsifier": "亚马逊评论或访谈显示可靠性和订阅都不是主要痛点。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S06-ECON-RISK",
+    "version": 1,
+    "statement": "[推导] 最可能一票否决的是账：初步测算基准情景回本约 3 万台，高于首年可得量的中值；售价一旦向 Bee 的 99 美元靠拢，毛利就跌破 30% 的约束。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BEE-2026",
+      "version": 1,
+      "grade": "E4",
+      "reason": "Bee Eclipse 99.99 美元。"
+     },
+     {
+      "evidence_id": "EVD-PLAUD-PLANS",
+      "version": 1,
+      "grade": "E4",
+      "reason": "Plaud 的订阅和免费额度。"
+     },
+     {
+      "evidence_id": "EVD-DEEPGRAM",
+      "version": 1,
+      "grade": "E4",
+      "reason": "转写接口标价。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "海外线上，2026-12",
+    "limitations": "成本全部是情景假设，没有报价；首年可得量的份额是假设。",
+    "falsifier": "拿到物料和代工报价后，基准情景的回本量降到 2 万台以下。",
+    "status": "supported"
+   }
+  ]
+ }
+}

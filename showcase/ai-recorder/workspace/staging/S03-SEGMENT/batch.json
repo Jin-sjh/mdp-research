@@ -1,0 +1,250 @@
+{
+ "task_id": "S03-SEGMENT",
+ "expected_revision": 9,
+ "tables": {
+  "entities": [
+   {
+    "id": "SEG-OVERSEAS-PRO",
+    "version": 1,
+    "type": "segment",
+    "name": "海外线上的职场个人：通话加面对面会议",
+    "attributes": {
+     "basis": "地区渠道与场景",
+     "parent": "IND-AIRECORDER",
+     "status": "首选假设"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-CN-OFFICE",
+    "version": 1,
+    "type": "segment",
+    "name": "国内企业职员（钉钉、飞书用户）",
+    "attributes": {
+     "basis": "地区渠道与场景",
+     "parent": "IND-AIRECORDER",
+     "status": "排除"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-A1-LAUNCH",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-MEETING-ROOM",
+    "version": 1,
+    "type": "segment",
+    "name": "多人会议室和远场拾音",
+    "attributes": {
+     "basis": "场景",
+     "parent": "IND-AIRECORDER",
+     "status": "备选"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-LIFELOG",
+    "version": 1,
+    "type": "segment",
+    "name": "全天记录挂件",
+    "attributes": {
+     "basis": "场景",
+     "parent": "IND-AIRECORDER",
+     "status": "排除"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-LIMITLESS-META",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-STUDENT",
+    "version": 1,
+    "type": "segment",
+    "name": "课堂和学习",
+    "attributes": {
+     "basis": "场景",
+     "parent": "IND-AIRECORDER",
+     "status": "排除"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "id": "FACT-SAM-OVERSEAS",
+    "version": 1,
+    "entity_id": "SEG-OVERSEAS-PRO",
+    "field_id": "base.units_sold",
+    "value": 1550000,
+    "unit": "台",
+    "currency": null,
+    "region": "中国大陆以外",
+    "period": "约 2025-07/2026-06",
+    "product_version": "海外线上 AI 录音硬件",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-PLAUD-TC-2M",
+      "version": 1
+     },
+     {
+      "id": "EVD-PLAUD-36KR-1M",
+      "version": 1
+     },
+     {
+      "id": "EVD-A1-EXEC",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "全球 200 万至 340 万台减去中国大陆：钉钉 50 万至 90 万台全部在国内；Plaud 国内不超过约 10 万台（不具名说法）；其余品牌国内外各半（假设）。区间约 110 万至 200 万台，取中值。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-SOM-TINGAN",
+    "version": 1,
+    "entity_id": "SEG-OVERSEAS-PRO",
+    "field_id": "base.units_sold",
+    "value": 25000,
+    "unit": "台",
+    "currency": null,
+    "region": "中国大陆以外",
+    "period": "首发后第一年",
+    "product_version": "听岸首年可得量",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "海外线上 110 万至 200 万台乘 1% 至 2%，约 1 万至 4 万台，取中值。份额是假设，没有依据。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S03-RECOMMEND",
+    "version": 1,
+    "statement": "[推导] 首选假设是海外线上的职场个人（通话加面对面会议）：亚马逊渠道现成、海外免费额度低、订阅空间更大；但这是 Plaud 的主场，听岸要回答“凭什么不买 Plaud”。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-PLAUD-PLANS",
+      "version": 1,
+      "grade": "E4",
+      "reason": "海外免费额度每月 300 分钟。"
+     },
+     {
+      "evidence_id": "EVD-A1-LAUNCH",
+      "version": 1,
+      "grade": "E3",
+      "reason": "国内平台附送每月 1000 分钟。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "听岸的渠道和能力来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "听岸（假设）的进入决策",
+    "limitations": "细分在用户研究之前划定；“职场个人”是谁在买的推测，待评论检验。",
+    "falsifier": "用户研究显示海外买家主要不是职场人士，或对 Plaud 普遍满意、没有可以切入的不满。",
+    "status": "inconclusive"
+   },
+   {
+    "id": "CLM-S03-CNPLATFORM",
+    "version": 1,
+    "statement": "[推导] 国内企业职员这一块应当排除：平台公司把硬件当办公软件的入口，附送的免费转写是海外的三到五倍，独立品牌很难收订阅。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-A1-LAUNCH",
+      "version": 1,
+      "grade": "E3",
+      "reason": "每月 1000 分钟附送。"
+     },
+     {
+      "evidence_id": "EVD-A1-EXEC",
+      "version": 1,
+      "grade": "E2",
+      "reason": "负责人称国内第一。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆",
+    "limitations": "没有国内规模数字；平台公司的硬件是否盈利不清楚。",
+    "falsifier": "平台公司削减免费额度或退出硬件。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S03-SOM",
+    "version": 1,
+    "statement": "[推导] 听岸首年在海外线上可得约 1 万到 4 万台，份额比例是假设，只能用来判断数量级。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-SOM-TINGAN",
+      "version": 1
+     },
+     {
+      "id": "FACT-SAM-OVERSEAS",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-PLAUD-TC-2M",
+      "version": 1,
+      "grade": "E3",
+      "reason": "头部出货量，公司陈述。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "渠道假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆以外",
+    "limitations": "份额没有依据；国内外比例是假设。",
+    "falsifier": "首批上架后的实际销量与此相差一倍以上。",
+    "status": "supported"
+   }
+  ]
+ }
+}

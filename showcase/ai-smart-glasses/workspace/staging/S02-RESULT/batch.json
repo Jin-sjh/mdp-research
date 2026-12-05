@@ -1,0 +1,228 @@
+{
+ "task_id": "S02-RESULT",
+ "expected_revision": 6,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-02",
+    "version": 1,
+    "stage": "stage-02",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-AIGLASSES",
+      "version": 1
+     },
+     {
+      "id": "SEG-CAMERA",
+      "version": 1
+     },
+     {
+      "id": "SEG-DISPLAY",
+      "version": 1
+     },
+     {
+      "id": "SEG-AUDIO",
+      "version": 1
+     },
+     {
+      "id": "CO-ELMETA",
+      "version": 1
+     },
+     {
+      "id": "CO-ROKID",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-7M",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-7M-NZ",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-Q2",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-Q3",
+      "version": 1
+     },
+     {
+      "id": "EVD-META-Q2",
+      "version": 1
+     },
+     {
+      "id": "EVD-META-Q3",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID-CEO",
+      "version": 1
+     },
+     {
+      "id": "EVD-ROKID-300K",
+      "version": 1
+     },
+     {
+      "id": "EVD-EVEN-TC",
+      "version": 1
+     },
+     {
+      "id": "EVD-RAYNEO-D11",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-SUBSIDY",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-PIPL",
+      "version": 1
+     },
+     {
+      "id": "EVD-CN-NORULE",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-TARIFF",
+      "version": 1
+     },
+     {
+      "id": "EVD-EL-PRICE",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-STATES",
+      "version": 1
+     },
+     {
+      "id": "EVD-US-CAVETO",
+      "version": 1
+     },
+     {
+      "id": "EVD-NY-COURTS",
+      "version": 1
+     },
+     {
+      "id": "EVD-UK-COURTS",
+      "version": 1
+     },
+     {
+      "id": "EVD-GOERTEK-H1",
+      "version": 1
+     },
+     {
+      "id": "EVD-BES-H1",
+      "version": 1
+     },
+     {
+      "id": "EVD-DOCTOR-IR",
+      "version": 1
+     },
+     {
+      "id": "EVD-HUMANE",
+      "version": 1
+     },
+     {
+      "id": "EVD-ENVISION",
+      "version": 1
+     },
+     {
+      "id": "EVD-APPLE-RPT",
+      "version": 1
+     },
+     {
+      "id": "EVD-AXR-PRE",
+      "version": 1
+     },
+     {
+      "id": "EVD-CONNECT26",
+      "version": 1
+     },
+     {
+      "id": "FACT-EL-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-ROKID-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-EL-WEAR-9M26",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-UNITS25",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-VALUE25",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-CN-SIZE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-GROWTH-Q3",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-THREEFORMS",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-CONCENTRATION",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SIZE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-STAGE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-NOPROFIT",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-BARRIER",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-REGRISK",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "PEST",
+     "市场规模与口径",
+     "生命周期",
+     "产业链与价值链",
+     "竞争与壁垒",
+     "趋势与风险"
+    ],
+    "artifacts": [
+     "deliverables/stage-02/report.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "未使用研究机构的规模估算，规模只有下限可靠，上限为假设；中国大陆规模未知；依视路陆逊梯卡与 Meta 的部分一手文件未能打开，相关数字来自新闻对公司披露的报道；700 万副的口径在两篇报道中不一致；美国现行关税税率未查到；网页经自动化工具阅读，引语未逐字复核。评审为模型自评，没有人工评审。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-04"
+   }
+  ]
+ }
+}

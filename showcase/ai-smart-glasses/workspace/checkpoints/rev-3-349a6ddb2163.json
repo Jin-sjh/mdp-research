@@ -1,0 +1,87 @@
+{
+  "project_id": "MDP-SHOWCASE-AIGLASSES",
+  "revision": 3,
+  "snapshot_hash": "349a6ddb21636a85c88dccad8dfd967b5febf1b98c83c13580627968910de443",
+  "state": {
+    "schema_version": "1.0",
+    "project_id": "MDP-SHOWCASE-AIGLASSES",
+    "workflow": "full-research",
+    "revision": 3,
+    "merged_tasks": {
+      "S01-SCOPE": "b61d384e27de98a97246f0f3c0f7597907db03fa69c5de40c224171c27feb68b",
+      "S01-RESULT": "1c927014fe7a87a60ddf6f9993fd7e208d2e05bf8d05ce3de19471f3f459f618"
+    },
+    "feedback": [],
+    "nodes": {
+      "stage-01": {
+        "status": "running",
+        "attempts": 1,
+        "blockers": [],
+        "updated_at": "2026-12-04T06:37:38.587741+00:00",
+        "input_refs": {}
+      },
+      "stage-02": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-03": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-04": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-05": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-06": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-07": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-08": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-01": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-09": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-02": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      }
+    }
+  },
+  "created_at": "2026-12-04T06:40:28.074825+00:00",
+  "note": "Manifest only; research originals must be backed up separately."
+}

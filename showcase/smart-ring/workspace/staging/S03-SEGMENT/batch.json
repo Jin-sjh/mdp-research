@@ -1,0 +1,408 @@
+{
+ "task_id": "S03-SEGMENT",
+ "expected_revision": 9,
+ "tables": {
+  "entities": [
+   {
+    "id": "SEG-GENERAL",
+    "version": 1,
+    "type": "segment",
+    "name": "A 综合健康与睡眠追踪",
+    "attributes": {
+     "recommended": false,
+     "fit": "低",
+     "basis": "购买理由",
+     "parent": "IND-SMARTRING"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-WOMEN",
+    "version": 1,
+    "type": "segment",
+    "name": "B 女性周期、备孕与围绝经期",
+    "attributes": {
+     "recommended": false,
+     "fit": "中低",
+     "basis": "购买理由",
+     "parent": "IND-SMARTRING"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-SHIFT",
+    "version": 1,
+    "type": "segment",
+    "name": "C 轮班与夜班人群",
+    "attributes": {
+     "recommended": true,
+     "fit": "中高",
+     "basis": "购买理由",
+     "parent": "IND-SMARTRING"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-TRAINING",
+    "version": 1,
+    "type": "segment",
+    "name": "D 运动训练与恢复",
+    "attributes": {
+     "recommended": false,
+     "fit": "低",
+     "basis": "购买理由",
+     "parent": "IND-SMARTRING"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-SCREENING",
+    "version": 1,
+    "type": "segment",
+    "name": "E 慢病风险筛查",
+    "attributes": {
+     "recommended": false,
+     "fit": "排除",
+     "basis": "购买理由",
+     "parent": "IND-SMARTRING"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-VALUE",
+    "version": 1,
+    "type": "segment",
+    "name": "F 不愿付订阅费的价格敏感者",
+    "attributes": {
+     "recommended": false,
+     "fit": "低",
+     "basis": "购买理由",
+     "parent": "IND-SMARTRING"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-NHC-2024",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "2024 年我国卫生健康事业发展统计公报（摘要）",
+    "publisher": "中国政府网",
+    "url": "https://www.gov.cn/lianbo/bumen/202512/content_7050152.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "2024 年底注册护士 585.5 万，执业（助理）医师 508.2 万",
+    "published_at": "2025-12-03",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "nhc-2024"
+   },
+   {
+    "id": "EVD-CENSUS-CN",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "中国人口普查年鉴 2020 表 3-1",
+    "publisher": "国家统计局",
+    "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/A0301.xls",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "女性 20 至 39 岁约 1.873 亿，40 至 54 岁约 1.614 亿（五岁组相加）",
+    "published_at": "2022-01-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "census-2020"
+   },
+   {
+    "id": "EVD-CGSS-SHIFT",
+    "version": 1,
+    "source_type": "academic",
+    "title": "Shift work and wellbeing, CGSS 2021",
+    "publisher": "Frontiers in Psychology",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1561653/full",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "1857 名受雇者：轮班 11.1%，固定夜班 1.3%；样本比例，未加权",
+    "published_at": "2025-05-29",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-cgss-shift"
+   },
+   {
+    "id": "EVD-BLS-SHIFT",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "Job Flexibilities and Work Schedules 2017-2018",
+    "publisher": "US BLS",
+    "url": "https://www.bls.gov/news.release/flex2.t07.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "夜班 3.6%，轮班 2.4%，合计约 850 万人；仅见搜索摘要",
+    "published_at": "2019-09-24",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "bls-flex"
+   },
+   {
+    "id": "EVD-WST313",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "医务人员手卫生规范 WS/T 313-2019（转载）",
+    "publisher": "中国感染控制杂志",
+    "url": "https://html.rhhz.net/ZGGRKZZZ/2020-1-93.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "只在外科手消毒一章要求先摘除手部饰物；未区分戒指与手表",
+    "published_at": "2019-11-26",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-wst313"
+   },
+   {
+    "id": "EVD-CDC-HH",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "Guideline for Hand Hygiene in Health-Care Settings",
+    "publisher": "US CDC",
+    "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5116a1.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "外科刷手前摘除戒指、手表和手镯；日常诊疗中戴戒指列为未解决的问题",
+    "published_at": "2002-10-25",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-cdc-hh"
+   },
+   {
+    "id": "EVD-NIPCM",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "National Infection Prevention and Control Manual, chapter 1",
+    "publisher": "NHS Scotland",
+    "url": "https://www.nipcm.hps.scot.nhs.uk/chapter-1-standard-infection-control-precautions-sicps/",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "手卫生前摘除手和手腕的饰物；允许一枚素圈金属戒指",
+    "published_at": "2026-01-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-nipcm"
+   },
+   {
+    "id": "EVD-CSRS-2025",
+    "version": 1,
+    "source_type": "industry_association",
+    "title": "2025 年中国睡眠健康调查报告（新华网报道）",
+    "publisher": "中国睡眠研究会",
+    "url": "https://www.news.cn/digital/20250317/57c2d71307be40089fa6e0aeb137b623/c.html",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "18 岁以上睡眠困扰率 48.5%，女性 51.1%；口径宽，含夜间如厕",
+    "published_at": "2025-03-17",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-csrs-2025"
+   },
+   {
+    "id": "EVD-ISHO-SALES",
+    "version": 1,
+    "source_type": "news",
+    "title": "ISHO 戒指首发销量的媒体统计",
+    "publisher": "同花顺（转北京商报）",
+    "url": "https://news.10jqka.com.cn/20261110/c681676544.shtml",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "截至 2026-11-10 京东约 1200 枚、天猫约 600 枚；媒体统计，未核实",
+    "published_at": "2026-11-10",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-isho-sales"
+   }
+  ],
+  "facts": [
+   {
+    "id": "FACT-SHIFT-TAM",
+    "version": 1,
+    "entity_id": "SEG-SHIFT",
+    "field_id": "base.units_sold",
+    "value": 95000,
+    "unit": "人",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "按 2024 年底护士人数",
+    "product_version": "TAM 基准档：潜在购买人数，不是年销量，只含护士",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-NHC-2024",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "注册护士 585.5 万乘以需要夜班或倒班的比例（假设 50% / 65% / 80%）乘以愿意购买的比例（假设 1% / 2.5% / 5%），得约 3 万 / 9.5 万 / 23 万人。两个比例都没有依据。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   },
+   {
+    "id": "FACT-SHIFT-SOM",
+    "version": 1,
+    "entity_id": "SEG-SHIFT",
+    "field_id": "base.units_sold",
+    "value": 10000,
+    "unit": "枚",
+    "currency": null,
+    "region": "中国大陆",
+    "period": "上市后第一年",
+    "product_version": "SOM 基准档",
+    "observed_at": "2026-12-04",
+    "status": "estimated",
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "EVD-ISHO-SALES",
+      "version": 1
+     }
+    ],
+    "updated_at": "2026-12-04T00:00:00Z",
+    "estimation_method": "按约束估计：现有约 2 万付费用户、约 2000 万元资金、没有线下渠道；参照一个国内新品牌首发两周约 1800 枚的媒体统计。区间 0.3 万至 3 万枚。",
+    "candidate_fact_refs": [],
+    "adjudication": null
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S03-RECOMMEND",
+    "version": 1,
+    "statement": "[推导] 首选假设是轮班与夜班人群，从中国大陆的护士切入：没有找到专门面向他们的戒指，与澄序的睡眠算法重合，且避开美国的专利门槛。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "澄序的能力来自任务书假设。"
+     },
+     {
+      "evidence_id": "EVD-NHC-2024",
+      "version": 1,
+      "grade": "E5",
+      "reason": "护士人数为官方统计。"
+     },
+     {
+      "evidence_id": "EVD-ITC-1398",
+      "version": 1,
+      "grade": "E5",
+      "reason": "专利执法发生在美国。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆",
+    "limitations": "细分在用户研究之前划定；“没有品牌专门做”不等于有需求。",
+    "falsifier": "用户研究找不到轮班者的特殊抱怨，或显示护士上班不能戴戒指。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S03-TAM",
+    "version": 1,
+    "statement": "[推导] 护士群体的潜在购买人数基准约 9.5 万人，三档相差近 8 倍；澄序第一年现实可得约 0.3 万至 3 万枚。",
+    "kind": "inferred",
+    "fact_refs": [
+     {
+      "id": "FACT-SHIFT-TAM",
+      "version": 1
+     },
+     {
+      "id": "FACT-SHIFT-SOM",
+      "version": 1
+     }
+    ],
+    "support": [
+     {
+      "evidence_id": "EVD-NHC-2024",
+      "version": 1,
+      "grade": "E5",
+      "reason": "官方人数。"
+     },
+     {
+      "evidence_id": "EVD-ISHO-SALES",
+      "version": 1,
+      "grade": "E2",
+      "reason": "媒体统计的起步销量，未核实。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆",
+    "limitations": "夜班比例和购买意愿都是没有依据的假设；护士之外的倒班者没有官方总数，未计入。",
+    "falsifier": "找到护士夜班比例或同类产品在护士中的渗透数据。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S03-FORMFACTOR",
+    "version": 1,
+    "statement": "[推导] “临床工作不能戴手表所以戒指有优势”这个说法不牢靠：各地规范对戒指的态度不一，带传感器的戒指是否算素圈没有依据。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-WST313",
+      "version": 1,
+      "grade": "E5",
+      "reason": "中国规范只在外科手消毒要求摘除手部饰物。"
+     },
+     {
+      "evidence_id": "EVD-CDC-HH",
+      "version": 1,
+      "grade": "E5",
+      "reason": "美国把日常戴戒指列为未解决的问题。"
+     },
+     {
+      "evidence_id": "EVD-NIPCM",
+      "version": 1,
+      "grade": "E5",
+      "reason": "苏格兰允许一枚素圈戒指。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "中国大陆、美国、苏格兰",
+    "limitations": "医院的内部规定可能比国家规范更严，没有查到。",
+    "falsifier": "找到医院明确允许或禁止智能戒指的规定。",
+    "status": "inconclusive"
+   }
+  ]
+ }
+}

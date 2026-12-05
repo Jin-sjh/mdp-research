@@ -1,0 +1,89 @@
+{
+  "project_id": "MDP-SHOWCASE-RECORDER",
+  "revision": 4,
+  "snapshot_hash": "ff1f8d5d1f86b2a71acd48e325dfe5250dbab1293ad71a07e9d8272d639f8963",
+  "state": {
+    "schema_version": "1.0",
+    "project_id": "MDP-SHOWCASE-RECORDER",
+    "workflow": "full-research",
+    "revision": 4,
+    "merged_tasks": {
+      "S01-SCOPE": "dfb96acff3f2c8816b8af591a73eb647e80d3941546daac6f2f18d3926cfd5c4",
+      "S01-RESULT": "fe8c206eb3166fc35b3e9573fe4669acdd911b7616414c527b12077c73b41e72"
+    },
+    "feedback": [],
+    "nodes": {
+      "stage-01": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T08:38:48.832645+00:00",
+        "input_refs": {},
+        "output_hash": "cedc2f03686e227a7ba764aa2d7bdc946601e36d1d920f8f222300de04f80d7c",
+        "config_hash": "9c885c1af9289e787e3eb1db94ef49cacefa6ccf4a5d0a8e77fd3597f56635e1"
+      },
+      "stage-02": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-03": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-04": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-05": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-06": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-07": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-08": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-01": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-09": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-02": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      }
+    }
+  },
+  "created_at": "2026-12-04T08:38:49.647451+00:00",
+  "note": "Manifest only; research originals must be backed up separately."
+}

@@ -1,0 +1,93 @@
+{
+  "project_id": "MDP-SHOWCASE-SMARTRING",
+  "revision": 6,
+  "snapshot_hash": "2352bcb35c51bf317b36f53d76ba7944863bc86285d90a066fa81e85dd722b95",
+  "state": {
+    "schema_version": "1.0",
+    "project_id": "MDP-SHOWCASE-SMARTRING",
+    "workflow": "full-research",
+    "revision": 6,
+    "merged_tasks": {
+      "S01-SCOPE": "e3deca6388770de7ebc007ed1e7f7ea808562a41f5172566c79291bcc70f92c7",
+      "S01-RESULT": "6e32a36df48b4c705af97d0f4061f692286a695ce41b93618eaaf8d9ef69a65e",
+      "S02-INDUSTRY": "2b440b809f0a01182616a67d6dbd5592b3050e0c2a918e9d4486a010a2677d0d"
+    },
+    "feedback": [],
+    "nodes": {
+      "stage-01": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T07:43:35.762546+00:00",
+        "input_refs": {},
+        "output_hash": "c7238474c0f112c08b3a47026dbe8a8ec78e1310296f91e53f275ae089b3a688",
+        "config_hash": "2a4c9efcc44f5b86778e8bfaa2726ed39d1550869b2228b93ecc76c7b48f1319"
+      },
+      "stage-02": {
+        "status": "running",
+        "attempts": 1,
+        "blockers": [],
+        "updated_at": "2026-12-04T07:52:22.552387+00:00",
+        "input_refs": {
+          "stage-01": "c7238474c0f112c08b3a47026dbe8a8ec78e1310296f91e53f275ae089b3a688"
+        }
+      },
+      "stage-03": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-04": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-05": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-06": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-07": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-08": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-01": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-09": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-02": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      }
+    }
+  },
+  "created_at": "2026-12-04T07:52:23.449231+00:00",
+  "note": "Manifest only; research originals must be backed up separately."
+}

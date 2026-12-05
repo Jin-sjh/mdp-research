@@ -1,0 +1,138 @@
+{
+ "task_id": "S01-SCOPE",
+ "expected_revision": 1,
+ "tables": {
+  "entities": [
+   {
+    "id": "IND-AIRECORDER",
+    "version": 1,
+    "type": "industry",
+    "name": "消费级 AI 录音硬件",
+    "attributes": {
+     "definition": "以录音、语音转写和 AI 总结为主要用途的独立消费电子设备，配套手机应用和云端服务，通常以硬件加订阅收费；含卡片式、挂件式和带 AI 转写的录音笔",
+     "excluded": [
+      "专业采访录音机、纯录音不转写的录音笔",
+      "司法取证、通话合规录音设备",
+      "会议纪要软件、手机录音、带录音的耳机和眼镜（作为替代品）"
+     ],
+     "geography": "全球，重点美国与中国大陆",
+     "as_of": "2026-12-04",
+     "horizon": "2023-2028"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-CARD",
+    "version": 1,
+    "type": "segment",
+    "name": "录音卡片（贴手机背面，可录通话）",
+    "attributes": {
+     "basis": "形态",
+     "parent": "IND-AIRECORDER"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-PIN",
+    "version": 1,
+    "type": "segment",
+    "name": "录音挂件（佩戴，随时或整天录音）",
+    "attributes": {
+     "basis": "形态",
+     "parent": "IND-AIRECORDER"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   },
+   {
+    "id": "SEG-PEN",
+    "version": 1,
+    "type": "segment",
+    "name": "带 AI 转写的录音笔",
+    "attributes": {
+     "basis": "形态",
+     "parent": "IND-AIRECORDER"
+    },
+    "evidence_refs": [
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "id": "EVD-BRIEF",
+    "version": 1,
+    "source_type": "internal_brief",
+    "title": "任务书：AI 录音 / 笔记硬件，硬件加订阅算不算得过来（虚构公司画像与约束）",
+    "publisher": "showcase 任务书",
+    "url": null,
+    "local_path": "evidence/originals/brief.md",
+    "locator": "全文",
+    "excerpt": "我方画像与团队约束，均为假设",
+    "published_at": "2026-12-04",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "showcase-brief"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S01-SCOPE",
+    "version": 1,
+    "statement": "[推导] 把研究对象定为独立的消费级 AI 录音硬件，会议纪要软件、手机录音和带录音的耳机眼镜作为替代品看，最适合回答听岸要不要做这类硬件的问题。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "任务书是提问人的设定，不是市场证据。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球，重点美国与中国大陆，2026-12-04",
+    "limitations": "口径是设定的，未引用外部分类；传统录音笔与 AI 录音笔边界不清；我方画像为假设。",
+    "falsifier": "用户研究发现买家主要当传统录音笔用、很少用转写和总结：订阅这一半账不成立，口径要改。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S01-SUBSTITUTE-FIRST",
+    "version": 1,
+    "statement": "[推测] 最可能一票否决的问题是替代：手机和会议软件自带转写之后，独立硬件还有没有理由存在，需要先查清。",
+    "kind": "speculative",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "来自模型的既有印象，本阶段没有查证。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "全球",
+    "limitations": "未经查证，由后续阶段核实。",
+    "falsifier": "行业和用户研究显示独立硬件在手机自带转写之后仍在增长，且用户能说出硬件带来的具体好处。",
+    "status": "inconclusive"
+   }
+  ]
+ }
+}

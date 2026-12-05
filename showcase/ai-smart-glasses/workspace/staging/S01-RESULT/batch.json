@@ -1,0 +1,59 @@
+{
+ "task_id": "S01-RESULT",
+ "expected_revision": 2,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-01",
+    "version": 1,
+    "stage": "stage-01",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-AIGLASSES",
+      "version": 1
+     },
+     {
+      "id": "SEG-CAMERA",
+      "version": 1
+     },
+     {
+      "id": "SEG-DISPLAY",
+      "version": 1
+     },
+     {
+      "id": "SEG-AUDIO",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-THREEFORMS",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "行业定义",
+     "纳入与排除",
+     "地区与时间",
+     "研究问题",
+     "关联领域"
+    ],
+    "artifacts": [
+     "deliverables/stage-01/report.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "口径设定阶段，未引用外部市场事实；我方画像与约束来自任务书，属于假设；边缘例子按形态描述，产品层面的核实留给竞品阶段。评审为模型自评，没有人工评审。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-04"
+   }
+  ]
+ }
+}

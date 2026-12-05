@@ -1,0 +1,329 @@
+{
+ "task_id": "S08-FEAS",
+ "expected_revision": 29,
+ "tables": {
+  "evidence": [
+   {
+    "id": "EVD-FDA-EYEWEAR",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "Sunglasses, Spectacle Frames, Spectacle Lens and Magnifying Spectacles",
+    "publisher": "US FDA",
+    "url": "https://www.fda.gov/medical-devices/guidance-documents-medical-devices-and-radiation-emitting-products/sunglasses-spectacle-frames-spectacle-lens-and-magnifying-spectacles",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "太阳镜、镜片和镜架免上市前通知；需企业注册、产品列名、外国厂商指定美国代理人；镜片需满足抗冲击要求",
+    "published_at": "2018-08-20",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "fda"
+   },
+   {
+    "id": "EVD-AMAZON-FEES",
+    "version": 1,
+    "source_type": "list_price",
+    "title": "Amazon selling fees",
+    "publisher": "Amazon",
+    "url": "https://sell.amazon.com/pricing",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "销售佣金：消费电子 8%，眼镜类 15%；智能眼镜归类未说明",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "amazon-fees"
+   },
+   {
+    "id": "EVD-SRRC",
+    "version": 1,
+    "source_type": "regulator",
+    "title": "无线电发射设备管理规定（工业和信息化部令第 57 号）",
+    "publisher": "中国政府网",
+    "url": "https://www.gov.cn/gongbao/content/2023/content_5745288.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "型号核准自受理起 15 个工作日内决定，不含测试时间；证书有效期 2 至 5 年",
+    "published_at": "2023-07-01",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "miit"
+   },
+   {
+    "id": "EVD-CCC-BATT",
+    "version": 1,
+    "source_type": "news",
+    "title": "锂电池强制性产品认证报道",
+    "publisher": "中国能源报",
+    "url": "https://paper.people.com.cn/zgnybwap/html/2023-07/31/content_26009869.htm",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "便携式电子产品用锂离子电池自 2024-08-01 起强制认证",
+    "published_at": "2023-07-31",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "evd-ccc-batt"
+   },
+   {
+    "id": "EVD-GEMINI-PRICE",
+    "version": 1,
+    "source_type": "list_price",
+    "title": "Gemini API pricing",
+    "publisher": "Google",
+    "url": "https://aistudio.google.com/docs/pricing",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "轻量多模态模型每百万计量单位输入 0.30 美元、输出 2.50 美元（2026-12-04 所见）",
+    "published_at": null,
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "google-ai-pricing"
+   },
+   {
+    "id": "EVD-YIDAO-TURNKEY",
+    "version": 1,
+    "source_type": "news_company_fact",
+    "title": "代工厂智能眼镜进展",
+    "publisher": "财联社",
+    "url": "https://www.cls.cn/detail/1903310",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "亿道的公版方案采用 AR1 Gen1、1200 万像素超广角、五麦克风，约 45 克，已有订单；天键相关产品试产",
+    "published_at": "2024-12-29",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "cls"
+   },
+   {
+    "id": "EVD-LONGCHEER-IR",
+    "version": 1,
+    "source_type": "company_statement",
+    "title": "龙旗科技投资者关系记录",
+    "publisher": "同花顺",
+    "url": "https://stock.10jqka.com.cn/20260703/c677915625.shtml",
+    "local_path": null,
+    "locator": "正文",
+    "excerpt": "智能眼镜已与国内外头部客户合作，将开始整机制造；未披露开发费、周期和毛利",
+    "published_at": "2026-07-02",
+    "collected_at": "2026-12-04T00:00:00Z",
+    "access": "public",
+    "origin_group": "longcheer"
+   }
+  ],
+  "claims": [
+   {
+    "id": "CLM-S08-VOLUME",
+    "version": 1,
+    "statement": "[推导] 瓶颈不是毛利率而是销量：基准情景下每副贡献约 55 美元，收回 6000 万元需要约 15 万副，是首年可得量基准值的三倍。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-AMAZON-FEES",
+      "version": 1,
+      "grade": "E5",
+      "reason": "平台公开费率。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "投入上限和毛利率门槛来自任务书假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "概念二，美国市场，首代产品",
+    "limitations": "到岸成本、退货率、获客成本、促销折让和汇率全部是假设，没有任何报价；是测算，不是经营数据。",
+    "falsifier": "代工报价显示到岸成本低于 160 美元，且销量证据支持首年 10 万副以上。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S08-MARGIN",
+    "version": 1,
+    "statement": "[推测] 按 379 美元标价，35% 硬件毛利率要求到岸成本不超过约 222 美元，间接线索显示够得着；按 1999 元在中国大陆销售则很紧。",
+    "kind": "speculative",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-RN-V4-36KR",
+      "version": 1,
+      "grade": "E2",
+      "reason": "同样器件组合的上一代产品已降到 1199 元起，暗示成本低于 1000 元，但也可能是亏本清货。"
+     },
+     {
+      "evidence_id": "EVD-IFIXIT-HSTN",
+      "version": 1,
+      "grade": "E4",
+      "reason": "拆机确认器件为公开在售方案。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "概念二，美国与中国大陆",
+    "limitations": "器件单价全部未查到；美国现行关税未查到。",
+    "falsifier": "代工报价显示到岸成本高于 222 美元。",
+    "status": "inconclusive"
+   },
+   {
+    "id": "CLM-S08-UNKNOWNCOST",
+    "version": 1,
+    "statement": "[来源] 在允许使用的公开来源里，查不到器件单价、代工开发费、模具费、起订量和开发周期；代工厂的公开披露只确认它们有相关项目。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-LONGCHEER-IR",
+      "version": 1,
+      "grade": "E2",
+      "reason": "投资者关系记录未披露开发费、周期和毛利。"
+     },
+     {
+      "evidence_id": "EVD-YIDAO-TURNKEY",
+      "version": 1,
+      "grade": "E2",
+      "reason": "只披露方案规格和订单状态。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "2026-12-04 的公开信息",
+    "limitations": "研究机构的拆机成本报告按盲跑规则没有使用。",
+    "falsifier": "找到代工厂或品牌方公开的报价或成本拆分。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S08-FDA",
+    "version": 1,
+    "statement": "[来源] 太阳镜和镜架在美国按医疗器械管理：免上市前通知，但需企业注册、产品列名，镜片需通过抗冲击要求。这与任务书“不做需要医疗器械注册的功能”的字面有冲突，需要人澄清。",
+    "kind": "source",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-FDA-EYEWEAR",
+      "version": 1,
+      "grade": "E5",
+      "reason": "监管机构指南原文。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "美国",
+    "limitations": "页面内容截至 2018 年，未核对其后是否修订。",
+    "falsifier": "FDA 修订对太阳镜的分类。",
+    "status": "supported"
+   },
+   {
+    "id": "CLM-S08-GATE",
+    "version": 1,
+    "statement": "[推导] 建议有条件投入一轮约 150 万至 250 万元、4 个月的有限探索，不投入硬件；硬件是否开发，等四项预设标准的实验结果出来后另行评审。",
+    "kind": "inferred",
+    "fact_refs": [],
+    "support": [
+     {
+      "evidence_id": "EVD-UR-BBR",
+      "version": 1,
+      "grade": "E2",
+      "reason": "需求只有弱证据。"
+     },
+     {
+      "evidence_id": "EVD-META-Q3",
+      "version": 1,
+      "grade": "E5",
+      "reason": "头部不以硬件盈利。"
+     },
+     {
+      "evidence_id": "EVD-BRIEF",
+      "version": 1,
+      "grade": "E1",
+      "reason": "约束为假设。"
+     }
+    ],
+    "counterevidence": [],
+    "scope": "北岸（假设）的进入决策",
+    "limitations": "这是建议，不是授权；探索预算按人力成本假设估算。",
+    "falsifier": "四项实验全部通过，或头部之外的品牌披露百万级销量。",
+    "status": "supported"
+   }
+  ],
+  "opportunities": [
+   {
+    "id": "OPP-CAMERA-COMPANION",
+    "version": 2,
+    "name": "运动相机用户的第二机位眼镜：与北岸现有相机和应用打通",
+    "requirement_refs": [
+     {
+      "id": "REQ-HANDSFREE-CAPTURE",
+      "version": 1
+     },
+     {
+      "id": "REQ-FRAMING-PREVIEW",
+      "version": 1
+     },
+     {
+      "id": "REQ-OWN-ASSISTANT",
+      "version": 1
+     }
+    ],
+    "product_refs": [
+     {
+      "id": "PROD-OAKLEY-META-HSTN-VANGUARD",
+      "version": 1
+     },
+     {
+      "id": "PROD-RAY-BAN-META-GEN-3",
+      "version": 1
+     }
+    ],
+    "scenario_refs": [],
+    "gap": "现有拍摄型眼镜是封闭的独立设备：素材导入出错、不进用户已有的剪辑和运动平台，也不能与运动相机配合。只有同时做相机的公司能把眼镜做成同一套素材流程里的第一视角机位。",
+    "scores": {
+     "user_value": 3,
+     "demand_intensity": null,
+     "differentiation": 4,
+     "technical_feasibility": 4,
+     "business_value": 2,
+     "market_space": 2
+    },
+    "score_basis": {
+     "user_value": "解决后的收益是省去两套素材流程，属于便利性收益，不是刚需；约 15 条评论支持免手持拍摄这件事存在。",
+     "differentiation": "眼镜同行都不做运动相机，Meta 的运动款只对接了个别平台；这一点对手短期内不容易跟。属于推导，没有用户证据证明买家看重它。",
+     "technical_feasibility": "用公开在售的芯片方案加北岸已有的影像调校、防护结构和配套应用（任务书假设）；镜框工学和声学要外部补。",
+     "business_value": "可行性分析后下调：账面毛利率可能达到 35%，但基准情景下收回投入需要约 15 万副，是首年可得量基准值的三倍；成本全部为假设。",
+     "market_space": "受限于北岸自己的用户基数，首年约 2 万至 10 万副（市场细分阶段的推算）。"
+    },
+    "evidence_grade": "E2",
+    "evidence_refs": [
+     {
+      "id": "EVD-UR-BBR",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-49786248",
+      "version": 1
+     },
+     {
+      "id": "EVD-UR-HN-49827467",
+      "version": 1
+     },
+     {
+      "id": "EVD-OAKLEY-VAN-REV",
+      "version": 1
+     }
+    ],
+    "counterevidence_refs": [
+     {
+      "id": "EVD-UR-HN-49249966",
+      "version": 1
+     }
+    ],
+    "hard_gates": {
+     "demand": "Unknown",
+     "engineering": "Conditional",
+     "business": "Unknown",
+     "privacy_safety": "Conditional",
+     "strategy_resources": "Conditional",
+     "ip": "Unknown"
+    },
+    "falsifier": "访谈发现北岸的相机用户不想再多带一件设备，或认为眼镜拍的素材不值得进入他们的剪辑流程。",
+    "next_validation": "访谈 8 至 12 位既有运动相机又买过拍摄型眼镜的用户，问素材后来怎么处理。",
+    "status": "Shortlisted"
+   }
+  ]
+ }
+}

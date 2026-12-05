@@ -1,0 +1,139 @@
+{
+  "project_id": "MDP-SHOWCASE-RECORDER",
+  "revision": 39,
+  "snapshot_hash": "3342fe72954a2c3ba5e666fdbebe70dfc6766043c0f04ef75aeac502071d72f3",
+  "state": {
+    "schema_version": "1.0",
+    "project_id": "MDP-SHOWCASE-RECORDER",
+    "workflow": "full-research",
+    "revision": 39,
+    "merged_tasks": {
+      "S01-SCOPE": "dfb96acff3f2c8816b8af591a73eb647e80d3941546daac6f2f18d3926cfd5c4",
+      "S01-RESULT": "fe8c206eb3166fc35b3e9573fe4669acdd911b7616414c527b12077c73b41e72",
+      "S02-INDUSTRY": "526de6660e4a1f312f01650a7817cb29a3d281e76d235b818ab24ff3d793434c",
+      "S02-RESULT": "910f3a2c0b30ddae846a65bb2bfee5d814da6334c7d0d5974a3f9ee1742a866a",
+      "S03-SEGMENT": "42bc68717c7674608d7fc6b9afb879514b7a765a2ef2e162d3f2aa125438352e",
+      "S03-RESULT": "b99981e349c17be8b640c803b8f184198aad11ccdbb066ce149bdf39a69638e3",
+      "S04-PRODUCTS": "d50394781b10862533d653f645929e363164167e33a7bc3bc0871e9d056f6d95",
+      "S04-RESULT": "4fca1732276f7990232aba9ce8a97654bbc3ca5f936604a2330607111fb50eaa",
+      "S05-USERS": "b79aba982467908a7eddcdd092aa62dbf9988df467cc7166ef94e94c843607f2",
+      "S04-RESULT2": "ade7c11113229e6fe3058a08db76897457cf2067db873383990fbf08c81e6980",
+      "S05-RESULT": "55b2c1ffa5c3f59a876a34fcac9ad1a191b0461b169970a43e1eb753bb3e5222",
+      "S06-OPPS": "84fa5e6c0783051de00f5cf395b3e6a7c5af9aaabb3c78edf8361621e952626f",
+      "S06-RESULT": "ddb59328e58fd659d44cf9fbd67a7fe3701370294e97e9fbecb660c521abb107",
+      "S07-CONCEPTS": "e82cfd5199a02fb6491b326ad919213d5bcdb3d23bdc166bb7701348834e255c",
+      "S07-RESULT": "da988eb666d7a30e348ebae122ba6d37b5f3c22ebbb8186452ba2c1058961995",
+      "S08-FEAS": "e0a588522d54824c57d788502149616e68c7abc11cbddb866ae51b22e93890c7",
+      "S06-RESULT2": "3d6902b06cbfa8b01ae93e93ebf255c3b1ba4133e90ea740aa52b8ca2689c772",
+      "S07-RESULT2": "ca8ca7b5192c0c5ecd23cd58841db8f60c49ceac2ec717779369f2927fa0ab93"
+    },
+    "feedback": [],
+    "nodes": {
+      "stage-01": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T08:38:48.832645+00:00",
+        "input_refs": {},
+        "output_hash": "cedc2f03686e227a7ba764aa2d7bdc946601e36d1d920f8f222300de04f80d7c",
+        "config_hash": "9c885c1af9289e787e3eb1db94ef49cacefa6ccf4a5d0a8e77fd3597f56635e1"
+      },
+      "stage-02": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T08:46:51.818987+00:00",
+        "input_refs": {
+          "stage-01": "cedc2f03686e227a7ba764aa2d7bdc946601e36d1d920f8f222300de04f80d7c"
+        },
+        "output_hash": "aa6533ffd48a1ed1ac3a9f96cd2cc65477dd2d82cf782e9fa69ea6693a658ac1",
+        "config_hash": "9c885c1af9289e787e3eb1db94ef49cacefa6ccf4a5d0a8e77fd3597f56635e1"
+      },
+      "stage-03": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T08:48:11.229210+00:00",
+        "input_refs": {
+          "stage-02": "aa6533ffd48a1ed1ac3a9f96cd2cc65477dd2d82cf782e9fa69ea6693a658ac1"
+        },
+        "output_hash": "a6304beaccca3e8dc5dee34c45e5520fb48c2bb0ff45c472453d70616bde08ca",
+        "config_hash": "9c885c1af9289e787e3eb1db94ef49cacefa6ccf4a5d0a8e77fd3597f56635e1"
+      },
+      "stage-04": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T09:08:06.881548+00:00",
+        "input_refs": {
+          "stage-03": "a6304beaccca3e8dc5dee34c45e5520fb48c2bb0ff45c472453d70616bde08ca"
+        },
+        "output_hash": "6560c7b079c489a0b7d52aace2bf21b4877a97843db5f79d6806022d8ef06e07",
+        "config_hash": "9c885c1af9289e787e3eb1db94ef49cacefa6ccf4a5d0a8e77fd3597f56635e1"
+      },
+      "stage-05": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T09:08:11.642246+00:00",
+        "input_refs": {
+          "stage-03": "a6304beaccca3e8dc5dee34c45e5520fb48c2bb0ff45c472453d70616bde08ca"
+        },
+        "output_hash": "349118945b34cc43b6c3e3a445412780405c895f1bee399665dc93759b860fbc",
+        "config_hash": "9c885c1af9289e787e3eb1db94ef49cacefa6ccf4a5d0a8e77fd3597f56635e1"
+      },
+      "stage-06": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T09:15:16.053227+00:00",
+        "input_refs": {
+          "stage-04": "6560c7b079c489a0b7d52aace2bf21b4877a97843db5f79d6806022d8ef06e07",
+          "stage-05": "349118945b34cc43b6c3e3a445412780405c895f1bee399665dc93759b860fbc"
+        },
+        "output_hash": "40b6a9027f792702e4c63dbf0c0460310316c9baec554ec9651b2975bac463b3",
+        "config_hash": "9c885c1af9289e787e3eb1db94ef49cacefa6ccf4a5d0a8e77fd3597f56635e1"
+      },
+      "stage-07": {
+        "status": "completed",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": "2026-12-04T09:15:22.679039+00:00",
+        "input_refs": {
+          "stage-06": "40b6a9027f792702e4c63dbf0c0460310316c9baec554ec9651b2975bac463b3"
+        },
+        "output_hash": "bca916368eae45b2b4545297fb1593bf72d913e32bf88cf57aed26c33717c1e4",
+        "config_hash": "9c885c1af9289e787e3eb1db94ef49cacefa6ccf4a5d0a8e77fd3597f56635e1"
+      },
+      "stage-08": {
+        "status": "stale",
+        "attempts": 1,
+        "blockers": [],
+        "updated_at": "2026-12-04T09:13:32.105559+00:00",
+        "input_refs": {
+          "stage-07": "7957616a5a04290c0a175d663d63bd91ea552f8e217e5e71db7d996f92088e69"
+        }
+      },
+      "gate-01": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "stage-09": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      },
+      "gate-02": {
+        "status": "pending",
+        "attempts": 0,
+        "blockers": [],
+        "updated_at": null
+      }
+    }
+  },
+  "created_at": "2026-12-04T09:15:23.555812+00:00",
+  "note": "Manifest only; research originals must be backed up separately."
+}

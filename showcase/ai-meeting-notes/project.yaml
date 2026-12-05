@@ -1,0 +1,31 @@
+schema_version: '1.0'
+project_id: MDP-SHOWCASE-MEETING-NOTES
+name: AI 会议纪要软件：下一步该打哪个细分客群（showcase，方法演示）
+objective: 虚构的栈桥协作想把免费附送的 AI 会议纪要做成单独收费的产品线，需要决定先集中打哪一个细分客群。我方画像为假设，市场、竞品与用户评论使用真实公开资料。
+locale: zh-CN
+geography: 重点中国大陆，海外作为参照
+as_of: '2026-12-04'
+workflow: full-research
+depth: standard
+extensions:
+- software
+- ai
+- subscription
+limits:
+  max_products: 8
+  max_feedback_rounds: 2
+  max_retries: 2
+  max_sources_per_product: 20
+opportunity_weights:
+  user_value: 25
+  demand_intensity: 20
+  differentiation: 20
+  technical_feasibility: 15
+  business_value: 10
+  market_space: 10
+outputs:
+- markdown
+- json
+- xlsx
+thresholds: {}
+approval_owners: []

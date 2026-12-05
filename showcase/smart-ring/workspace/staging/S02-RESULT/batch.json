@@ -1,0 +1,224 @@
+{
+ "task_id": "S02-RESULT",
+ "expected_revision": 6,
+ "tables": {
+  "results": [
+   {
+    "id": "RESULT-STAGE-02",
+    "version": 1,
+    "stage": "stage-02",
+    "input_refs": [],
+    "output_refs": [
+     {
+      "id": "IND-SMARTRING",
+      "version": 1
+     },
+     {
+      "id": "SEG-SUBSCRIPTION",
+      "version": 1
+     },
+     {
+      "id": "SEG-NOSUB",
+      "version": 1
+     },
+     {
+      "id": "CO-OURA",
+      "version": 1
+     },
+     {
+      "id": "CO-ULTRAHUMAN",
+      "version": 1
+     },
+     {
+      "id": "CO-RINGCONN",
+      "version": 1
+     },
+     {
+      "id": "CO-SAMSUNG",
+      "version": 1
+     },
+     {
+      "id": "CO-MOVANO",
+      "version": 1
+     },
+     {
+      "id": "EVD-BRIEF",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-S1-TNW",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-S1-5K",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-S1-MTD",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-S1-TC",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-IPO-POSTPONE",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-55M",
+      "version": 1
+     },
+     {
+      "id": "EVD-UH-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-UH-TC-MAR",
+      "version": 1
+     },
+     {
+      "id": "EVD-UH-TC-SEP",
+      "version": 1
+     },
+     {
+      "id": "EVD-UH-SUIT2",
+      "version": 1
+     },
+     {
+      "id": "EVD-RC-800K",
+      "version": 1
+     },
+     {
+      "id": "EVD-RC-150K",
+      "version": 1
+     },
+     {
+      "id": "EVD-MOVANO-FY25",
+      "version": 1
+     },
+     {
+      "id": "EVD-ITC-1398",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-LICENSE",
+      "version": 1
+     },
+     {
+      "id": "EVD-FDA-WELLNESS",
+      "version": 1
+     },
+     {
+      "id": "EVD-HAPPY-BP",
+      "version": 1
+     },
+     {
+      "id": "EVD-IFIXIT-RING5",
+      "version": 1
+     },
+     {
+      "id": "EVD-TI-BOM",
+      "version": 1
+     },
+     {
+      "id": "EVD-ZEPP-CUT",
+      "version": 1
+     },
+     {
+      "id": "EVD-WHOOP-G",
+      "version": 1
+     },
+     {
+      "id": "EVD-OURA-RING5",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-UNITS-TTM",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-REV-FY25",
+      "version": 1
+     },
+     {
+      "id": "FACT-OURA-REV-9M26",
+      "version": 1
+     },
+     {
+      "id": "FACT-UH-REV-FY25",
+      "version": 1
+     },
+     {
+      "id": "FACT-UH-RUNRATE",
+      "version": 1
+     },
+     {
+      "id": "FACT-RC-UNITS-CUM",
+      "version": 1
+     },
+     {
+      "id": "FACT-MOVANO-REV25",
+      "version": 1
+     },
+     {
+      "id": "FACT-SAMSUNG-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-UNITS",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-VALUE",
+      "version": 1
+     },
+     {
+      "id": "FACT-IND-CN",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-SCOPE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S01-PATENT-FIRST",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SIZE",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-PATENT",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-SUBSCRIPTION",
+      "version": 1
+     },
+     {
+      "id": "CLM-S02-STAGE",
+      "version": 1
+     }
+    ],
+    "sections": [
+     "PEST",
+     "市场规模与口径",
+     "生命周期",
+     "产业链与价值链",
+     "竞争与壁垒",
+     "趋势与风险"
+    ],
+    "artifacts": [
+     "deliverables/stage-02/report.md"
+    ],
+    "quality": "passed",
+    "provisional": false,
+    "limitations": "多数事实来自搜索摘要或新闻转述，没有打开原始文件，Oura 的数字全部是新闻对招股书的转述；三星和多数品牌没有销量披露，全球规模区间里这部分是没有依据的假设；RingConn 的数字是宣传口径；中国大陆和印度的规模未知；器件价格、专利费率、退货率未找到；没有使用研究机构的估算。评审为模型自评，没有人工评审。",
+    "reviewer": "模型评审（Claude 自评，非人工评审）",
+    "reviewed_at": "2026-12-04"
+   }
+  ]
+ }
+}
