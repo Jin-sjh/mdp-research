@@ -1,0 +1,644 @@
+{
+ "intro": "同一行业的公开完整报告，免费、免登录可读。只记元数据、链接和章节目录（照录原标题，没有印刷目录的按正文标题整理），不存原文，不转述内容；与上面的案例不逐章配对，由读者对着看。智能戒指没有找到符合条件的完整报告，暂缺。",
+ "groups": [
+  {
+   "industry": "AI 智能眼镜",
+   "reports": [
+    {
+     "publisher": "中国银河证券",
+     "title": "终端革命正当时，AI 眼镜迈向规模化 —— 技术跃升、市场爆发与生态构建之路",
+     "date": "2026-01-14",
+     "pages": 31,
+     "analysts": [
+      "高峰",
+      "钟宇佳"
+     ],
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202601161817622099_1.pdf",
+     "retrieved": "2026-12-05",
+     "access": "东方财富免费 PDF，无需登录",
+     "scope": "券商行业深度报告。AI 眼镜（含 AR+AI 眼镜）的技术、市场规模、竞争格局、成本与生态；全球，对比海外与中国厂商。",
+     "toc": [
+      {
+       "level": 1,
+       "title": "一、 技术突破交互革新，终端替代潜力凸显"
+      },
+      {
+       "level": 2,
+       "title": "（一） 端侧 AI 技术突破落地，终端迭代基础夯实"
+      },
+      {
+       "level": 2,
+       "title": "（二） 佩戴体验无感升级，AR 形态优势凸显"
+      },
+      {
+       "level": 2,
+       "title": "（三） 用户基础规模庞大，市场渗透潜力充足"
+      },
+      {
+       "level": 1,
+       "title": "二、 市场扩容竞争深化，价格分层格局立体成型"
+      },
+      {
+       "level": 2,
+       "title": "（一） 市场规模呈爆发式增长，区域市场结构性分化明显"
+      },
+      {
+       "level": 2,
+       "title": "（二） “一超多强”格局深化，双线并行策略成竞争焦点"
+      },
+      {
+       "level": 2,
+       "title": "（三） 价格层次覆盖广泛，低、中、高端格局立体"
+      },
+      {
+       "level": 1,
+       "title": "三、 体验短板与成本掣肘，应用生态亟待完善"
+      },
+      {
+       "level": 2,
+       "title": "（一） 技术成熟度不足，成本制约普及"
+      },
+      {
+       "level": 2,
+       "title": "（二） 平台应用生态薄弱，隐私合规隐患凸显"
+      },
+      {
+       "level": 1,
+       "title": "四、 风险提示"
+      }
+     ]
+    },
+    {
+     "publisher": "五矿证券",
+     "title": "消费级 AR 眼镜系列报告（一）：破局与展望——全球 AR 市场增长逻辑与投资机遇",
+     "date": "2025-12-04",
+     "pages": 33,
+     "analysts": [
+      "何晓敏"
+     ],
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202512041793812008_1.pdf",
+     "retrieved": "2026-12-05",
+     "access": "东方财富免费 PDF，无需登录",
+     "scope": "券商行业深度报告。消费级 AR 眼镜（含 AI 眼镜到 AI+AR 眼镜的演进）的规模测算、竞争格局与产业链；全球与中国。",
+     "toc": [
+      {
+       "level": 1,
+       "title": "一、行业拐点：AI 重塑 AR 商业化路径"
+      },
+      {
+       "level": 2,
+       "title": "1.1 XR 行业分化，AR 成为增长新引擎"
+      },
+      {
+       "level": 2,
+       "title": "1.2 鉴往：AR 商业化历史与挑战分析"
+      },
+      {
+       "level": 2,
+       "title": "1.3 破局：AI 眼镜验证“渐进式迭代”新范式"
+      },
+      {
+       "level": 2,
+       "title": "1.4 展望：万亿传统眼镜市场的替代空间测算"
+      },
+      {
+       "level": 1,
+       "title": "二、竞争格局：循“渐进式迭代”路径者有望胜出"
+      },
+      {
+       "level": 2,
+       "title": "2.1 市场份额与格局总览"
+      },
+      {
+       "level": 2,
+       "title": "2.2 国际巨头：Meta 率先验证，Google 加速追赶"
+      },
+      {
+       "level": 2,
+       "title": "2.3 国内厂商：新锐崛起与生态巨头之争"
+      },
+      {
+       "level": 2,
+       "title": "2.4 总结：梯队格局初定，竞争焦点从“爆款硬件”迈向“生态壁垒”"
+      },
+      {
+       "level": 1,
+       "title": "三、 产业链分析：寻找“渐进式迭代”下的核心受益环节"
+      },
+      {
+       "level": 2,
+       "title": "3.1 产业链全景与成本结构"
+      },
+      {
+       "level": 2,
+       "title": "3.2 核心环节（一）：光学显示"
+      },
+      {
+       "level": 2,
+       "title": "3.3 核心环节（二）：计算单元"
+      },
+      {
+       "level": 2,
+       "title": "3.4 小结：价值链关注逻辑"
+      },
+      {
+       "level": 1,
+       "title": "四、 报告总结"
+      },
+      {
+       "level": 1,
+       "title": "五、风险提示"
+      },
+      {
+       "level": 1,
+       "title": "附录："
+      }
+     ]
+    },
+    {
+     "publisher": "量子位智库",
+     "title": "AI眼镜「预选赛」格局报告",
+     "date": "2025-06",
+     "pages": 34,
+     "analysts": [
+      "刘铁鹰"
+     ],
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202506101688117175_1.pdf",
+     "retrieved": "2026-12-05",
+     "access": "东方财富免费 PDF，无需登录",
+     "scope": "科技媒体智库的行业格局报告。AI 眼镜的定义分类、市场现状、竞争力要素与玩家格局；以中国市场为主。",
+     "caveat": "原 PDF 的目录页无法识别，目录按章节分隔页和页面标题整理。",
+     "toc": [
+      {
+       "level": 1,
+       "title": "序章"
+      },
+      {
+       "level": 2,
+       "title": "大模型改写智能眼镜进程：AI眼镜站上风口"
+      },
+      {
+       "level": 2,
+       "title": "AI眼镜：3种类型，3大阶段，3种难度"
+      },
+      {
+       "level": 1,
+       "title": "AI眼镜定义与分类"
+      },
+      {
+       "level": 1,
+       "title": "AI眼镜市场现状"
+      },
+      {
+       "level": 2,
+       "title": "「百镜大战」序幕拉开，第一批量产商用接受市场检验"
+      },
+      {
+       "level": 2,
+       "title": "基础大模型供应预选赛：通义千问和DeepSeek成最大赢家"
+      },
+      {
+       "level": 2,
+       "title": "计算芯片供应预选赛：高通AR1拿下市场半数玩家"
+      },
+      {
+       "level": 2,
+       "title": "产品功能预选赛：最先标配AI语音助手和AI翻译"
+      },
+      {
+       "level": 2,
+       "title": "量产AI眼镜背后玩家构成：XR公司占据半壁江山"
+      },
+      {
+       "level": 2,
+       "title": "产品定价主流价位：1000-3000元"
+      },
+      {
+       "level": 2,
+       "title": "销量预选赛：拍摄类眼镜整体领跑AI眼镜出货量"
+      },
+      {
+       "level": 2,
+       "title": "渠道预选赛：线上线下同步展开，传统眼镜零售商迎来新机遇"
+      },
+      {
+       "level": 1,
+       "title": "AI眼镜竞争力要素"
+      },
+      {
+       "level": 2,
+       "title": "AI眼镜价值力4阶段：脱手率是关键指标，重塑人机交互范式"
+      },
+      {
+       "level": 2,
+       "title": "AI眼镜竞争力5要素：设计、硬件、软件、模型，内容生态"
+      },
+      {
+       "level": 2,
+       "title": "AI眼镜竞争力趋势：短期比设计比硬件，长期比模型比内容生态"
+      },
+      {
+       "level": 2,
+       "title": "AI眼镜产品力现状：没有拍摄和AR能力，难有爆款竞争力"
+      },
+      {
+       "level": 2,
+       "title": "AI拍摄眼镜趋势：量产已成熟，迭代关键在设计和续航"
+      },
+      {
+       "level": 2,
+       "title": "AI+AR眼镜趋势：量产就绪，迭代关键在重量和软件"
+      },
+      {
+       "level": 1,
+       "title": "AI眼镜玩家格局"
+      },
+      {
+       "level": 2,
+       "title": "AI眼镜玩家构成：5大类型入局，多数产品未上市"
+      },
+      {
+       "level": 2,
+       "title": "AI眼镜「基因」优势：手机公司资源全，XR公司最专注"
+      },
+      {
+       "level": 2,
+       "title": "XR公司潜力现状：9大玩家，3类派别"
+      },
+      {
+       "level": 1,
+       "title": "AI眼镜代表公司"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "industry": "AI 会议 / 录音硬件",
+   "reports": [
+    {
+     "publisher": "头豹",
+     "title": "2026年 AI会议硬件行业词条报告",
+     "date": "2026-09-02",
+     "pages": 17,
+     "analysts": [
+      "于利蓉"
+     ],
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202609161829469731_1.pdf",
+     "retrieved": "2026-12-05",
+     "access": "东方财富免费 PDF，无需登录",
+     "scope": "行业词条报告。AI 会议硬件（会议耳机、录音笔、麦克风、工牌）的定义、产业链、规模、政策与竞争格局；中国，偏企业端。",
+     "caveat": "原文没有印刷目录，按正文标题顺序整理。",
+     "toc": [
+      {
+       "level": 1,
+       "title": "摘要"
+      },
+      {
+       "level": 1,
+       "title": "行业定义"
+      },
+      {
+       "level": 1,
+       "title": "行业分类"
+      },
+      {
+       "level": 1,
+       "title": "行业特征"
+      },
+      {
+       "level": 1,
+       "title": "发展历程"
+      },
+      {
+       "level": 1,
+       "title": "产业链分析"
+      },
+      {
+       "level": 2,
+       "title": "产业链上游环节分析"
+      },
+      {
+       "level": 2,
+       "title": "产业链中游环节分析"
+      },
+      {
+       "level": 2,
+       "title": "产业链下游环节分析"
+      },
+      {
+       "level": 1,
+       "title": "行业规模"
+      },
+      {
+       "level": 2,
+       "title": "规模预测"
+      },
+      {
+       "level": 1,
+       "title": "政策梳理"
+      },
+      {
+       "level": 1,
+       "title": "竞争格局"
+      },
+      {
+       "level": 1,
+       "title": "企业分析"
+      },
+      {
+       "level": 2,
+       "title": "1 科大讯飞股份有限公司【002230】"
+      },
+      {
+       "level": 2,
+       "title": "2 钉钉（中国）信息技术有限公司"
+      },
+      {
+       "level": 2,
+       "title": "3 深圳机智连接科技有限公司"
+      },
+      {
+       "level": 1,
+       "title": "附录"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "industry": "AI 会议纪要 / AI 办公软件",
+   "reports": [
+    {
+     "publisher": "Gladia Research",
+     "title": "2026 AI Meeting Assistant Market Map",
+     "date": "2026-05-01",
+     "pages": null,
+     "analysts": [
+      "Jean-Louis Quéguiner"
+     ],
+     "url": "https://www.gladia.io/meeting-assistant-market-map-summer-edition-2026",
+     "retrieved": "2026-12-05",
+     "access": "网页报告，无需登录",
+     "scope": "网页版研究报告。AI 会议助手的市场格局，梳理 100 余家厂商，并调研美、英、法、德、西、意约 2,100 名用户；全球，以欧美为主。",
+     "caveat": "利益相关：Gladia 本身销售语音转写服务。",
+     "toc": [
+      {
+       "level": 1,
+       "title": "What this report is"
+      },
+      {
+       "level": 2,
+       "title": "What is this?"
+      },
+      {
+       "level": 2,
+       "title": "How do we define “meeting assistants”?"
+      },
+      {
+       "level": 2,
+       "title": "Who’s it for?"
+      },
+      {
+       "level": 1,
+       "title": "A <3 letter to meeting assistants"
+      },
+      {
+       "level": 1,
+       "title": "How the market has evolved (and where it’s going)"
+      },
+      {
+       "level": 2,
+       "title": "Ultimate agentic workplace platform"
+      },
+      {
+       "level": 1,
+       "title": "TLDR: 5 market insights"
+      },
+      {
+       "level": 1,
+       "title": "The end goal is to become a Platform."
+      },
+      {
+       "level": 1,
+       "title": "Verticalization is an underrated bet."
+      },
+      {
+       "level": 1,
+       "title": "The freemium era is on borrowed time."
+      },
+      {
+       "level": 1,
+       "title": "English-first is becoming a liability."
+      },
+      {
+       "level": 1,
+       "title": "Innovation is outpacing awareness."
+      },
+      {
+       "level": 1,
+       "title": "The four moats of defensibility"
+      },
+      {
+       "level": 1,
+       "title": "Where products listen, and who decides what gets recorded (and how)."
+      },
+      {
+       "level": 1,
+       "title": "Capture Deep Dive: Q&A With Recall.ai CEO, Amanda Zhu"
+      },
+      {
+       "level": 1,
+       "title": "What products do with what they’ve captured, and when those insights are delivered."
+      },
+      {
+       "level": 1,
+       "title": "How deeply a product embeds itself into the tools a business runs on, and how well it connects the people who use it."
+      },
+      {
+       "level": 1,
+       "title": "How a product reaches its users, and what that relationship is ultimately worth."
+      },
+      {
+       "level": 1,
+       "title": "Market Strategy Deep Dive: Q&A With Nabla Co-Founder & COO, Delphine Groll"
+      },
+      {
+       "level": 1,
+       "title": "What 2,000+ users want from AI meeting assistants"
+      },
+      {
+       "level": 1,
+       "title": "Brand is the first battle"
+      },
+      {
+       "level": 1,
+       "title": "Capture first, automate later"
+      },
+      {
+       "level": 1,
+       "title": "No trust issues here"
+      },
+      {
+       "level": 1,
+       "title": "The user rarely decides"
+      },
+      {
+       "level": 1,
+       "title": "Security is the silent priority"
+      },
+      {
+       "level": 1,
+       "title": "The botless paradox"
+      },
+      {
+       "level": 1,
+       "title": "Younger users want different things"
+      },
+      {
+       "level": 1,
+       "title": "Expectations vs. reality"
+      },
+      {
+       "level": 1,
+       "title": "Sticky by design, not by default"
+      },
+      {
+       "level": 1,
+       "title": "Methodology"
+      }
+     ]
+    },
+    {
+     "publisher": "平安证券",
+     "title": "AI系列专题报告（六） AI+办公：AI破局全场景生产力，本土生态重构价值高地",
+     "date": "2025-07-12",
+     "pages": 30,
+     "analysts": [
+      "闫磊",
+      "黄韦涵",
+      "王佳一"
+     ],
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202507131708306138_1.pdf",
+     "retrieved": "2026-12-05",
+     "access": "东方财富免费 PDF，无需登录",
+     "scope": "券商专题报告。AI+办公软件（文字、数据、演示、项目管理、通讯协作）；以中国为主，对比海外厂商。会议纪要只是其中的一部分。",
+     "toc": [
+      {
+       "level": 1,
+       "title": "核心摘要"
+      },
+      {
+       "level": 1,
+       "title": "综述：大模型赋能办公全流程，五大场景引领效率革命"
+      },
+      {
+       "level": 2,
+       "title": "大模型驱动工作流革命，五大核心场景重构企业生产力"
+      },
+      {
+       "level": 2,
+       "title": "AI+办公行业完成四阶段跃迁，垂直化与生态化成未来主战场"
+      },
+      {
+       "level": 2,
+       "title": "AI+文字处理类办公软件"
+      },
+      {
+       "level": 2,
+       "title": "AI+通讯协作类办公软件"
+      },
+      {
+       "level": 2,
+       "title": "AI+演示协作类办公软件"
+      },
+      {
+       "level": 1,
+       "title": "发展：智能体突破执行边界，全场景整合重构价值中枢"
+      },
+      {
+       "level": 2,
+       "title": "AI赋能协同办公市场发展，国内市场呈现多元化、高度竞争"
+      },
+      {
+       "level": 2,
+       "title": "国内AI办公核心用户逐渐趋稳，产品形态向集成化演进"
+      },
+      {
+       "level": 2,
+       "title": "驱动力：供给侧技术迭代、产品升级共同驱动"
+      },
+      {
+       "level": 2,
+       "title": "驱动力：线上办公场景普及、任务复杂度提升释放需求"
+      },
+      {
+       "level": 2,
+       "title": "驱动力：利好政策助推AI与办公场景的深度融合"
+      },
+      {
+       "level": 2,
+       "title": "发展趋势：AI Agent推动办公软件向企业智能中枢演进"
+      },
+      {
+       "level": 2,
+       "title": "发展趋势：跨平台整合，实现“AI+工具+业务”全链路智能协同"
+      },
+      {
+       "level": 1,
+       "title": "玩家：行业巨头领航技术前沿，国产竞合重塑产业版图"
+      },
+      {
+       "level": 2,
+       "title": "Microsoft 365 Copilo：商业化进展领先，国内发展受限"
+      },
+      {
+       "level": 2,
+       "title": "金山办公：受益于信创+AI双轮驱动，WPS AI带来巨大想象空间"
+      },
+      {
+       "level": 2,
+       "title": "Adobe：PDF软件市场的全球领导者，具备高端市场竞争力"
+      },
+      {
+       "level": 2,
+       "title": "福昕软件：深耕PDF、布局全球，打造营销策略差异化优势"
+      },
+      {
+       "level": 2,
+       "title": "万兴科技：积极推进订阅转型，“天幕”大模型能力实现产品集成"
+      },
+      {
+       "level": 2,
+       "title": "微软/IBM：双巨头重构AI邮箱生态"
+      },
+      {
+       "level": 2,
+       "title": "彩讯股份：信创邮箱为基打造协同办公产品优势，AI赋能成长"
+      },
+      {
+       "level": 2,
+       "title": "科大讯飞：基于大模型能力构建全场景智能办公生态"
+      },
+      {
+       "level": 1,
+       "title": "投资建议及风险提示"
+      },
+      {
+       "level": 2,
+       "title": "投资建议"
+      },
+      {
+       "level": 2,
+       "title": "风险提示"
+      },
+      {
+       "level": 2,
+       "title": "附：重点公司预测与评级"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

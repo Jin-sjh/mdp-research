@@ -46,4 +46,11 @@ a.card:hover{border-color:var(--accent);text-decoration:none}
 article.doc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 28px 28px}
 article.doc table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
 article.doc th,article.doc td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
+.module{margin-top:44px}.module>h2{margin-top:0}
+.refs{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.ref{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.ref .scope{font-size:14px}.ref .caveat{font-size:13px;color:var(--warn);background:var(--warn-bg);border-radius:8px;padding:4px 8px}
+.ref details{font-size:14px}.ref summary{cursor:pointer;color:var(--accent)}
+.ref ol{margin:6px 0 0;padding-left:0;list-style:none}.ref ol ol{padding-left:18px;list-style:disc;color:var(--muted)}
+.group{margin:22px 0 10px;font-size:16px;font-weight:600}
 article.doc blockquote{margin:0;padding:2px 14px;border-left:3px solid var(--line);color:var(--muted)}
