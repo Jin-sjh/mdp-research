@@ -1,0 +1,37 @@
+name: Showcase site
+# Publishes showcase/ (the committed static site lives in showcase/site/) to GitHub Pages.
+# The site is built locally with scripts/build_showcase_site.py and committed; this job only uploads it.
+on:
+  push:
+    branches: [main]
+    paths: ['showcase/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}site/
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage showcase
+        run: |
+          mkdir -p _pages
+          cp -r showcase/. _pages/
+          touch _pages/.nojekyll
+          printf '%s\n' '<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">' \
+            '<meta http-equiv="refresh" content="0; url=site/"><title>案例与专业报告</title></head>' \
+            '<body><a href="site/">案例与专业报告</a></body></html>' > _pages/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _pages
+      - id: deployment
+        uses: actions/deploy-pages@v4
